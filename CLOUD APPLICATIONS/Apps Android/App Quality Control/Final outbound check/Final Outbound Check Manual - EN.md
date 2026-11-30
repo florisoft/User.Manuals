@@ -109,6 +109,8 @@ The current multiple-result flow does not pass a barcode quantity after an order
 
 A barcode without a result within the active selection is rejected unless a supported product barcode finds another available selection with `AllowScopeSwitchByProductScan` enabled. If all matching lines have already been checked, the app reports that the check is complete. **To check** and **Checked** show open and checked lines respectively; partially checked lines can appear in both lists. Use the refresh action to retrieve the current state.
 
+To find the most recently checked product or box quickly, you can change the order of **Checked**. Under `OrderOverview`, set the `ProcessedItemsSortOrder` policy to **Processing date and time**. The most recently processed item then appears first. The default is **Alphabetical**; the order of **To check** remains unchanged.
+
 ### Actions on an order line
 
 Tap an order line to open product details. Swipe a line sideways to show available actions: **manual check**, **print product label**, **reset** or **register exception**. Available actions depend on check status, policies and access to integrated features. A fully checked line retains printing and, when permitted, resetting; manual counting and exception registration are intended for lines with quantities still to check.

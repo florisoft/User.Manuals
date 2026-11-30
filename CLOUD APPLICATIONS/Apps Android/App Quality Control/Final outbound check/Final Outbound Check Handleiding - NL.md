@@ -110,6 +110,8 @@ Bij de huidige verwerking van meerdere scanresultaten wordt na de keuze van een 
 
 Een barcode zonder resultaat binnen de actieve selectie wordt afgekeurd, tenzij een ondersteunde productbarcode met `AllowScopeSwitchByProductScan` een andere beschikbare selectie vindt. Zijn alle overeenkomende regels al gecontroleerd, dan meldt de app dat de controle al is afgerond. De selecties **To check** en **Checked** tonen respectievelijk open en gecontroleerde regels; gedeeltelijk gecontroleerde regels kunnen in beide lijsten voorkomen. Gebruik de verversactie om de actuele stand opnieuw op te halen.
 
+Om het laatst gecontroleerde product of de laatst gecontroleerde doos snel terug te vinden, kunt u de volgorde van **Checked** aanpassen. Kies onder `OrderOverview` bij de policy `ProcessedItemsSortOrder` voor **Verwerkingsdatum en -tijd**. Het laatst verwerkte item staat dan bovenaan. De standaardinstelling is **Alfabetisch**; de volgorde van **To check** blijft ongewijzigd.
+
 ### Acties bij een orderregel
 
 Tik op een orderregel om de productdetails te openen. Veeg een regel opzij om de beschikbare acties te tonen: **handmatig controleren**, **productsticker printen**, **resetten** of **afwijking registreren**. De beschikbare acties hangen af van de controlestatus, policies en toegang tot de geïntegreerde functies. Bij een volledig gecontroleerde regel blijven printen en, indien toegestaan, resetten beschikbaar; handmatige telling en afwijkingsregistratie zijn bedoeld voor regels met nog te controleren aantallen.
