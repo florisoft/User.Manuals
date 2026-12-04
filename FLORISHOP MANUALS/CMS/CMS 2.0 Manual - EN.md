@@ -1076,7 +1076,7 @@ Use a **Stock card** to highlight one specific batch in the webshop.
 |:--|:--|
 | **Batch** | Enter the **Batch number** and optionally add accompanying text and translations. Use a batch available to the intended customers. |
 | **Style** | Choose the style mode. **Option2** exposes additional purchase and image settings, which can also follow the webshop settings. |
-| **Check** | Review the card with a customer account. Batch details and purchasing options depend on availability and customer settings. **DisplayStyleMode** currently has no effect in the implementation. |
+| **Check** | Review the card with a customer account. Batch details and purchasing options depend on availability and customer settings. Use **DisplayStyleMode** to determine how product information is displayed on the card. You can also follow the webshop setting. |
 
 ---
 

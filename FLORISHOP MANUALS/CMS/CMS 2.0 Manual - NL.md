@@ -1071,7 +1071,7 @@ Met een **Partijkaart** licht je één specifieke partij uit de webshop uit.
 |:--|:--|
 | **Partij** | Vul het **Partijnummer** in en voeg eventueel een begeleidende tekst met vertalingen toe. Gebruik een partij die beschikbaar is voor de bedoelde debiteuren. |
 | **Stijl** | Kies de stijlmodus. Bij **Option2** zijn extra instellingen voor de koopweergave en de afbeelding beschikbaar. Je kunt hiervoor ook de webshopinstellingen volgen. |
-| **Controle** | Controleer de kaart met een klantaccount. De getoonde partijgegevens en koopmogelijkheden hangen af van de beschikbaarheid en klantinstellingen. **DisplayStyleMode** heeft in de huidige logica nog geen effect. |
+| **Controle** | Controleer de kaart met een klantaccount. De getoonde partijgegevens en koopmogelijkheden hangen af van de beschikbaarheid en klantinstellingen. Met **DisplayStyleMode** bepaal je hoe de partij-informatie op de kaart wordt weergegeven. Je kunt ook de webshopinstelling volgen. |
 
 ---
 
