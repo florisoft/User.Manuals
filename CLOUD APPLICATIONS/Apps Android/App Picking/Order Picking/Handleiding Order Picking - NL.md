@@ -366,6 +366,14 @@ Bij een geldige scan rondt Florisoft eerst de werkopdracht af. Alleen wanneer da
 
 Zorg dat de instructiebarcode, de gewenste actie en de benodigde printer en lay-out vooraf zijn ingericht. Deze printactie bij het afronden staat los van automatisch printen bij het activeren van een werkopdracht, zoals beschreven in stap 4.
 
+### Adreslabels automatisch printen
+
+Om werkopdrachten direct van adreslabels te voorzien, kunt u na het afronden automatisch één adreslabel per klant laten printen. De app opent hiervoor niet het adreslabelscherm. Ook wanneer een klant meerdere pickregels heeft, wordt voor die klant één label verstuurd.
+
+Schakel `PrintAddressLabels` in onder **Apps → Logistics → Picking → OrderPicking → FinalizeWorkOrder**. Voor het printen zijn de Address Label-licentie en een ingerichte printer en lay-out onder **Apps → Logistics → Shipping → AddressLabels → PrinterSetting** nodig. Zie de [handleiding Address Label](../../App%20Shipping/Adress%20Label/Handleiding%20Address%20Label%20-%20NL.md) voor de printerinrichting.
+
+Moet de medewerker voor de adreslabels een printer kiezen, schakel dan ook `AddressLabelPrinterPrompt` in. Na het afronden vraagt de app om de QR-code van de printersituatie; na een geldige scan worden de labels naar die printer verstuurd. Zonder deze instelling gebruikt de app de ingestelde adreslabelprinter. Wordt de scan geannuleerd of mislukt het printen, dan blijft de werkopdracht afgerond. Controleer daarom de afdruk voordat u opnieuw print.
+
 ### Paklijstprinter via een policy-situatie kiezen
 
 Wilt u bij het afronden per werksituatie een andere paklijstprinter gebruiken, zet dan `WorkOrderPrinterPrompt` onder **Order Picking → Finalize Work Order** aan. Deze policy staat standaard uit.

@@ -366,6 +366,14 @@ After a valid scan, Florisoft first completes the work order. Only if completion
 
 Configure the instruction barcode, the required action, and the necessary printer and layout in advance. This printing action at completion is separate from automatic printing when a work order is activated, as described in step 4.
 
+### Print address labels automatically
+
+To provide address labels for completed work orders, you can automatically print one address label per customer after completion. The app does not open the address-label screen. A customer with multiple picking lines still receives one label.
+
+Enable `PrintAddressLabels` under **Apps → Logistics → Picking → OrderPicking → FinalizeWorkOrder**. Printing requires the Address Label licence and a configured printer and layout under **Apps → Logistics → Shipping → AddressLabels → PrinterSetting**. See the [Address Label manual](../../App%20Shipping/Adress%20Label/Manual%20Address%20Label%20-%20EN.md) for printer configuration.
+
+If the employee needs to select a printer for the address labels, also enable `AddressLabelPrinterPrompt`. After completion, the app asks for the printer situation's QR code; after a valid scan, the labels are sent to that printer. Without this setting, the app uses the configured address-label printer. If the scan is cancelled or printing fails, the work order remains completed. Check the printout before trying again.
+
 ### Select the packing-list printer through a policy situation
 
 To use a different packing-list printer for each work situation, enable `WorkOrderPrinterPrompt` under **Order Picking → Finalize Work Order**. This policy is disabled by default.
