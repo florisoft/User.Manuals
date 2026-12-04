@@ -61,7 +61,7 @@ Effectuez ces étapes sur l'appareil Android sur lequel vous souhaitez utiliser 
    Renseignez les paramètres suivants :
 
    - **URL du serveur cloud** : saisissez l'URL de votre environnement Florisoft.
-   - **Canal de publication** : saisissez généralement `latest`. Utilisez `update` uniquement lorsque Florisoft vous demande d'utiliser une version de mise à jour ou de test.
+   - **Canal de publication** : si aucun canal n'est configuré, `latest` s'affiche par défaut. Un canal déjà configuré est conservé. Utilisez `update` uniquement lorsque Florisoft vous demande d'utiliser une version de mise à jour ou de test.
    - **Langue** : choisissez la langue d'affichage de l'application.
 
    Enregistrez les paramètres. L'application demande à redémarrer. Appuyez sur **Yes**.
@@ -171,7 +171,7 @@ Après avoir ouvert le lien de téléchargement, un fichier `.zip` est télécha
    Renseignez les paramètres suivants :
 
    - **URL du serveur cloud** : saisissez l'URL de votre environnement Florisoft.
-   - **Canal de publication** : saisissez généralement `latest`. Utilisez `update` uniquement lorsque Florisoft vous demande d'utiliser une version de mise à jour ou de test.
+   - **Canal de publication** : si aucun canal n'est configuré, `latest` s'affiche par défaut. Un canal déjà configuré est conservé. Utilisez `update` uniquement lorsque Florisoft vous demande d'utiliser une version de mise à jour ou de test.
    - **Langue** : choisissez la langue d'affichage de l'application.
 
    Enregistrez ensuite les paramètres.

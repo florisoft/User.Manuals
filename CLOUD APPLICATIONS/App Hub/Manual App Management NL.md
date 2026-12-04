@@ -57,13 +57,13 @@ De inhoud van de mappen *update* en *latest* hoeft niet handmatig te worden verp
 
 ### Release channels instellen in de apps
 
-*Het release channel stelt u in op de Hub-app. Volg de onderstaande stappen om dit in te stellen:*
+*Het release channel stelt u in op de Hub-app. Als nog geen kanaal is ingesteld, wordt standaard `latest` getoond. Een eerder ingesteld kanaal blijft behouden. Volg de onderstaande stappen om het kanaal te controleren of te wijzigen:*
 
 |Stap|Uitleg|
 |:-:|:--|
 |**1**|Klik in de Hub-app op het hamburgermenu rechtsboven in uw scherm.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Media/App Management/3.png" height=350px></details>|
 |**2**|Klik vervolgens op het tandwielicoon om naar de instellingen te gaan.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Media/App Management/4.png" height=350px></details>|
-|**3**|Vul vervolgens het veld *Release Channel* in met **update** of **latest**.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Media/App Management/5.png" height=350px></details>|
+|**3**|Controleer het veld *Release Channel* en wijzig dit indien nodig naar **update** of **latest**.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Media/App Management/5.png" height=350px></details>|
 |**4**|Druk op *Save*. U wordt nu gevraagd om de app opnieuw op te starten. Druk op *Yes*.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Media/App Management/6.png" height=350px></details>|
 
 Gebruik *update* uitsluitend op de testapparaten die verbinding maken met de update-cloudserver. Voor reguliere productieapparaten gebruikt u *latest*.

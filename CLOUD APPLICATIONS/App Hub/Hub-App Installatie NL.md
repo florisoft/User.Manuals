@@ -63,7 +63,7 @@ Voer deze stappen uit op het Android-apparaat waarop u de Florisoft apps wilt ge
    Vul de volgende instellingen in:
 
    - **Cloud-server-URL**: vul de URL van uw Florisoft omgeving in.
-   - **Releasekanaal**: vul meestal `latest` in. Gebruik `update` alleen wanneer Florisoft u vraagt om een update- of testversie te gebruiken.
+   - **Releasekanaal**: als nog geen kanaal is ingesteld, staat hier standaard `latest`. Een eerder ingesteld kanaal blijft behouden. Gebruik `update` alleen wanneer Florisoft u vraagt om een update- of testversie te gebruiken.
    - **Taal**: kies de gewenste weergavetaal van de app.
 
    Sla de instellingen op. De app vraagt om opnieuw te starten. Tik op **Yes**.
@@ -173,7 +173,7 @@ Nadat u de downloadlink heeft geopend, wordt een `.zip`-bestand gedownload.
    Vul de volgende instellingen in:
 
    - **Cloud-server-URL**: vul de URL van uw Florisoft omgeving in.
-   - **Releasekanaal**: vul meestal `latest` in. Gebruik `update` alleen wanneer Florisoft u vraagt om een update- of testversie te gebruiken.
+   - **Releasekanaal**: als nog geen kanaal is ingesteld, staat hier standaard `latest`. Een eerder ingesteld kanaal blijft behouden. Gebruik `update` alleen wanneer Florisoft u vraagt om een update- of testversie te gebruiken.
    - **Taal**: kies de gewenste weergavetaal van de app.
 
    Sla de instellingen daarna op.

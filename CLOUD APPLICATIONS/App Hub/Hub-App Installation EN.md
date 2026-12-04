@@ -61,7 +61,7 @@ Perform these steps on the Android device on which you want to use the Florisoft
    Enter the following settings:
 
    - **Cloud server URL**: enter the URL of your Florisoft environment.
-   - **Release channel**: usually enter `latest`. Use `update` only when Florisoft asks you to use an update or test version.
+   - **Release channel**: if no channel has been configured, `latest` is shown by default. An existing channel is retained. Use `update` only when Florisoft asks you to use an update or test version.
    - **Language**: select the display language of the app.
 
    Save the settings. The app asks to restart. Tap **Yes**.
@@ -171,7 +171,7 @@ After opening the download link, a `.zip` file will be downloaded.
    Enter the following settings:
 
    - **Cloud server URL**: enter the URL of your Florisoft environment.
-   - **Release channel**: usually enter `latest`. Use `update` only when Florisoft asks you to use an update or test version.
+   - **Release channel**: if no channel has been configured, `latest` is shown by default. An existing channel is retained. Use `update` only when Florisoft asks you to use an update or test version.
    - **Language**: select the display language of the app.
 
    Save the settings afterwards.

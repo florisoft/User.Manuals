@@ -57,13 +57,13 @@ There is no need to manually move the contents of the *update* and *latest* fold
 
 ### Setting Release Channels in the Apps
 
-*You set the release channel in the Hub app. Follow the steps below to do this:*
+*You set the release channel in the Hub app. If no channel has been configured, `latest` is shown by default. An existing channel is retained. Follow the steps below to check or change the channel:*
 
 |Step|Explanation|
 |:-:|:--|
 |**1**|In the Hub app, click on the hamburger menu in the top right corner of your screen.<details><summary><b>Click here for your example!</b></summary><img src="Media/App Management/3.png" height=350px></details>|
 |**2**|Then click on the gear icon to go to the settings.<details><summary><b>Click here for your example!</b></summary><img src="Media/App Management/4.png" height=350px></details>|
-|**3**|Enter **update** or **latest** in the *Release Channel* field.<details><summary><b>Click here for your example!</b></summary><img src="Media/App Management/5.png" height=350px></details>|
+|**3**|Check the *Release Channel* field and change it to **update** or **latest** if needed.<details><summary><b>Click here for your example!</b></summary><img src="Media/App Management/5.png" height=350px></details>|
 |**4**|Click *Save*. You will now be asked to restart the app. Click *Yes*.<details><summary><b>Click here for your example!</b></summary><img src="Media/App Management/6.png" height=350px></details>|
 
 Use *update* only on test devices that connect to the update cloud server. Use *latest* for regular production devices.
