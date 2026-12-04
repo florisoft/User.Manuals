@@ -1,0 +1,10 @@
+# Veelvoorkomende problemen oplossen
+
+[Overzicht](README.md) · [English](../../en/troubleshooting/common-problems.md)
+
+Begin bij wat je op het scherm ziet. Met de controles hieronder kun je de oorzaak vaak verder afbakenen.
+
+- **Ik zie geen plusknoppen in de preview.** Controleer of je in de editor bent en of [snelle acties](../editor/quick-actions.md) aan staan. Je kunt ook via de Navigator een component toevoegen.
+- **Een onderdeel staat anders op mijn telefoon.** Open de [schermformaatknoppen](../editor/device-visibility.md) en controleer de indeling en zichtbaarheid voor mobiel.
+- **Mijn wijziging is nog niet zichtbaar voor bezoekers.** Bekijk [Opslaan en publiceren](../pages/save-publish.md) en controleer of de wijziging gereed is om live te gaan.
+- **Een afbeelding laadt niet.** Controleer of het bestand onder [Media](../media/library.md) beschikbaar is en of het onderdeel dat bestand gebruikt.

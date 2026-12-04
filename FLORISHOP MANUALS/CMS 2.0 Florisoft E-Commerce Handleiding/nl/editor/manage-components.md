@@ -1,0 +1,16 @@
+# Onderdelen toevoegen en ordenen
+
+[Overzicht](README.md) · [English](../../en/editor/manage-components.md)
+
+Een component is een onderdeel van een pagina, zoals een kop, afbeelding of formulier. Gebruik de Navigator om de onderdelen terug te vinden.
+
+1. Klik naast de juiste pagina of groep op **Component toevoegen**, of gebruik een **+** in de preview als [snelle acties](quick-actions.md) aan staan.
+2. Typ de naam in het zoekveld van de componentkiezer. Klik op de **+** bij het gewenste resultaat.
+3. Selecteer het toegevoegde onderdeel om de instellingen te bekijken.
+4. Gebruik **Drag & Drop** als je onderdelen met de muis wilt verslepen. Controleer daarna de volgorde in de Navigator en in het paginavoorbeeld.
+
+Gebruik [Layout](../components/basic/layout.md) om meerdere onderdelen in een sectie te groeperen, sub-Layouts te maken en de breedte per blok in te stellen.
+
+![Markering 1 toont waar je begint als je een onderdeel aan de pagina wilt toevoegen.](../../assets/screenshots/guides/navigator.nl.png)
+
+Markering 1 toont waar je begint als je een onderdeel aan de pagina wilt toevoegen.

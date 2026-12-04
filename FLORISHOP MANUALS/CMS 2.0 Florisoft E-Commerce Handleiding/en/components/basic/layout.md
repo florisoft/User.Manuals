@@ -1,0 +1,100 @@
+# Layout
+
+[Basic](README.md) · [Nederlands](../../../nl/components/basic/layout.md)
+
+**Layout** is the building block you use to structure a page. Use it to group components, such as an image beside text, or give an entire section a shared background. You can also place several Layouts inside another Layout. Each block can then have its own content, width, and arrangement.
+
+## Where to find this component
+
+Open the page in the CMS editor. In **Navigator** on the right, click the add-component button beside the page or group. Search for **Layout**. See [Add and arrange components](../../editor/manage-components.md) if you need help finding the controls.
+
+![Layout component tile with its icon in the center and the add button in the lower right.](../../../assets/screenshots/components/layout/picker.en.jpg)
+
+The **Layout** tile in the component picker. Click **+** in the lower right to add the component.
+
+## Build a section with nested Layouts
+
+1. Add **Layout** to the page for the entire section. This is the outer Layout.
+2. Click the add-component button beside that Layout in **Navigator**. Add another **Layout** inside it.
+3. Add a second nested Layout beside the first in the same way. Check that both are indented one level under the outer Layout.
+4. Click the add-component button beside the first nested Layout and add [Paragraph](../get-started/paragraph.md) for a short explanation.
+5. Add [Image](../media/image.md) to the second nested Layout and choose an image. Use [Header](../get-started/header.md) if you also want a heading above the explanation.
+
+![The outer Layout contains two nested Layouts. The first contains Paragraph and the second contains Image.](../../../assets/screenshots/components/layout/nested-layouts.en.jpg)
+
+Use the **outer Layout** to set how the nested Layouts are arranged together. Select a **nested Layout** to set its width or arrange the content inside it.
+
+## Choose between Flexbox and Grid
+
+Select the outer Layout in **Navigator** and open **Layout** in its settings. Under **Layout type**, use the columns icon for **Flexbox** or the grid icon for **Grid**.
+
+| Layout type | When to use it |
+| --- | --- |
+| **Flexbox** | For items arranged in a row or column. For example, place a block of text beside an image, or stack a heading, text, and a button. |
+| **Grid** | For blocks arranged across rows and columns. For example, align a set of category cards in a regular pattern. |
+
+![Under Layout type, Flexbox is selected using the left icon.](../../../assets/screenshots/components/layout/flex-type.en.jpg)
+
+![Under Layout type, Grid is selected using the right icon.](../../../assets/screenshots/components/layout/grid-type.en.jpg)
+
+Use **Distribution** to position items within the available space and **Alignment** to line up their edges or centers.
+
+Under **Space between items**, choose **Small**, **Medium**, **Large**, or **Custom**. For **Custom**, enter a gap such as `16px`. Expand the field to set the row and column gaps separately. Check the result in the preview.
+
+![The Small, Medium, and Large presets appear beside the selected Custom option.](../../../assets/screenshots/components/layout/gap-size.en.jpg)
+
+With **Flexbox**, use **Flex direction** to place items next to one another or stack them. Use **Wrap** to set whether items can move to a new line when space is limited. With **Grid**, set the alignment and gaps for the grid. Flex direction and Wrap belong to Flexbox.
+
+## Divide the width between nested Layouts
+
+1. Select the first nested Layout in **Navigator**.
+2. Open **Layout** and set **Relative width** for the selected screen size. With **Flexbox**, use the slider from **1** to **12**. With **Grid**, click the block that matches the number of columns you want. For example, click the eighth block for **8 / 12**.
+3. Select the next nested Layout and set its own value. Use equal values for blocks that should share the space evenly. Give a block a higher value when it should use more of the same row.
+4. Check the proportions in the preview. The gaps between blocks and the available screen size affect how much room each block gets.
+
+![In Flexbox, the Relative width slider for the first nested Layout is set to 8.](../../../assets/screenshots/components/layout/relative-width.en.jpg)
+
+![With Grid, eight of the twelve Relative width blocks are selected. The value 8 / 12 appears below them.](../../../assets/screenshots/components/layout/grid-relative-width.en.jpg)
+
+For this example, use a **Flexbox** row. Set the nested Layout with **Paragraph** to **8** and the one with **Image** to **4**. This gives the explanation more room than the image. For three equal cards, try a **Grid** with three nested Layouts set to the same value, such as **4** each. Check in the preview how the cards are distributed across rows.
+
+**Size** controls the width of a Layout placed directly in a container, such as immediately under the page. Use **Relative width** on nested Layouts to divide the space *inside* the section.
+
+## Use a different layout on mobile
+
+1. Choose **Desktop** at the top of the editor and select the outer Layout.
+2. Open **Layout** and, for example, choose **Flexbox** with the row direction to show two blocks side by side.
+3. Choose **Mobile** at the top of the editor and reopen **Layout** for the same component.
+4. Under **Flex direction**, choose the column direction using the down arrow. The blocks stack on mobile.
+5. Check **Tablet** as well. At each screen size, review the order, text width, and gaps. Adjust the relative width for the selected size as needed.
+
+![In the mobile settings, the down arrow under Flex direction is selected for the column direction.](../../../assets/screenshots/components/layout/mobile-direction.en.jpg)
+
+See also [Screen sizes and visibility](../../editor/device-visibility.md) and [Style a component](../../editor/component-styling.md).
+
+## Set a link for each language
+
+1. Select **Layout** in **Navigator** and open **Link** in the settings.
+2. Choose the language under **Edit translations**.
+3. Enter the destination under **Link address** in that language’s column. Repeat for each language that needs a different destination.
+4. Open the page preview in each language and click the block to check the destination.
+
+![The translation screen shows different link addresses for Dutch and German.](../../../assets/screenshots/components/layout/translated-link.en.jpg)
+
+## Add a color overlay to the background
+
+1. Select the Layout and open the styling tab with the palette icon.
+2. Under **Background**, open **Overlay properties** and choose an **Overlay color**.
+3. Set **Overlay opacity**. At **0%** the overlay is transparent. At **100%** it is fully opaque. Try **45%** and check that text over the image remains readable.
+
+![The Overlay opacity slider is set to 45 percent.](../../../assets/screenshots/components/layout/overlay-opacity.en.jpg)
+
+## Set a background video
+
+1. Open **Media** in the **Layout** settings.
+2. Use **Change media** to select a video file from the media library, or enter a **Video URL** if you are using a video link.
+3. If needed, select a **Poster image** when that setting is available.
+4. Open the page preview and check that the video appears and the block content remains readable.
+
+![The Media section with the Change media button and the Video URL field.](../../../assets/screenshots/components/layout/background-video.en.jpg)
+

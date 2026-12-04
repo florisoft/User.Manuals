@@ -1,0 +1,10 @@
+# De titel en beschrijving voor zoekmachines aanpassen
+
+[Overzicht](README.md) · [English](../../en/pages/seo.md)
+
+SEO is de verzamelnaam voor instellingen die zoekmachines helpen begrijpen waar je pagina over gaat.
+
+1. Open de pagina in de editor en zoek **SEO** in de editorbalk.
+2. Schrijf een korte titel die de pagina herkenbaar maakt. Geef in de beschrijving aan wat een bezoeker op de pagina vindt.
+3. Bekijk eventuele instellingen voor indexering of het voorkeursadres van een pagina als die van toepassing zijn. Laat ze beoordelen als je twijfelt.
+4. Controleer je tekst en bewaar de wijziging via [Opslaan en publiceren](save-publish.md).
