@@ -1,58 +1,87 @@
-<img src="../../fslogo.png">
+<img src="../../fslogo.png" alt="Florisoft-logo">
 
 # Florisoft snelstart handleiding Floriday server
 
-:warning: **Deze handleiding gaat er vanuit dat u alle bestellijsten, voorraden, debiteuren en leveranciers correct heeft ingericht. Wanneer deze items correct geconfigureerd zijn kan u de onderstaande stappen uitvoeren om uw aanbod op het Floriday platform te zetten** :warning:
+Met deze snelstart controleert u de weg van bestelpartij naar Floriday-catalogus en vervolgens naar verkoopaanbod. Voor de basisinrichting en alle aanvullende opties gebruikt u de [volledige serverhandleiding](M%20-%20Handleiding%20Server.md).
 
-|:bulb:|Indien u zeker weet alles correct geconfigureerd te hebben maar het niet lukt om uw aanbod op Floriday the krijgen, lees dan [hier](#troubleshooting) wat u kan doen om te troubleshooten.|
+> **Vooraf:** de Floriday-leverancier, de Floriday-debiteur, de API-koppeling en de benodigde bestellijsten en voorraden moeten zijn ingericht. Begin bij voorkeur met één volledig ingevulde partij. Beschikbaarheid van aanvullende opties hangt af van uw Florisoft-versie.
+
+## Stap 1: kies hoe u de catalogus vult
+
+De catalogus bevat de productgegevens (**trade-items**). Voorraad, prijs en beschikbaarheid worden daarna als verkoopaanbod verwerkt.
+
+|Waar staan uw productgegevens?|Werkwijze|
 |:--|:--|
+|In een bestellijst|Onderhoud de bestelpartijen rechtstreeks in die lijst. Ga door met stap 2.|
+|Op voorraadpartijen|Selecteer de partijen in de voorraad en kies **Selectie overnemen als assortiment in de bestellijst**. Kies de doelbestellijst en controleer de bestelpartijen en hun koppeling.|
+|Op voorraadpartijen die regelmatig veranderen|Laat op de voorraadkaart onder **Bestellijst** de Floriday-doelbestellijst en **Update Floriday assortiment** instellen. Laat de timer **Floriday voorraad naar bestellijst actualiseren** uitvoeren vóór de Floriday-synchronisatie.|
+|Al in de Floriday-catalogus|Laat de omgekeerde inleesroute inrichten. Zie [Bestaande Floriday-catalogus inlezen](M%20-%20Handleiding%20Server.md#bestaande-floriday-catalogus-inlezen); dit is geen upload uit de bestellijst.|
 
-## Stap 1
+De Floriday-timer kan ontbrekende kwaliteitscode, inhoud bos, herkomstland en belading aanvullen als dat is ingericht. Dit geldt niet voor de handmatige overnamefunctie. Zie [de timerinstellingen](M%20-%20Handleiding%20Server.md#floriday-assortiment-automatisch-actualiseren).
 
-*Volg de onderstaande stappen:*
+## Stap 2: controleer de bestelpartij en toegang
 
-|Stap|Uitleg|
-|:-:|:--|
-|**1**|Zorg dat er aanbod in de desbetreffende bestellijst staat. (Dit komt op Floriday in de catalogus)|
-|**2**|In de aangemaakte floriday debiteur geef je middels de toegankelijke bestellijsten aan welke bestellijsten voor deze debiteur op de webshop te zien zijn. Dit kan een enkele bestellijst zijn of meerdere, let wel, al de bestelpartijen die in deze bestellijst actief zijn voor de webshop (s-vink) zullen op Floriday in de catalogus te zien zijn.|
-|**3**|De bestelpartijen moeten ook voorzien zijn van alle info ( als beschreven in de technische handleiding ), let hierbij op het aantal fusten per laag en aantal lagen per kar ( wat samen de inhoud per kar maakt ).|
-|**4**|Ook moeten op deze bestelpartijen de (per artikelgroep) verplichte (op Floricode te vinden) sorteringskenmerken gevuld zijn.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Snelstart NL/1.png"></details>|
-|**5**|De bestelpartijen moeten de leverancierscode van de Floriday leverancier ingevuld hebben of wanneer dit niet kan moeten de afwijkende leveranciers ingevuld zijn in de Floriday leverancier ( knop aanbod leveranciers )<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Snelstart NL/2.png"></details>|
+1. Controleer of de partij in de bedoelde bestellijst staat.
+2. Zet de bestellijst open via **Internet toegang → Deze bestellijst staat open op de webshop** en controleer **Openingstijden webshop**.
+3. Geef de bestellijst vrij bij de Floriday-debiteur onder **Internet → Internet toegang → Toegankelijke bestellijsten**.
+4. Controleer de **S-vink** en of de partij voor deze debiteur zichtbaar is.
+5. Controleer de leverancierscode. Als **Aanbod leveranciers** bij de Floriday-leverancier leeg is, wordt alleen de code van de koppelingsleverancier gebruikt. Als hier codes staan, moeten alle gewenste codes in die lijst staan, inclusief de eigen koppelingsleverancier als die mee moet.
+6. Log met de Floriday-debiteur in op uw eigen webshop en controleer of u de bestelpartij ziet. Zichtbaarheid alleen is nog geen garantie dat de partij geldig is voor Floriday.
 
-## Stap 2
+<details><summary><b>Voorbeeld verplichte sorteringen</b></summary><img src="Floriday Server/Snelstart NL/1.png" alt="Verplichte sorteringskenmerken bij het assortiment"></details>
 
-*Volg de onderstaande stappen:*
+Controleer vervolgens:
 
-|Stap|Uitleg|
-|:-:|:--|
-|**1**|Zorg dat er aanbod in de voorraad staat. ( dit komt in de directe verkoop - aanbod overzicht )|
-|**2**|In de aangemaakte floriday debiteur geef je middels de toegankelijke voorraden aan welke voorraden voor deze debiteur op de webshop te zien zijn. <br><br>**Belangrijk** in deze stap is dat de partijen in de voorraad een bestelpartijnummer ( kolom partijnr in de bestellijst en bestelpartijnr in de voorraad ) hebben dat overeenkomt met een partij in een bestellijst die ook open staat voor floriday .|
-|**3**|Wanneer we met 1 bestellijst en 1 voorraad voor floriday werken is het het makkelijkst om middels de 'Bestellingen overhevelen naar de voorraad' partijen van de bestellijst in de voorraad te krijgen, wanneer we deze functie gebruiken wordt automatisch de link gemaakt tussen de bestel en voorraad partij ( te zien aan een overeenkoment bestelpartijnr ).<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Snelstart NL/3.png"></details>|
-|**4**|Om deze functie te gebruiken moeten er eerst bestellingen op de partijen worden ingevuld ( het aantal dat je invult zal het aantal zijn dat de partij in de voorraad krijgt en dus wat je aanbiedt op Floriday) Middels onderstaande vink in de constanten kun je in de bestellijst aangeven dat er geen verdelingen moeten worden aangemaakt op de voorraadpartijen ( anders moet je deze bij alle regels gaan verwijderen om een postitief aantal in de voorraad te krijgen )<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Snelstart NL/4.png"></details>|
-|**5**|Wanneer er met meerdere bestellijsten/voorraden wordt gewerkt kan er voor gekozen worden om het bestelpartijnummer in de voorraad handmatig aan te passen of om simpelweg alle bestellijsten open te zetten op floriday.|
-|**6**|Wanneer partijen in een voorraad geen bestelpartijnummer hebben dat overeenkomt met een partij in de floriday catalogus ( bestellijst ) zullen deze niet op floriday komen.|
-|**7**|Zoals bij de bestelpartijen moeten de voorraadpartijen de leverancierscode van de Floriday leverancier ingevuld hebben of wanneer dit niet kan moeten de afwijkende leveranciers ingevuld zijn in de Floriday leverancier ( knop aanbod leveranciers )|
+|Gegevens|Controle|
+|:--|:--|
+|Artikel|Geldige productcode, juiste productsoort en omschrijving.|
+|Foto|Aanwezig en bruikbaar voor upload.|
+|Sorteringen|Vereiste codes én waarden op de juiste posities; controleer artikel of artikelgroep.|
+|Kwaliteit en herkomst|Kwaliteitscode, bijvoorbeeld A1 als dat klopt, en het juiste land van herkomst.|
+|Fust en bos|Juiste VBN-fustcode, inhoud fust en voor bloemen inhoud bos.|
+|Belading|Inhoud plaat en inhoud kar als **stuks**, passend bij het fust.|
 
-## Stap 3
+**Voorbeeld:** 80 stuks per fust, 400 stuks per plaat en 1.200 stuks per kar betekent 5 fusten per laag en 3 lagen per kar. Vul dus niet 5 en 3 in bij inhoud plaat en inhoud kar.
 
-*Volg de onderstaande stappen:*
+## Stap 3: synchroniseer en controleer de catalogus
 
-|Stap|Uitleg|
-|:-:|:--|
-|**1**|Synchroniseer het aanbod uit de bestellijst en voorraad via de API met Floriday.|
-|**2**|In de leverancier moeten er een aantal dingen correct zijn ingevuld. In de binnenkomende voorraad moet een aparte backupvoorraad zijn ingevuld, wanneer je hier de voorraad aangeeft waar je aanbod in staat zal deze bij elke keer opnieuw inlezen worden geleegd.|
-|**3**|De knop 'Aanbod leveranciers' opent een scherm waar je alle leveranciers kan invullen die afwijken van de vaste Floriday leverancier ( in de meeste gevallen FLDAY ) wanneer je dus partijen in je aanbod hebt staan waarvan de levcode niet FLDAY is vul je die afwijkende lev. code in dit scherm in. <Br><br>Wanneer je dit doet moet je wel zorgen dat de originele levcode er ook bij staat. Wanneer je geen afwijkende levcodes in je aanbod hebt kan dit scherm leeg blijven. LET OP! De leverancierscodes in dit scherm zijn hoofdlettergevoelig, wanneer je een levcode intikt in kleine letters wordt de levnaam wel netjes gevuld maar er wordt niks mee gedaan bij de synchronisatie.|
-|**4**|Wanneer je klaar bent om te synchroniseren druk je op de knop 'Partijen inlezen' en zul wanneer deze actie klaar is je aanbod op Floriday terugvinden.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Snelstart NL/5.png"></details>|
+1. Controleer bij de Floriday-leverancier of **Activeren voor voorraadkoppeling** aanstaat en de webservicegegevens juist zijn.
+2. Start **Partijen inlezen**.
+3. Controleer het artikel in de Floriday-catalogus.
+4. Ontbreekt het artikel? Open bij de leverancier **Open Webservice Logs** en zoek op het bestelpartijnummer en het synchronisatietijdstip. Herstel de gemelde oorzaak.
+
+<details><summary><b>Voorbeeld synchronisatie vanuit de leverancier</b></summary><img src="Floriday Server/Snelstart NL/5.png" alt="Floriday-leverancier met de synchronisatie-instellingen"></details>
+
+> **Een Floriday-GUID is geen uploadbevestiging.** Controleer ook het log en het artikel op Floriday. Een mislukte upload of update kan de markering **Floriday tradeitem geblokkeerd** aanzetten. Herstel eerst de oorzaak, haal daarna de blokkering weg en synchroniseer opnieuw.
+
+## Stap 4: publiceer het verkoopaanbod
+
+1. Controleer of de voorraad voor de webshop openstaat en voor de Floriday-debiteur is vrijgegeven via **Toegankelijke voorraden**.
+2. Controleer op de voorraadpartij het **bestelpartijnummer**, of bij de Floriday-timerroute het afzonderlijke **Floriday-bestelpartijnummer**. Als dit laatste nummer is gevuld, gebruikt de koppeling het met voorrang. Het nummer moet verwijzen naar het juiste gepubliceerde catalogusartikel.
+3. Werkt u vanuit de bestellijst, dan kunt u partijen met **Bestellingen overhevelen naar de voorraad** in de voorraad aanmaken. Controleer daarna de gekoppelde partij en de werkelijk beschikbare aantallen. Afhankelijk van de inrichting worden ook verdelingen aangemaakt; die beïnvloeden het vrije aantal. Laat bij een onverwacht aantal de overhevelinstellingen controleren.
+4. Controleer leveranciersselectie, prijs, beschikbaar aantal en aanbodperiode. Kies bij de leverancier het juiste Floriday-warehouse. Houd de **Binnenkomende voorraad** als aparte back-upvoorraad.
+5. Voer **Partijen inlezen** uit en controleer nu ook het verkoopaanbod op Floriday.
+
+## Stap 5: geef wijzigingen aan bestaande artikelen door
+
+1. Laat bij de leverancier onder **Webservice → Webservice Specifiek** de optie **Catalogus artikelen op Floriday bijwerken** controleren.
+2. Zet op de gewijzigde bestelpartij **Update Floriday trade item** aan als dit nog niet is gebeurd. Controleer of **Floriday tradeitem geblokkeerd** uitstaat.
+3. Wilt u een gewijzigde foto doorgeven, dan is daarnaast **Ook foto's bijwerken** nodig.
+4. Synchroniseer en controleer het resultaat. Bij een geslaagde artikelupdate gaat de markering **Update Floriday trade item** weer uit.
+
+De optie **Supplylines aanmaken als Catalogus prijzen** gaat over prijs en beschikbaarheid uit de voorraad. Daarmee wordt een ontbrekend catalogusartikel niet aangemaakt.
 
 ## Troubleshooting
 
-*Wanneer je na de synchronisatie geen aanbod op Floriday ziet kun je de onderstaande stappen doorlopen om te bepalen waarom dit het geval is.*
+|Waar stopt het proces?|Eerst controleren|
+|:--|:--|
+|Geen bestelpartij in de lijst|Vulroute, doelbestellijst, timer en meldingen over overgeslagen voorraadpartijen.|
+|Wel in de lijst, niet op de webshop|Toegankelijke lijsten, openingstijden, S-vink en zichtbaarheidsinstellingen van de debiteur.|
+|Wel zichtbaar, niet in de catalogus|Leveranciersselectie, verplichte gegevens, leverancierslog en uploadblokkering.|
+|Bestaand artikel of foto verandert niet|Update-opties bij de leverancier én de markering op de bestelpartij.|
+|Wel catalogus, geen verkoopaanbod|Gebruikt bestelpartijnummer, toegankelijke voorraad, leveranciersselectie, warehouse, prijs, aantal en periode.|
+|Kopen komen op de Floriday-debiteur binnen|Laat de GLN-/veilingkoperkoppeling naar de juiste debiteur controleren. Zie [Koppelen van veilingkopers aan debiteuren](M%20-%20Handleiding%20Server.md#koppelen-van-veilingkopers-aan-debiteuren).|
 
-|Stap|Uitleg|
-|:-:|:--|
-|**1**|Log met de Floriday debiteur in op je eigen webshop. Wanneer het aanbod dat je op Floriday verwacht niet op je eigen webshop te zien is kan het zijn dat je webshop offline is of de voorraden om een of andere reden niet online staan voor deze debiteur.|
-|**2**|Wanneer het beoogde aanbod wel op je webshop te zien is kun je kijken of de webservice in de Floriday leverancier niet toevallig uit staat.|
-|**3**|Als bovenstaande niet het geval is kijken we eerst of de partijen uit de bestellijst wel in de catalogus zijn gekomen dit kun je zien door de Floriday GUID aan te zetten, als de partijen wel een GUID hebben zijn ze waarschijnlijk wel op Floriday te zien. Wanneer partijen wel een GUID hebben maar toch niet in de catalogus te zien zijn kun je proberen de GUID van de partijen te resetten ( Partijen selecteren, vervolgens opties --> reset Floriday Guids ) en opnieuw partijen inlezen. <br><br> Wanneer de partijen nu ( nog steeds) geen GUID krijgen zal er waarschijnlijk iets aan de sorteringskenmerken, Inhoud plaat/kar of leverancierscode mankeren. Loop na of alles volledig is ingevuld en of de e.v.t. afwijkende leverancierscode staat ingevuld bij de constanten --> organen --> leveranciers --> floriday leverancier --> knop aanbod leveranciers.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Snelstart NL/6.png"></details>|
-|**4**|Wanneer je aanbod uit de bestellijsten wel in de catalogus staat maar er geen partijen in de directe verkoop komen heeft dat waarschijnlijk te maken met het bestelpartijnr. op de voorraadpartij dat niet overeenkomt met hetzelfde artikel in de catalogus/bestellijst. Wat ook een reden kan zijn is dat, zoals ook beschreven bij stap 3, de levcode van de voorraadpartij niet is toegevoegd bij het aanbod leveranciers op de floriday leverancier. Ook in de voorraad kunnen we kolommen aanzetten om te zien of partijen zijn gesynchroniseerd ( Floriday Batch GUID ) en kunnen we de GUID's resetten wanneer nodig, zie onderstaand.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src=""></details>|
-|**5**|Wanneer bovenstaande stappen zijn doorlopen en er staat nog steeds geen aanbod op Floriday kan er het best even met support worden gebeld.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Snelstart NL/7.png"></details>|
-|**6**|Er wordt netjes gekocht van Floriday maar de kopen komen in de voorraad/Pickorders met de floriday debiteur als debnr. In dit geval is het debnr van de koper van de partij in florisoft niet gekoppeld aan een veilingkoper. <br><br>Het ordernummer van de verdeling/pickorder is in deze gevallen het veilingkopersnummer van de koper, deze kun je opzoeken in de organen --> veilingkopers en in dit scherm koppelen aan een debiteur in je systeem. <br><br>Afhankelijk van je florisoft versie kan het ook al zijn dat het systeem de kopersnaam al heeft opgezocht a.d.h.v. het kopersnummer, wanneer dit het geval is kun je al wel zien wie de partij gekocht hebt maar moet je nog wel het veilkopersnummer koppelen aan een debiteur.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Snelstart NL/8.png"></details>|
+**Reset Floriday GUIDs** is geen standaard herstelstap. De reset verwijdert alleen de lokale koppeling; bestaand aanbod op Floriday blijft bestaan en kan opnieuw aanmaken blokkeren. Gebruik dit uitsluitend na controle en afstemming. Zie [de volledige herstelprocedure](M%20-%20Handleiding%20Server.md#partijen-nogmaals-uploaden-naar-floriday).
+
+Blijft het probleem bestaan, geef support dan het bestelpartijnummer, de gekozen vulroute, het synchronisatietijdstip en de relevante foutmelding door.

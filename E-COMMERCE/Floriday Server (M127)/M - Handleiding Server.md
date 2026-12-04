@@ -2,26 +2,61 @@
 
 # Handleiding Floriday Server
 
-In deze handleiding leest u wat er benodigd is om een koppeling met Floriday in te richten voor de kwekeromgeving. Vervolgens wordt er stapsgewijs uitgelegd welke instellingen er benodigd zijn en waar deze te vinden zijn. Vervolgens zal er uitgelegd worden hoe deze synchronisatie met Floriday werkt.
+Met Floriday Server richt u de koppeling met de kwekeromgeving van Floriday in. Deze handleiding beschrijft de basisinrichting, de manieren om de catalogus te vullen en de controles wanneer artikelen of aanbod ontbreken.
+
+De beschreven aanvullende opties zijn afhankelijk van uw Florisoft-versie. Laat ontbrekende instellingen door uw beheerder of Florisoft controleren.
 
 ## Inhoudsopgave
 
-[Aanmaken van een bestellijst](#aanmaken-van-een-bestellijst)  
-[Aanmaken van een voorraad](#aanmaken-van-een-voorraad)  
-[Aanmaken van een debiteur](#aanmaken-van-een-debiteur)  
-[Instellen van een debiteur](#instellen-van-een-debiteur)  
-[Aanmaken van een back-up voorraad](#aanmaken-van-een-back-up-voorraad)  
-[Koppelen van veilingkopers aan debiteuren](#kopelen-van-veilingkopers-aan-debiteuren)  
-[Verplichte waarde voor bestelpartijen](#verplichte-waarde-voor-bestelpartijen)  
-[Aanvragen API key](#aanvragen-api-key)  
-[Partijen nogmaals uploaden naar Floriday nadat je ze daar hebt verwijderd](#partijen-nogmaals-uploaden-naar-floriday-nadat-je-ze-daar-hebt-verwijderd)  
+- [Catalogus en verkoopaanbod](#catalogus-en-verkoopaanbod)
+- [Kiezen hoe u de catalogus vult](#kiezen-hoe-u-de-catalogus-vult)
+- [Aanmaken van een bestellijst](#aanmaken-van-een-bestellijst)
+- [Catalogus vullen vanuit de bestellijst](#catalogus-vullen-vanuit-de-bestellijst)
+- [Assortiment overnemen vanuit de voorraad](#assortiment-overnemen-vanuit-de-voorraad)
+- [Floriday-assortiment automatisch actualiseren](#floriday-assortiment-automatisch-actualiseren)
+- [Bestaande Floriday-catalogus inlezen](#bestaande-floriday-catalogus-inlezen)
+- [Aanmaken van een voorraad](#aanmaken-van-een-voorraad)
+- [Aanmaken van een debiteur](#aanmaken-van-een-debiteur)
+- [Instellen van een debiteur](#instellen-van-een-debiteur)
+- [Aanmaken van een leverancier](#aanmaken-van-een-leverancier)
+- [Aanmaken van een back-up voorraad](#aanmaken-van-een-back-up-voorraad)
+- [Koppelen van veilingkopers aan debiteuren](#koppelen-van-veilingkopers-aan-debiteuren)
+- [Verplichte waarde voor bestelpartijen](#verplichte-waarde-voor-bestelpartijen)
+- [Aanvragen API-key](#aanvragen-api-key)
+- [Synchroniseren en wijzigingen doorgeven](#synchroniseren-en-wijzigingen-doorgeven)
+- [Problemen met de catalogus oplossen](#problemen-met-de-catalogus-oplossen)
+- [Partijen nogmaals uploaden naar Floriday](#partijen-nogmaals-uploaden-naar-floriday)
+
+## Catalogus en verkoopaanbod
+
+De synchronisatie bestaat uit twee onderdelen. Controleer ze afzonderlijk:
+
+|Onderdeel|Bron in Florisoft|Resultaat op Floriday|
+|:--|:--|:--|
+|**Catalogus**|Bestelpartijen uit bestellijsten die voor de Floriday-debiteur toegankelijk zijn.|Catalogusartikelen, ook **trade-items** genoemd, met productkenmerken, foto en belading.|
+|**Verkoopaanbod**|Voorraadpartijen die voor dezelfde debiteur toegankelijk zijn en aan een catalogusartikel gekoppeld zijn.|Beschikbare aantallen, prijzen en aanbodperiode voor kopers.|
+
+**Een artikel in de catalogus betekent dus nog niet dat het te koop staat.** Een voorraadpartij met prijs en aantal kan omgekeerd pas worden aangeboden wanneer het bijbehorende catalogusartikel bestaat.
+
+Bij de gewone koppeling verwijst het **bestelpartijnummer** op de voorraadpartij naar de bestelpartij. Bij het automatisch actualiseren van Floriday-assortiment kan daarnaast een afzonderlijk **Floriday-bestelpartijnummer** worden gevuld. Wanneer dit laatste nummer is gevuld, gebruikt de Floriday-koppeling dit met voorrang. Alleen hetzelfde artikelnummer of dezelfde omschrijving is geen koppeling.
+
+## Kiezen hoe u de catalogus vult
+
+|Uw werkwijze|Te gebruiken route|Aandachtspunt|
+|:--|:--|:--|
+|U onderhoudt een vast assortiment in een bestellijst.|[Catalogus vullen vanuit de bestellijst](#catalogus-vullen-vanuit-de-bestellijst).|De bestellijst en iedere te publiceren partij moeten toegankelijk en volledig zijn.|
+|De juiste productgegevens staan al op voorraadpartijen.|[Assortiment overnemen vanuit de voorraad](#assortiment-overnemen-vanuit-de-voorraad).|Controleer de doelbestellijst en de ontstane koppeling.|
+|Uw assortiment moet regelmatig vanuit de voorraad worden aangevuld.|[Floriday-assortiment automatisch actualiseren](#floriday-assortiment-automatisch-actualiseren).|Hiervoor zijn voorraadinstellingen en een timerproces nodig; de upload naar Floriday is een volgende stap.|
+|De catalogus wordt al in Floriday onderhouden en moet in Florisoft beschikbaar komen.|[Bestaande Floriday-catalogus inlezen](#bestaande-floriday-catalogus-inlezen).|Dit is de omgekeerde richting. Bestaande bestelpartijen worden hiermee niet bijgewerkt.|
+
+Gebruikt u Floriday uitsluitend voor **Connect-afrekening**? Daarvoor bestaat een aparte route met een doelbestellijst en een template voor ontbrekende gegevens. Zie [Floriday Connect transactions](M127%20-%20Floriday%20Connect%20transactions%20NL.md). De Connect-template vult niet automatisch alle ontbrekende gegevens aan bij de gewone catalogusupload.
 
 
 ## Aanmaken van een bestellijst
 
-De bestellijst wordt gebruikt voor het vullen van de Catalogus op Floriday. Hiervoor kan een bestaande bestellijst gebruikt worden of een nieuwe voor worden aangemaakt. Deze bestellijst zal uiteindelijk gebruikt worden om bestellingen over te hevelen naar de voorraad. Het is belangrijk dat artikelen voorzien zijn van de leverancierscode die aangemaakt is om te synchroniseren, of binnen de ingestelde aanbod leveranciers aanwezig is.
+De bestellijst vormt de bron voor de catalogus op Floriday. U kunt een bestaande lijst gebruiken of een aparte Floriday-bestellijst aanmaken. Voorraad kan vanuit deze bestellijst ontstaan door overhevelen, maar u kunt ook vanuit bestaande voorraad assortiment in de bestellijst aanmaken. Kies de route die bij uw werkwijze past.
 
-*Volg de onderstaande stappen om een bestellijst om een bestellijst in te stellen:*
+*Volg de onderstaande stappen om een bestellijst in te stellen:*
 
 |Stap|Uitleg|
 |:--|:--|
@@ -30,18 +65,111 @@ De bestellijst wordt gebruikt voor het vullen van de Catalogus op Floriday. Hier
 |**3**|Zet hier de instelling "**Deze bestellijst staat open op de webshop**" aan door een vinkje te plaatsen.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Server NL/1.png"></details>|
 |**4**|Zorg er voor dat de instelling **Openingstijden webshop** een passende openingstijd heeft zoals *Altijd open 99*.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Server NL/2.png"></details>|
 
+## Catalogus vullen vanuit de bestellijst
+
+Voer deze stappen uit nadat de bestellijst, de Floriday-debiteur en de Floriday-leverancier zijn ingericht.
+
+1. Vul de gekozen bestellijst met de bestelpartijen die u op Floriday wilt publiceren. Gebruik bij voorkeur eerst één volledig ingevulde partij om de inrichting te controleren.
+2. Controleer bij de bestellijst **Internet toegang → Deze bestellijst staat open op de webshop** en de **Openingstijden webshop**.
+3. Open de Floriday-debiteur via **Constanten → Organen → Debiteurgegevens → Debiteuren**. Geef onder **Internet → Internet toegang → Toegankelijke bestellijsten** de juiste lijst of lijsten vrij. Alleen de lijst voor de webshop openzetten is niet voldoende.
+4. Controleer of de partij actief is voor de webshop (**S-vink**) en voor deze debiteur zichtbaar is. Controleer zo nodig ook de toegangs- en zichtbaarheidsinstellingen van de partij en de lijst.
+5. Controleer de leverancierscode op de partij. Als **Aanbod leveranciers** bij de Floriday-leverancier leeg is, wordt alleen de code van de koppelingsleverancier gebruikt. Als u hier codes invult, bepaalt die lijst welke codes worden meegenomen. Neem dan ook de eigen koppelingsleverancier op wanneer die partijen mee moeten.
+6. Vul alle [verplichte gegevens](#verplichte-waarde-voor-bestelpartijen) in. Let vooral op foto, sorteringscodes én bijbehorende waarden, kwaliteitscode, inhoud per fust en belading.
+7. Log ter controle met de Floriday-debiteur in op uw eigen webshop. Ziet u de partij daar niet, herstel dan eerst de toegang of zichtbaarheid. Controleer daarnaast de leveranciersselectie uit stap 5; die kan de selectie voor Floriday verder beperken.
+8. Start bij de Floriday-leverancier **Partijen inlezen**. Controleer vervolgens het artikel in de Floriday-catalogus en de meldingen in het leverancierslog.
+
+> **Controle:** een gevuld Floriday-GUID is op zichzelf geen bewijs van een geslaagde upload. De koppeling kan al een identificatie hebben aangemaakt voordat Floriday het artikel accepteert. Controleer ook het uploadresultaat en de catalogus op Floriday.
+
+## Assortiment overnemen vanuit de voorraad
+
+Als de productgegevens al op de voorraad staan, kunt u die gebruiken om bestelpartijen aan te maken.
+
+1. Open de betreffende voorraad en selecteer de gewenste voorraadpartijen.
+2. Kies **Selectie overnemen als assortiment in de bestellijst**.
+3. Kies de doelbestellijst voor het Floriday-assortiment.
+4. Controleer de aangemaakte of teruggevonden bestelpartijen. Of een bestaande partij wordt hergebruikt, hangt af van de ingestelde zoekwijze. Laat uw beheerder deze controleren wanneer iedere uitvoering nieuwe of onjuiste regels oplevert.
+5. Controleer het **bestelpartijnummer** op de voorraadpartij. Bij deze handmatige route wordt de gewone koppeling gevuld als deze leeg is, of wanneer de voorraadinstelling voorschrijft altijd opnieuw te koppelen. Een bestaande koppeling wordt dus niet in alle gevallen vervangen.
+6. Controleer zichtbaarheid en verplichte gegevens in de doelbestellijst en voer daarna **Partijen inlezen** uit bij de Floriday-leverancier.
+
+Bij het overnemen kunnen partijen worden overgeslagen, bijvoorbeeld door instellingen voor nulpartijen, ontbrekende foto's, een minimumaantal kolli of ontbrekend land van herkomst. Controleer de getoonde meldingen als niet alle geselecteerde partijen in de bestellijst terechtkomen.
+
+> **Let op:** de aanvullende standaardwaarden en beladingsberekening hieronder gelden voor de specifieke Floriday-timerroute. De handmatige functie vult deze niet op dezelfde manier aan.
+
+## Floriday-assortiment automatisch actualiseren
+
+Met het timerproces **Floriday voorraad naar bestellijst actualiseren** kunt u assortiment vanuit voorraadpartijen in een aangewezen bestellijst laten aanmaken of actualiseren.
+
+### Voorraad en timer instellen
+
+1. Open de voorraad via **Constanten → Locaties → Voorraden → Voorraden**.
+2. Ga naar het tabblad **Bestellijst**.
+3. Kies bij **Floriday** de doelbestellijst en zet **Update Floriday assortiment** aan. Beide moeten zijn ingevuld voor verwerking door deze timer.
+4. Laat uw beheerder het proces **Floriday voorraad naar bestellijst actualiseren** in de timer instellen. Laat dit uitvoeren vóór de synchronisatie met de Floriday-leverancier.
+5. Laat de zoekwijze voor bestaande bestelpartijen controleren. De instelling **PartijNaarBestelSeekType** bepaalt of bijvoorbeeld op bestelpartijnummer of op artikelkenmerken wordt gezocht. Een eventuele gebruikersinstelling kan de systeeminstelling vervangen.
+6. Controleer na uitvoering zowel de doelbestellijst als het afzonderlijke **Floriday-bestelpartijnummer** op de voorraadpartij. Het gewone bestelpartijnummer kan daarnaast blijven bestaan.
+7. Voer de [cataloguscontroles](#catalogus-vullen-vanuit-de-bestellijst) uit en start daarna de synchronisatie met Floriday.
+
+**Deze timer vult de bestellijst; hij publiceert het resultaat niet zelf op Floriday.** De doelbestellijst moet dus nog steeds voor de Floriday-debiteur openstaan en geldige bestelpartijen bevatten.
+
+### Ontbrekende gegevens aanvullen
+
+Laat uw beheerder of Florisoft de volgende instellingen onder **Backoffice → Sales** controleren. Dit zijn aanvullingen voor ontbrekende waarden in de Floriday-timerroute; vul alleen productinhoudelijk juiste standaardwaarden in.
+
+|Instelling|Werking|
+|:--|:--|
+|`FloridayAssortment_CreateOrderParcel_DefaultQualityCode`|Vult een lege kwaliteitscode op de bestelpartij aan.|
+|`FloridayAssortment_CreateOrderParcel_DefaultBunchContent`|Vult inhoud bos aan wanneer deze nul is en de ingestelde standaard groter dan nul is.|
+|`FloridayAssortment_CreateOrderParcel_DefaultCountryOfOrigin`|Vult een leeg land van herkomst op de bestelpartij aan. Een gevulde standaard voorkomt in deze route ook dat de partij uitsluitend wegens ontbrekend herkomstland wordt overgeslagen.|
+|`FloridayAssortment_CreateOrderParcel_TrolleyContentCalculation`|Met **Geavanceerde Berekening** wordt een ontbrekende inhoud kar berekend uit de lengte en de inhoud per laag. Met **Geen** wordt deze extra berekening niet uitgevoerd.|
+
+Wanneer **Inhoud plaat** nul is, probeert deze timer die te berekenen als **standaard fusten per laag van het fust × inhoud per fust**. Daarvoor moet bij het gebruikte fust een bruikbaar aantal fusten per laag zijn vastgelegd.
+
+Bij **Geavanceerde Berekening** geldt voor een ontbrekende inhoud kar:
+
+|Lengte van de voorraadpartij|Aantal lagen waarmee wordt gerekend|
+|:--|:--|
+|Kleiner dan 55|3|
+|55 tot en met 120|2|
+|Groter dan 120|1|
+
+**Inhoud kar = aantal lagen × inhoud plaat.** Controleer de lengte en de werkelijke belading. Ook een ontbrekende lengte kan anders een berekening opleveren die niet bij het product past. Een foto, geldige productcode en verplichte sorteringskenmerken moeten nog steeds beschikbaar zijn.
+
+### Bestaande regels en selecties
+
+De algemene instellingen voor het overnemen van voorraad naar bestellijst werken ook door in deze route. Laat bij ongewenst gedrag onder andere **PartijNaarBestelExtraInfo** (extra partijgegevens overnemen), **PartijNaarBestelSelectType** (actief zetten) en **PartijNaarBestelDeselect** (niet-verwerkte regels deactiveren) controleren.
+
+> **Let op bij meerdere bronvoorraden:** wanneer **PartijNaarBestelDeselect** actief is, kan een uitvoering andere regels in de doelbestellijst deactiveren. Laat de inrichting controleren voordat meerdere bronvoorraden dezelfde doelbestellijst actualiseren. Deze deactivering is geen opdracht om het catalogusartikel op Floriday te verwijderen.
+
+## Bestaande Floriday-catalogus inlezen
+
+Deze route haalt catalogusartikelen **van Floriday naar Florisoft**. Gebruik haar wanneer de catalogus al op Floriday wordt beheerd; het is geen herstelknop voor een mislukte upload uit een bestellijst.
+
+Laat bij de Floriday-leverancier onder **Webservice → Webservice Specifiek** de volgende instellingen controleren:
+
+1. **Kweker artikelnummer hanteren in plaats van bestel partijnr als artikelcode op Floriday**.
+2. **Tradeitems inlezen van Floriday (moet in combinatie met kweker artnr hanteren)**.
+3. **Tradeitems inlezen naar bestellijst**, met de gewenste doelbestellijst.
+
+Controleer ook het ingestelde Floriday-warehouse en voer **Partijen inlezen** uit. In deze synchronisatieroute volgt het verwerken van de ingelezen trade-items na het voorraadgebonden aanbod; zonder ingesteld warehouse wordt die vervolgstap niet bereikt.
+
+Bij de verwerking worden nieuwe bestelpartijen aangemaakt voor nog niet aanwezige leveranciersartikelcodes in die doelbestellijst. Het bijbehorende artikel moet in Florisoft bestaan; het trade-item moet een foto en een belading hebben. Verwijderde Floriday-artikelen worden overgeslagen. Bestaande bestelpartijen met dezelfde leveranciersartikelcode worden hierbij niet bijgewerkt.
+
+Laat deze route en een eventuele uploadroute door Florisoft op elkaar afstemmen. Wijzig de keuze voor de artikelcode niet zomaar bij een bestaande koppeling: die code bepaalt mede hoe bestaande artikelen worden herkend.
+
 ## Aanmaken van een voorraad
 
-De voorraad wordt gebruikt om het aanbod te publiceren op Floriday voor de kopers. Ook hier is het belangrijk dat de artikelen die gepubliceerd worden, gekoppeld zijn aan de gebruikte leverancier om te synchroniseren of in de aanbod leveranciers aanwezig is. Omdat Floriday werkt op basis van de Catalogus die vanuit Florisoft als bestellijst gebruiken, is het belangrijk dat de artikelen in de voorraad een match hebben met de gepubliceerde bestellijst. Het bestelpartijnummer van de voorraad moet een match hebben met de artikelen in de bestellijst. Is deze relatie er niet dan worden de artikelen uit de voorraad niet gepubliceerd op Floriday.
+De voorraad levert het verkoopaanbod voor kopers. De voorraadpartijen moeten voor de Floriday-debiteur toegankelijk zijn, binnen de leveranciersselectie vallen en naar een gepubliceerd catalogusartikel verwijzen. Controleer daarvoor het gewone bestelpartijnummer of, wanneer gevuld, het afzonderlijke Floriday-bestelpartijnummer. Zie [Catalogus en verkoopaanbod](#catalogus-en-verkoopaanbod).
 
 |Stap|Uitleg|
 |:--|:--|
-|**1**|Open uw constantenscherm nen navigeer naar het volgende pad:<br>**Locaties→Voorraden→Voorraden**<br>U kan er hier voor kiezen om een aparte voorraad aan te maken dmv. de + knop of een voorraadkaart te openen.|
+|**1**|Open uw constantenscherm en navigeer naar het volgende pad:<br>**Locaties→Voorraden→Voorraden**<br>U kan er hier voor kiezen om een aparte voorraad aan te maken dmv. de + knop of een voorraadkaart te openen.|
 |**2**|In de voorraadkaart navigeert u naar het volgende pad:<Br>**Webwinkel→(In het tabje) Algemeen**<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Server NL/3.png"></details>|
 |**3**|Zet een vinkje bij de instelling **Deze voorraad staat open op de webshop**.|
 |**4**|Zorg dat er bij de instelling **Openingstijden** een passende tijd staat, bijvoorbeeld *"altijd open 99"*.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Server NL/4.png"></details>|
 
-Op basis van de bestellijst dienen voorraadpartijen aangemaakt te worden ( door bijv. overhevelen ). Alle verplichte velden zijn nodig voor de catalogus. Voorraad aanbod heeft minimale informatie nodig ( prijs, totaal aantal stelen, periode van aanbieden )
+U kunt voorraadpartijen aanmaken door bestellingen uit de bestellijst over te hevelen. Heeft u al voorraad, dan kunt u de omgekeerde route gebruiken om assortiment in de bestellijst aan te maken. Controleer in beide gevallen de koppeling, de prijs, het beschikbare aantal en de aanbodperiode.
+
+> **Let op bij overhevelen:** afhankelijk van de inrichting worden ook verdelingen aangemaakt. Die beïnvloeden het vrije aantal. Controleer de overhevelinstellingen wanneer de partij wel in de voorraad staat, maar niet het verwachte beschikbare aantal heeft.
 
 ## Aanmaken van een debiteur
 
@@ -61,9 +189,9 @@ Aangezien Florisoft gebruik maakt van een interne bestellijst- en voorraadkoppel
 |**1**|Open uw constantenscherm en navigeer naar het volgende pad:<Br>**Organen→Debiteurgegevens→Debiteuren**<br>*Open een debiteur of maak deze aan dmv. de + knop.*<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Server NL/5.png"></details>|
 |**2**|In de debiteurkaart navigeert u naar het volgende pad:<br>**Internet→Internet toegang**<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Server NL/6.png"></details>|
 |**3**|Klik op de knop **Toegankelijke bestellijsten** en zorg er voor dat deze debiteur rechten heeft op de eerder ingestelde bestellijst.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Server NL/6.png"></details>|
-|**4**|Klik op de knop **Toegankelijke voorraden**, zorg er voor dat de ze debiteur rechten heeft op de eerder ingestelde voorraad.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Server NL/6.png"></details>|
+|**4**|Klik op de knop **Toegankelijke voorraden**, zorg er voor dat deze debiteur rechten heeft op de eerder ingestelde voorraad.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Server NL/6.png"></details>|
 |**5**|Vul vervolgens een wachtwoord in het veld **Password voor klant**.|
-|**6**|Zorg ervoor dat deze debiteur mag ophalen via de webservice koppeling, dit doen door een vinkje te plaatsen bij de instelling: **Deze klant mag ophalen via de webservice koppelingen**.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Server NL/6.png"></details>|
+|**6**|Controleer dat **Deze klant heeft toegang tot internet** en **Deze klant mag ophalen via de webservice koppelingen** aanstaan.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Server NL/6.png"></details>|
 |**7**|Zet tenslotte ook nog een vinkje bij de instelling: **Deze klant mag inloggen in Florishop**.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Server NL/6.png"></details>|
 
 |:bulb:| Het aanbod wat op Floriday komt kan gecontroleerd worden door in te loggen op de eigen webshop. De partijen in de bestellijsten en voorraden die beschikbaar zijn worden met Floriday gesynchroniseerd.|
@@ -91,18 +219,20 @@ Bij de leverancier wordt de koppeling met Floriday vast gelegd. Hiervoor kan wor
 |**6**|In het veld **Wachtwoord** vult u het wachtwoord in dat u eerder heeft ingesteld voor de Floriday gerelateerde debiteur.|
 |**7**|In de dropdown **Binnenkomende voorraad** stelt u de back-up voorraad in. <br><br>:warning: : *Het kan voorkomen dat er een order binnenkomt waarvan de voorraad partij is verwijderd, dan zal deze in de ingevulde voorraad terecht komen.*<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Server NL/10.png"></details>|
 |**8**|Het invoerveld **API key** voert de API sleutel in die door Floriday gegenereerd is.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Server NL/10.png"></details>|
-|**9**|Via **Select warehouse** kan de voorraad gekozen worden waarin het aanbod in geplaatst wordt, deze is nodig om de sales-orders te synchroniseren. Doorgaans is dit het bovenste record dat gekozen moet worden. Soms is deze regel leeg, zonder omschrijving <details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Server NL/10.png"></details>|
+|**9**|Kies via **Select warehouse** de juiste fysieke Floriday-locatie voor het aanbod. Dit is een Floriday-warehouse, niet de Florisoft-voorraadcode. Laat bij een onduidelijke of lege omschrijving controleren welke locatie bij uw bedrijf hoort; kies niet automatisch de bovenste regel.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Server NL/10.png"></details>|
+
+Controleer daarnaast dat **Activeren voor voorraadkoppeling** aanstaat. Sla de gegevens op voordat u de verbinding test of partijen synchroniseert.
 
 :gear: **Daarnaast kan u de volgende optionele waarden instellen**:
 
 |Stap|Uitleg|
 |:--|:--|
 |**1**|**Prefix ordernummer:** Hier kan een voorletter/cijfer geven aan de orders die binnenkomen vanaf floriday.<br><br>:bulb: *Aangeraden wordt om deze te vullen indien er nog apart connect transacties worden gedaan vanuit Florisoft, zo loopt de handel niet door elkaar.*|
-|**2**|**Aanbod leveranciers:** Hier is het mogelijk om leverancierscodes in te vullen waarvan de bestelpartijen en voorraadpartijen ook van gesynchroniseerd moeten worden richting Floriday.|
+|**2**|**Aanbod leveranciers:** Laat dit leeg wanneer alleen de koppelingsleverancier wordt aangeboden. Zodra u hier codes invult, worden die codes gebruikt als selectie voor bestelpartijen en voorraadpartijen. Voeg dan ook de eigen koppelingsleverancier toe als diens partijen mee moeten. Gebruik de leverancierscodes zoals ze in Florisoft zijn vastgelegd.|
 
 ## Aanmaken van een back-up voorraad
 
-De back-up voorraad is een voorraad die wordt gebruikt op het moment dat er een koop gedaan wordt op floriday maar er geen match gemaakt kan worden met een partij in de voorraad die aangeboden wordt. Indien deze situatie zich voor doet, dan wordt er een nieuwe partijregel aangemaakt in de back-up voorraad met daarop de verdeling van de koop. De partij wordt voorzien van de opmerking: Missing: Partij onbekend.
+De back-upvoorraad vangt kopen op waarvoor geen passende aangeboden voorraadpartij kan worden gevonden. Er wordt dan een partij met de koop aangemaakt. Gebruik hiervoor een aparte voorraad, zodat deze opvang gescheiden blijft van de voorraad die u zelf aanbiedt.
 
 *Volg de onderstaande stappen om de back-up voorraden aan te maken mocht deze nog niet bestaan uw systeem:*
 
@@ -110,7 +240,7 @@ De back-up voorraad is een voorraad die wordt gebruikt op het moment dat er een 
 |:--|:--|
 |**1**|In het constantenscherm navigeert u naar het pad:<br>**Locaties→Voorraden→Voorraden**<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Server NL/3.png"></details>|
 |**2**|Maak hier een voorraad aan door op de + knop te drukken, in principe is dit gewoon en standaard voorraad en hoeft er niets speciaals ingesteld te worden.|
-|**3**|Mocht u deze voorraad nog niet aangegeven hebben als binnenkomende voorraad ga dan terug naar [de bijhorende stap (#7)](#aanmaken-van-een-leverancier).| 
+|**3**|Mocht u deze voorraad nog niet aangegeven hebben als binnenkomende voorraad ga dan terug naar [de bijhorende stap (#7)](#aanmaken-van-een-leverancier).|
 
 ## Koppelen van veilingkopers aan debiteuren
 
@@ -118,7 +248,7 @@ Indien er een koop ontvangen wordt van een debiteur die nog niet bekend is in he
 
 Voor Floriday kan ook de logica van het verwerken van sales order van Floramondo worden gebruikt. Hiervoor moet de GLN code van de koper met veilcode 01 bestaan in de KOPERS tabel ( dus de veilkopers). Hiervoor moet bij de leverancier wel de setting **FloridayPrefixOrdernummer** gevuld zijn. Ook moet hiervoor bij de floriday debiteur een veilingcode gevuld zijn.
 
-*U stelt dit dit in door de volgende stappen uit te voeren:*
+*U stelt dit in door de volgende stappen uit te voeren:*
 
 **Instellen veilingkoper**
 
@@ -139,29 +269,40 @@ Voor Floriday kan ook de logica van het verwerken van sales order van Floramondo
 
 ## Verplichte waarde voor bestelpartijen
 
-Voor het publiceren van een bestelpartij op Floriday moet een bestelpartij aan een bepaald aantal voorwaardes voldoen.
+Controleer deze gegevens vóór het synchroniseren. Een partij kan zichtbaar zijn op de webshop en toch door de cataloguscontrole of door Floriday worden geweigerd.
 
-**Deze waardes dienen ingevuld te zijn:**
+|Gegeven|Wat u controleert|
+|:--|:--|
+|Artikel en productcode|Het artikel bestaat, heeft de juiste productsoort en een geldig veilingartikelnummer/VBN-productcode. Als het veilingartikelnummer leeg is, wordt het eigen artikelnummer als productcode gebruikt; dat moet dan zelf een geldige code zijn.|
+|Partijnummer en omschrijving|De bestelpartij heeft een partijnummer en een duidelijke omschrijving.|
+|Leverancier|De leverancierscode valt binnen de selectie van de Floriday-koppeling.|
+|Fustcode|Het fust heeft de juiste officiële VBN-fustcode. Bij een afwijkende eigen fustcode moet de veilingfustcode correct zijn gekoppeld.|
+|Inhoud fust/kolli|Het aantal stuks per fust is groter dan nul en past bij het product.|
+|Inhoud bos|Voor bloemen moet deze groter dan nul zijn en bij de werkelijke bosgrootte passen.|
+|Inhoud plaat/laag|Het totale aantal stuks per laag is gevuld.|
+|Inhoud kar|Het totale aantal stuks per kar is gevuld.|
+|Foto|Er is een bruikbare foto; controleer ook of deze bij het uploaden kan worden gelezen.|
+|Kwaliteitscode|De kolom **SRT**/kwaliteitscode is gevuld met de juiste waarde, bijvoorbeeld **A1** als dat de werkelijke kwaliteit is.|
+|Land van herkomst|De juiste herkomst is ingevuld en kan naar een landcode worden vertaald.|
+|Verplichte sorteringskenmerken|Zowel de vereiste sorteringscode als de waarde op de juiste positie zijn ingevuld. Afhankelijk van de inrichting komen de verplichtingen uit het artikel of de artikelgroep. Alleen een ingevulde lengte is niet voldoende als die bij een verkeerde code staat.|
 
-|Artikel|
-|:--|
-|Veiling artikelnummer (wordt artikelnummer van de partij indien leeg bij artikel, dan is het artikelnummer al reeds het veiling artikelnummer)|
+### Belading controleren
 
-|Bestelpartij|
-|:--|
-|Omschrijving|
-|Fustcode|
-|Inhoud Kar|
-|Inhoud Plaat|
-|Inhoud Bos|
-|Inhoud Fust|
-|Land van herkomst|
-|Foto|
-|Verplichte sorteringskenmerken (volgens Floricode)|
-|Leverancier|
-|Zorg ook dat de kwaliteitscode (SRT Kolom bestellijst. Bijvoorbeeld met A1.)|gevuld is!|
+Verwar aantallen **stuks** niet met aantallen **fusten** of **lagen**. Voor de standaardbelading worden de aantallen als volgt vertaald:
 
-:warning: **Let op: de bunchesperpackage van Floriday wordt bepaald op basis van inhkolli / inhbos (en de waarde ervan moet liggen tussen 1 en 9999). Mocht je dus de volgende melding krijgen: The field BunchesPerPackage must be between 1 and 9999, dan kloppen de waardes van inhkolli en inhbos dus niet.**
+|In Florisoft|Betekenis|Voorbeeld|
+|:--|:--|:--|
+|Inhoud fust|Stuks per fust|80|
+|Inhoud plaat|Stuks per laag|400|
+|Inhoud kar|Stuks per kar|1.200|
+
+In dit voorbeeld bevat een laag **400 ÷ 80 = 5 fusten** en een kar **1.200 ÷ 400 = 3 lagen**. Vul hier dus niet 5 als inhoud plaat en 3 als inhoud kar in. Controleer dat de verhoudingen hele aantallen opleveren en overeenkomen met de werkelijke belading.
+
+### Vooraf controleren met de kolom Valide tradeitem
+
+In de bestellijst kan de kolom **Valide tradeitem** helpen bij de controle. Laat hiervoor onder **Backoffice → Sales → OrderList** de instelling `FloridaySupplier_TradeItemValidationOptions` inrichten met de gewenste controles, zoals foto, kwaliteitscode, fust, belading en verplichte sorteringen.
+
+Zonder ingestelde controles geeft deze kolom geen geslaagde validatie. De kolom werkt met tijdelijk opgeslagen resultaten, waardoor een wijziging niet altijd direct zichtbaar is. Het is een voorcontrole; de uploadcontrole en het antwoord van Floriday blijven bepalend.
 
 ## Aanvragen API-key
 
@@ -181,30 +322,52 @@ De API key kan opgevraagd worden via de portal van Floriday. Deze is nodig om de
 
 Deze API key dient gevuld te worden in Florisoft bij de leverancier die de synchronisatie zal uitvoeren.
 
-## Verdere werking
+<a id="verdere-werking"></a>
 
-Als alles goed ingericht staat kun je naar de Floriday leverancier toe en de voorraad ophalen. Om te zien of alles dan goed gaat kun je het beste Fiddler gebruiken. https://www.telerik.com/fiddler
+## Synchroniseren en wijzigingen doorgeven
 
-Hiermee kun je de communicatie zien tussen Florisoft en Floriday. (wel even bij opties zorgen dat je https traffic mag inzien zie screen:)
+Met **Partijen inlezen** bij de Floriday-leverancier wordt eerst het interne assortiment opgehaald en als catalogus naar Floriday verwerkt. Daarna volgt het voorraadgebonden aanbod. Voor het publiceren van dat aanbod moet een Floriday-warehouse zijn ingesteld.
 
+### Bestaande catalogusartikelen bijwerken
 
+Nieuwe catalogusartikelen aanmaken en bestaande artikelen bijwerken zijn afzonderlijke functies.
 
-Eerst zie je de communicatie tussen FS en de webservice:
+1. Laat bij de leverancier onder **Webservice → Webservice Specifiek** de optie **Catalogus artikelen op Floriday bijwerken** controleren. Zonder deze optie worden bestaande catalogusartikelen niet via deze route bijgewerkt.
+2. Controleer bij de gewijzigde bestelpartij de kolom **Update Floriday trade item**. Ook deze markering moet aanstaan. Bij opslaan via het bestelpartij-invoerscherm wordt de markering gezet; ga bij andere wijzigingsroutes na of dat is gebeurd.
+3. Wilt u ook gewijzigde foto's doorgeven, laat dan daarnaast **Ook foto's bijwerken** aanzetten. Alleen die foto-optie inschakelen is niet voldoende: ook de artikelupdate moet worden uitgevoerd.
+4. Controleer of **Floriday tradeitem geblokkeerd** uitstaat en voer **Partijen inlezen** uit.
+5. Controleer het resultaat op Floriday en in het log. Bij een geslaagde artikelupdate wordt **Update Floriday trade item** weer uitgezet.
 
+De optie **Supplylines aanmaken als Catalogus prijzen** gaat over prijzen en beschikbaar aanbod uit de voorraad. Zij vervangt de stappen voor het vullen of bijwerken van de artikelcatalogus niet.
 
+## Problemen met de catalogus oplossen
 
-Daarna is er comminucatie tussen FS en Floriday met het ophalen van de trade-items:
+Werk met één concrete bestelpartij en noteer het partijnummer. Volg deze volgorde:
 
+|Situatie|Controle en vervolgactie|
+|:--|:--|
+|De partij staat niet in de doelbestellijst.|Controleer hoe de lijst wordt gevuld: handmatig, via overnemen uit voorraad of via de Floriday-timer. Controleer doelbestellijst, timeruitvoering en meldingen over overgeslagen partijen.|
+|De partij staat in de bestellijst, maar niet op de webshop voor de Floriday-debiteur.|Controleer de toegankelijke bestellijsten, openingstijden, S-vink en zichtbaarheidsinstellingen.|
+|De partij is wel zichtbaar, maar wordt niet naar Floriday meegenomen.|Controleer de leverancierscode en de volledige selectie bij **Aanbod leveranciers**. Controleer ook of de juiste debiteur bij **Userid** van de leverancier staat.|
+|Ophalen uit de eigen webshop mislukt.|Controleer de webservice-URL met `/floriday.asmx`, de debiteurgegevens en webservicetoegang. Bekijk het log op een verbindingsfout.|
+|De partij wordt niet als catalogusartikel geaccepteerd.|Open bij de leverancier **Open Webservice Logs** en zoek op het bestelpartijnummer en de laatste synchronisatie. Herstel de genoemde ontbrekende gegevens of API-fout. Andere geldige partijen kunnen wel zijn verwerkt.|
+|De fout is hersteld, maar de partij wordt nog steeds overgeslagen.|Controleer **Floriday tradeitem geblokkeerd**. Na een mislukte upload of update kan deze markering verdere automatische pogingen blokkeren. Herstel eerst de oorzaak, haal daarna de blokkering weg en zet bij een bestaand artikel ook **Update Floriday trade item** aan. Synchroniseer opnieuw.|
+|Een bestaand artikel of een foto verandert niet op Floriday.|Controleer de update-instellingen bij de leverancier én **Update Floriday trade item** op de bestelpartij. Controleer het resultaat van de update in het log.|
+|Er is wel een Floriday-GUID, maar u vindt geen artikel.|Controleer de juiste Floriday-omgeving, het account en het uploadresultaat. Een GUID alleen bevestigt geen geslaagde upload. Reset het niet als eerste herstelactie.|
+|Het artikel staat in de catalogus, maar er is geen verkoopaanbod.|Controleer de toegang tot de voorraad, het aantal, de prijs, de aanbodperiode, het warehouse en de leveranciersselectie. Controleer vooral of het gebruikte gewone of Floriday-bestelpartijnummer naar het juiste gepubliceerde artikel verwijst.|
+|Er zijn onverwacht nieuwe of verkeerde catalogusregels.|Laat de zoekwijze voor bestaande bestelpartijen, de doelbestellijst en de keuze voor kwekerartikelnummer controleren. Herhaald kopiëren of GUID's resetten verhelpt een verkeerde inrichting niet.|
 
+Geef bij een supportvraag het bestelpartijnummer, de gekozen vulroute, het synchronisatietijdstip en de relevante foutmelding door. Deel geen API-sleutel of wachtwoord.
 
-Vervolgens zie je dat Florisoft items wil aanmaken die er nog niet zijn.
+<a id="partijen-nogmaals-uploaden-naar-floriday-nadat-je-ze-daar-hebt-verwijderd"></a>
 
+## Partijen nogmaals uploaden naar Floriday
 
+**Reset Floriday GUIDs** is bedoeld voor gecontroleerd herstel, bijvoorbeeld nadat een artikel daadwerkelijk op Floriday is verwijderd. Gebruik dit niet als algemene oplossing voor ontbrekende gegevens, een blokkering of een uitgeschakelde artikelupdate.
 
-Als er wat mis gaat zie je deze regels ook in het rood in Fiddler en kun je dit ook nog terug zien in het log van de leverancier.
+1. Laat eerst controleren wat de status van het artikel op Floriday is en of bestaande koppelingen of aanbod geraakt worden.
+2. Herstel ontbrekende gegevens of een uploadblokkering via de bovenstaande controles. Vaak is een reset dan niet nodig.
+3. Alleen wanneer opnieuw aanmaken nodig en afgestemd is, selecteert u de betreffende bestelpartijen en gebruikt u **Opties → Reset Floriday GUIDs**, als deze optie beschikbaar is.
+4. Voer **Partijen inlezen** uit en controleer catalogus, log en gekoppeld voorraadaanbod.
 
-
-
-## Partijen nogmaals uploaden naar Floriday (nadat je ze daar hebt verwijderd)
-
-Het is mogelijk om dezelfde partijen nogmaals te uploaden naar Floriday (nadat je ze daar hebt verwijderd). Wel moet je hiervoor wat doen in Florisoft, omdat je anders de melding krijgt dat: A trade item with this id already excists. In de bestellijst moet je het volgende doen:
+> **Let op:** de reset wist de lokale koppeling en mediareferentie. Het bestaande artikel en aanbod op Floriday worden hiermee niet verwijderd. Een bestaand artikel met dezelfde artikelcode kan het opnieuw aanmaken blokkeren. De resetoptie is standaard verborgen en kan afhankelijk zijn van de instelling `ShowFloridayResetGuidsOption`; laat beschikbaarstelling door uw beheerder of Florisoft beoordelen.
