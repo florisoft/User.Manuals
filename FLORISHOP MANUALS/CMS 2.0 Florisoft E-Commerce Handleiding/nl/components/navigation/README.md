@@ -1,9 +1,0 @@
-# Navigatie
-
-[Componenten](../README.md) · [English](../../../en/components/navigation/README.md)
-
-- [Breadcrumbs](breadcrumbs.md)
-- [Button](button.md)
-- [Footer](footer.md)
-- [InfoBanner](info-banner.md)
-- [Slider](slider.md)

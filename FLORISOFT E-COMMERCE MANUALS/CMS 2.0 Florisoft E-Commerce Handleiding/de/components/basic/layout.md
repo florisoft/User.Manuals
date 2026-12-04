@@ -1,0 +1,97 @@
+# Layout
+
+[Base](README.md) · [Nederlands](../../../nl/components/basic/layout.md) · [English](../../../en/components/basic/layout.md)
+
+**Layout** ist der Baustein für den Seitenaufbau. Gruppieren Sie damit Komponenten, etwa ein Bild neben einem Text, oder geben Sie einem ganzen Abschnitt einen gemeinsamen Hintergrund. In einem Layout können Sie mehrere weitere Layouts unterbringen. Jeder Block kann dann eigene Inhalte, eine eigene Breite und eine eigene Anordnung haben.
+
+## Komponente finden
+
+Öffnen Sie die Seite im CMS-Editor. Klicken Sie rechts im **Navigator** auf die Schaltfläche zum Hinzufügen einer Komponente neben der Seite oder Gruppe. Suchen Sie **Layout** und klicken Sie unten rechts auf der Kachel auf **+**. [Komponenten hinzufügen und anordnen](../../editor/manage-components.md)
+
+![Layout-Kachel in der Komponentenauswahl mit Symbol in der Mitte und Plus-Schaltfläche unten rechts.](../../../assets/screenshots/components/layout/picker.en.jpg)
+
+## Einen Abschnitt mit verschachtelten Layouts aufbauen
+
+1. Fügen Sie der Seite für den gesamten Abschnitt ein **Layout** hinzu. Dieses ist das äußere Layout.
+2. Klicken Sie im **Navigator** auf die Schaltfläche zum Hinzufügen einer Komponente neben diesem Layout. Fügen Sie darin ein weiteres **Layout** hinzu.
+3. Fügen Sie auf dieselbe Weise ein zweites verschachteltes Layout neben dem ersten hinzu. Prüfen Sie, ob beide eine Ebene unter dem äußeren Layout eingerückt sind.
+4. Klicken Sie auf die Schaltfläche zum Hinzufügen neben dem ersten verschachtelten Layout und fügen Sie einen [Paragraph](../get-started/paragraph.md) für eine kurze Erklärung hinzu.
+5. Fügen Sie dem zweiten verschachtelten Layout ein [Image](../media/image.md) hinzu und wählen Sie ein Bild. Wenn Sie eine Überschrift über der Erklärung möchten, fügen Sie außerdem einen [Header](../get-started/header.md) hinzu.
+
+![Das äußere Layout enthält zwei verschachtelte Layouts. Das erste enthält Paragraph und das zweite Image.](../../../assets/screenshots/components/layout/nested-layouts.en.jpg)
+
+Im **äußeren Layout** legen Sie fest, wie die verschachtelten Layouts zueinander angeordnet sind. Wählen Sie ein **verschachteltes Layout** aus, um seine Breite oder die Anordnung seines Inhalts zu ändern.
+
+## Zwischen Flexbox und Grid wählen
+
+Wählen Sie das äußere Layout im **Navigator** und öffnen Sie in seinen Einstellungen **Layout**. Wählen Sie unter **Layouttyp** das Spaltensymbol für **Flexbox** oder das Rastersymbol für **Raster**.
+
+| Layouttyp | Verwendung |
+| --- | --- |
+| **Flexbox** | Elemente in einer Zeile oder Spalte anordnen. Setzen Sie beispielsweise einen Textblock neben ein Bild oder stapeln Sie Überschrift, Text und Schaltfläche. |
+| **Raster** | Blöcke in Zeilen und Spalten eines Rasters anordnen. So können Sie etwa mehrere Kategoriekarten gleichmäßig ausrichten. |
+
+![Unter Layout type ist Flexbox über das linke Symbol ausgewählt.](../../../assets/screenshots/components/layout/flex-type.en.jpg)
+
+![Unter Layout type ist Grid über das rechte Symbol ausgewählt.](../../../assets/screenshots/components/layout/grid-type.en.jpg)
+
+Mit **Verteilung** verteilen Sie Elemente im verfügbaren Platz. Mit **Ausrichtung** richten Sie ihre Kanten oder Mittelpunkte aus.
+
+Wählen Sie unter **Abstand zwischen Elementen** zwischen **Small**, **Medium**, **Large** und **Custom**. Geben Sie unter **Custom** einen Abstand wie `16px` ein. Klappen Sie das Feld auf, um Zeilen- und Spaltenabstände getrennt festzulegen. Prüfen Sie das Ergebnis in der Vorschau.
+
+![Neben dem ausgewählten Custom stehen die Vorgaben Small, Medium und Large.](../../../assets/screenshots/components/layout/gap-size.en.jpg)
+
+Bei **Flexbox** ordnen Sie Elemente mit **Flex-Richtung** neben- oder untereinander an. Über **Zeilenumbruch** legen Sie fest, ob Elemente bei wenig Platz in eine neue Zeile wechseln dürfen. Bei **Raster** legen Sie die Ausrichtung und Abstände für das Raster fest.
+
+## Die Breite zwischen verschachtelten Layouts aufteilen
+
+1. Wählen Sie das erste verschachtelte Layout im **Navigator**.
+2. Öffnen Sie **Layout** und stellen Sie **Relative Breite** für die gewählte Bildschirmgröße ein. Bei **Flexbox** verwenden Sie den Schieberegler von **1** bis **12**. Bei **Raster** klicken Sie auf das Feld für die gewünschte Spaltenzahl, etwa auf das achte Feld für **8 / 12**.
+3. Wählen Sie das nächste verschachtelte Layout und geben Sie ihm einen eigenen Wert. Verwenden Sie gleiche Werte, wenn Blöcke gleich viel Platz erhalten sollen. Geben Sie einem Block einen größeren Wert, wenn er mehr Platz in derselben Zeile einnehmen soll.
+4. Prüfen Sie die Proportionen in der Vorschau. Die Abstände zwischen den Blöcken und die verfügbare Bildschirmbreite beeinflussen, wie viel Platz jeder Block erhält.
+
+![In Flexbox steht der Schieberegler Relative width für das erste verschachtelte Layout auf 8.](../../../assets/screenshots/components/layout/relative-width.en.jpg)
+
+![In Grid sind acht der zwölf Felder unter Relative width ausgewählt. Darunter steht 8 / 12.](../../../assets/screenshots/components/layout/grid-relative-width.en.jpg)
+
+Verwenden Sie für dieses Beispiel eine **Flexbox**-Zeile. Geben Sie dem verschachtelten Layout mit **Paragraph** den Wert **8** und dem Layout mit **Image** den Wert **4**. Die Erklärung erhält so mehr Platz als das Bild. Für drei gleich breite Karten können Sie ein **Raster** mit drei verschachtelten Layouts einrichten und jedem den Wert **4** geben. Prüfen Sie in der Vorschau, wie sich die Karten auf die Zeilen verteilen.
+
+**Größe** steuert die Breite eines Layouts, das direkt in einem Container steht, etwa unmittelbar unter der Seite. Mit **Relative Breite** teilen Sie den Platz *innerhalb* eines Abschnitts unter den verschachtelten Layouts auf.
+
+## Ein anderes Layout für Smartphones einstellen
+
+1. Wählen Sie oben im Editor **Desktop** und dann das äußere Layout.
+2. Öffnen Sie **Layout** und wählen Sie zum Beispiel für zwei Blöcke nebeneinander **Flexbox** mit Zeilenrichtung.
+3. Wählen Sie oben **Mobilgerät** und öffnen Sie für dieselbe Komponente wieder **Layout**.
+4. Wählen Sie unter **Flex-Richtung** mit dem Abwärtspfeil die Spaltenrichtung. Die Blöcke stehen auf dem Smartphone untereinander.
+5. Prüfen Sie auch **Tablet**. Kontrollieren Sie bei jeder Größe Reihenfolge, Textbreite und Abstände. Passen Sie bei Bedarf die relative Breite für die gewählte Größe an.
+
+![Unter Flex direction ist in den mobilen Einstellungen der Abwärtspfeil für die Spaltenrichtung ausgewählt.](../../../assets/screenshots/components/layout/mobile-direction.en.jpg)
+
+Siehe auch [Bildschirmgrößen und Sichtbarkeit](../../editor/device-visibility.md) und [Eine Komponente gestalten](../../editor/component-styling.md).
+
+## Einen Link pro Sprache festlegen
+
+1. Wählen Sie **Layout** im **Navigator** und öffnen Sie **Link** in den Einstellungen.
+2. Wählen Sie unter **Übersetzungen bearbeiten** die Sprache.
+3. Geben Sie unter **Linkadresse** das Ziel in der Spalte für diese Sprache ein. Wiederholen Sie das für jede Sprache, die ein anderes Ziel benötigt.
+4. Öffnen Sie die Vorschau in jeder Sprache und klicken Sie auf den Block, um das Ziel zu prüfen.
+
+![In der Übersetzungsansicht sind verschiedene Linkadressen für Niederländisch und Deutsch eingetragen.](../../../assets/screenshots/components/layout/translated-link.en.jpg)
+
+## Eine Farbebene über den Hintergrund legen
+
+1. Wählen Sie das Layout aus und öffnen Sie über das Palettensymbol die Registerkarte für die Gestaltung.
+2. Öffnen Sie unter **Hintergrund** die **Overlay-Eigenschaften** und wählen Sie eine **Overlay-Farbe**.
+3. Stellen Sie **Overlay-Deckkraft** ein. Bei **0 %** ist die Farbebene transparent, bei **100 %** vollständig deckend. Probieren Sie **45 %** aus und prüfen Sie, ob Text über dem Bild lesbar bleibt.
+
+![Der Schieberegler Overlay opacity steht auf 45 Prozent.](../../../assets/screenshots/components/layout/overlay-opacity.en.jpg)
+
+## Ein Hintergrundvideo einstellen
+
+1. Öffnen Sie **Media** in den **Layout**-Einstellungen.
+2. Wählen Sie über **Medien ändern** eine Videodatei in der Mediathek oder geben Sie für einen Videolink eine **Video-URL** ein.
+3. Wählen Sie bei Bedarf ein **Vorschaubild**, sofern die Einstellung verfügbar ist.
+4. Prüfen Sie in der Vorschau, ob das Video erscheint und der Inhalt des Blocks lesbar bleibt.
+
+![Der Bereich Media enthält die Schaltfläche Change media und das Feld Video URL.](../../../assets/screenshots/components/layout/background-video.en.jpg)

@@ -1,0 +1,100 @@
+# Layout
+
+[Basis](README.md) · [English](../../../en/components/basic/layout.md) · [Deutsch](../../../de/components/basic/layout.md)
+
+**Layout** is het basisblok waarmee je een pagina opbouwt. Je gebruikt het om onderdelen te groeperen, zoals een afbeelding naast tekst, of om een hele sectie een gezamenlijke achtergrond te geven. Je kunt ook meerdere Layouts in één Layout plaatsen. Zo verdeel je een sectie in blokken die elk hun eigen inhoud, breedte en indeling hebben.
+
+## Waar vind je dit onderdeel?
+
+Open de pagina in de CMS-editor. Klik in de **Navigator** rechts op **Component toevoegen** naast de pagina of groep. Zoek op **Layout**. Zie [Onderdelen toevoegen en ordenen](../../editor/manage-components.md) als je die bediening nog niet kent.
+
+![Componenttegel Layout met het pictogram in het midden en de plusknop rechtsonder.](../../../assets/screenshots/components/layout/picker.en.jpg)
+
+De tegel **Layout** in de Engelse componentkiezer. Klik rechtsonder op de **+** om het onderdeel toe te voegen.
+
+## Een sectie met sub-Layouts bouwen
+
+1. Voeg op de pagina een **Layout** toe voor de hele sectie. Dit is de buitenste Layout.
+2. Klik naast die Layout in de **Navigator** op **Component toevoegen**. Voeg daar nog een **Layout** toe.
+3. Voeg op dezelfde manier een tweede sub-Layout toe naast de eerste. Controleer of beide één niveau inspringen onder de buitenste Layout.
+4. Klik naast de eerste sub-Layout op **Component toevoegen** en voeg [Paragraph](../get-started/paragraph.md) toe voor een korte uitleg.
+5. Voeg in de tweede sub-Layout [Image](../media/image.md) toe en kies een afbeelding. Gebruik [Header](../get-started/header.md) als je boven de uitleg ook een kop wilt plaatsen.
+
+![De buitenste Layout staat boven twee sub-Layouts. De eerste bevat Paragraph en de tweede bevat Image.](../../../assets/screenshots/components/layout/nested-layouts.en.jpg)
+
+Met de **buitenste Layout** stel je in hoe de sub-Layouts ten opzichte van elkaar staan. Selecteer een **sub-Layout** om de breedte van dat blok of de indeling van de inhoud erin te wijzigen.
+
+## Kiezen tussen Flexbox en Grid
+
+Selecteer de buitenste Layout in de **Navigator** en open **Indeling** (**Layout** in de Engelse editor). Bij **Indelingstype** (**Layout type**) kies je **Flexbox** met het kolommenpictogram of **Grid** met het rasterpictogram.
+
+| Indelingstype | Wanneer gebruik je het? |
+| --- | --- |
+| **Flexbox** | Voor een rij of kolom waarin de onderdelen elkaar volgen. Bijvoorbeeld een tekstblok naast een afbeelding, of een kop, tekst en knop onder elkaar. |
+| **Grid** | Voor een raster waarin blokken over rijen en kolommen zijn verdeeld. Bijvoorbeeld meerdere categoriekaarten die regelmatig moeten uitlijnen. |
+
+![Bij Layout type is Flexbox geselecteerd met het linker pictogram.](../../../assets/screenshots/components/layout/flex-type.en.jpg)
+
+![Bij Layout type is Grid geselecteerd met het rechter pictogram.](../../../assets/screenshots/components/layout/grid-type.en.jpg)
+
+Gebruik **Verdeling** om de onderdelen binnen de beschikbare ruimte te plaatsen en **Uitlijning** om de randen of middelpunten op één lijn te brengen.
+
+Bij **Ruimte tussen onderdelen** kies je een vaste maat of **Aangepast** (**Custom**). Vul bij **Aangepast** bijvoorbeeld `16px` in. Klap het veld uit om de ruimte tussen rijen en kolommen afzonderlijk in te stellen. Controleer het resultaat in de preview.
+
+![De vaste maten Small, Medium en Large staan naast de geselecteerde optie Custom.](../../../assets/screenshots/components/layout/gap-size.en.jpg)
+
+Bij **Flexbox** kies je met **Flexrichting** of de onderdelen naast of onder elkaar komen. Met **Terugloop** bepaal je of onderdelen naar een volgende regel mogen als er weinig ruimte is. Voor **Grid** kies je de uitlijning en afstanden in de rasterindeling. De Flexrichting en Terugloop horen bij Flexbox.
+
+## De breedte van sub-Layouts verdelen
+
+1. Selecteer de eerste sub-Layout in de **Navigator**.
+2. Open **Indeling** en stel **Relatieve breedte** (**Relative width**) in voor het gekozen schermformaat. Bij **Flexbox** gebruik je de schuifregelaar van **1** tot **12**. Bij **Grid** klik je op het vakje dat overeenkomt met het gewenste aantal kolommen. Klik bijvoorbeeld op het achtste vakje voor **8 / 12**.
+3. Selecteer de volgende sub-Layout en stel daar de eigen waarde in. Gebruik gelijke waarden voor blokken die gelijk verdeeld moeten worden. Geef een blok een hogere waarde als het meer ruimte mag krijgen in dezelfde rij.
+4. Bekijk de verhouding in de preview. De ruimte tussen de blokken en het beschikbare schermformaat beïnvloeden hoeveel ruimte elk blok werkelijk krijgt.
+
+![Bij Flexbox staat de schuifregelaar Relative width van de eerste sub-Layout op 8.](../../../assets/screenshots/components/layout/relative-width.en.jpg)
+
+![Bij Grid zijn acht van de twaalf vakjes bij Relative width geselecteerd. Onder de vakjes staat 8 / 12.](../../../assets/screenshots/components/layout/grid-relative-width.en.jpg)
+
+Kies voor dit voorbeeld **Flexbox** in rijrichting. Stel de breedte van de sub-Layout met **Paragraph** in op **8** en die met **Image** op **4**. Zo krijgt de uitleg meer ruimte dan de afbeelding. Probeer voor drie gelijkwaardige kaarten een **Grid** met drie sub-Layouts met dezelfde waarde, bijvoorbeeld **4** per blok. Controleer in de preview hoe de kaarten over de rijen worden verdeeld.
+
+**Formaat** regelt de breedte van een Layout die rechtstreeks in een container staat, bijvoorbeeld direct onder de pagina. Gebruik **Relatieve breedte** op de sub-Layouts om de ruimte *binnen* die sectie te verdelen.
+
+## Een andere indeling op mobiel gebruiken
+
+1. Kies bovenaan de editor **Desktop** en selecteer de buitenste Layout.
+2. Open **Indeling** en kies bijvoorbeeld **Flexbox** met de rijrichting om twee blokken naast elkaar te tonen.
+3. Kies bovenaan **Mobile** en open **Indeling** opnieuw voor diezelfde Layout.
+4. Kies bij **Flexrichting** de kolomrichting met het pijltje omlaag. De blokken komen op mobiel onder elkaar.
+5. Bekijk ook **Tablet**. Controleer op elk schermformaat de volgorde, tekstbreedte en ruimte tussen de onderdelen. Pas zo nodig de relatieve breedte aan voor het geselecteerde formaat.
+
+![In de mobiele instellingen is bij Flex direction de kolomrichting met het pijltje omlaag geselecteerd.](../../../assets/screenshots/components/layout/mobile-direction.en.jpg)
+
+Zie ook [Schermformaten en zichtbaarheid](../../editor/device-visibility.md) en [De opmaak van een onderdeel aanpassen](../../editor/component-styling.md).
+
+## Een link per taal instellen
+
+1. Selecteer **Layout** in de **Navigator** en open **Link** in de instellingen.
+2. Kies de gewenste taal via **Vertalingen bewerken**.
+3. Vul **Linkadres** in de kolom van die taal in. Herhaal dit voor elke taal waarin de bestemming anders is.
+4. Open het paginavoorbeeld in elke taal en klik op het blok om de bestemming te controleren.
+
+![Twee verschillende linkadressen voor Nederlands en Duits in het vertaalscherm.](../../../assets/screenshots/components/layout/translated-link.en.jpg)
+
+## Een kleurlaag over de achtergrond zetten
+
+1. Selecteer de Layout en open het opmaaktabblad met het paletpictogram.
+2. Open **Overlay properties** onder **Background** en kies bij **Overlay color** een kleur.
+3. Stel **Overlay dekking** (**Overlay opacity**) in. Bij **0%** is de kleurlaag transparant en bij **100%** is ze volledig dekkend. Kies bijvoorbeeld **45%** en controleer of de tekst boven de afbeelding leesbaar blijft.
+
+![De schuif voor Overlay opacity staat op 45 procent.](../../../assets/screenshots/components/layout/overlay-opacity.en.jpg)
+
+## Een achtergrondvideo instellen
+
+1. Open bij **Layout** de instellingen onder **Media**.
+2. Kies een videobestand uit de mediabibliotheek of vul **Video URL** in als je een videolink gebruikt.
+3. Kies zo nodig een **Voorvertoningsafbeelding** als die instelling beschikbaar is.
+4. Open het paginavoorbeeld en controleer of de video zichtbaar is en de inhoud van het blok leesbaar blijft.
+
+![De sectie Media met de mediaknop Change media en het veld Video URL.](../../../assets/screenshots/components/layout/background-video.en.jpg)
+
