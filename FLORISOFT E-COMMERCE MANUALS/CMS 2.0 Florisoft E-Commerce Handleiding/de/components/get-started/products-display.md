@@ -1,6 +1,6 @@
 # ProductsDisplay
 
-[Erste Schritte](README.md) · [Nederlands](../../../nl/components/get-started/products-display.md) · [English](../../../en/components/get-started/products-display.md)
+[Erste Schritte](README.md) · [Nederlands](../../../nl/components/get-started/products-display.md) · [English](../../../en/components/get-started/products-display.md) · [Français](../../../fr/components/get-started/products-display.md) · [Español](../../../es/components/get-started/products-display.md)
 
 Heben Sie eine Auswahl aus dem Sortiment Ihres Webshops hervor. Besucher sehen die Produkte direkt auf der Seite.
 

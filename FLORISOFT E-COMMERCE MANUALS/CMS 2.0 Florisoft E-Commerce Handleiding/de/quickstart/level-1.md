@@ -1,6 +1,6 @@
 # Stufe 1 · Was ist gerade verfügbar?
 
-[Schnellstart](README.md) · [Nederlands](../../nl/quickstart/level-1.md) · [English](../../en/quickstart/level-1.md)
+[Schnellstart](README.md) · [Nederlands](../../nl/quickstart/level-1.md) · [English](../../en/quickstart/level-1.md) · [Français](../../fr/quickstart/level-1.md) · [Español](../../es/quickstart/level-1.md)
 
 Erstellen Sie eine einfache Startseite für eine Gärtnerei. Besucher erfahren in einem Satz, was Sie anbauen, und sehen den verfügbaren Bestand als Kacheln. Verwenden Sie einen Webshop, in dem bereits Ware verfügbar ist.
 
@@ -34,7 +34,7 @@ Passen Sie *Gartenpflanzen* bei Bedarf an Ihren Betrieb an.
 
 1. Prüfen Sie, ob die Bestandskacheln unter dem Absatz erscheinen. Wählen Sie oben im Editor **Mobilgerät**. Prüfen Sie, ob die Kacheln gut lesbar und leicht anzutippen sind.
 2. Klicken Sie in der Vorschau auf eine Kachel und prüfen Sie, ob sie das passende Sortiment öffnet. [StockTiles](../components/get-started/stock-tiles.md)
-3. Klicken Sie auf **Speichern** (Diskettensymbol). Ihre erste Startseite ist als Entwurf gespeichert. [Speichern und veröffentlichen](../pages/save-publish.md)
+3. Klicken Sie auf **Speichern** (Diskettensymbol). Ihre erste Startseite ist als Entwurf im CMS gespeichert. [Speichern und veröffentlichen](../pages/save-publish.md)
 
 Falls Ihr Übungsshop noch keinen Bestand hat, verwenden Sie einen [Button](../components/navigation/button.md) mit der Beschriftung **Verfügbare Pflanzen ansehen** und verlinken Sie ihn mit Ihrer vorhandenen Sortimentsseite.
 

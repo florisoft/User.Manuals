@@ -1,6 +1,6 @@
 # Afbeeldingen en bestanden beheren
 
-[Overzicht](README.md) · [English](../../en/media/library.md) · [Deutsch](../../de/media/library.md)
+[Overzicht](README.md) · [English](../../en/media/library.md) · [Deutsch](../../de/media/library.md) · [Français](../../fr/media/library.md) · [Español](../../es/media/library.md)
 
 In **Media** vind je bestanden voor gebruik op pagina’s, zoals afbeeldingen en video’s.
 
@@ -8,7 +8,7 @@ Je hebt CMS-beheerrechten nodig om bestanden in de mediabibliotheek te zoeken, t
 
 1. Open het CMS-menu en kies **Media**.
 2. Open **Mediabibliotheek** (**Media Library** in de Engelse editor) en ga naar de gewenste map. Open **Upload** als je een nieuw bestand wilt toevoegen.
-3. Open de pagina en selecteer een onderdeel dat een bestand gebruikt, bijvoorbeeld [Image](../components/media/image.md).
+3. Open de pagina in de CMS-editor en selecteer een onderdeel dat een bestand gebruikt, bijvoorbeeld [Image](../components/media/image.md).
 4. Kies het bestand in de editor. Bekijk in de preview of het beeld scherp is en goed in de pagina past.
 
 ![Open het menu (1) en kies Media in het CMS-gedeelte (2).](../../assets/screenshots/guides/menu.nl.png)

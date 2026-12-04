@@ -1,6 +1,6 @@
 # Level 1 · What’s available now
 
-[Quickstart](README.md) · [Nederlands](../../nl/quickstart/level-1.md) · [Deutsch](../../de/quickstart/level-1.md)
+[Quickstart](README.md) · [Nederlands](../../nl/quickstart/level-1.md) · [Deutsch](../../de/quickstart/level-1.md) · [Français](../../fr/quickstart/level-1.md) · [Español](../../es/quickstart/level-1.md)
 
 Build a simple grower’s homepage. Visitors can read what you grow in one sentence and see what’s available as stock tiles. Use a shop that already has stock available.
 
@@ -34,7 +34,7 @@ Replace *garden plants* with what you grow if needed.
 
 1. Check that the stock tiles appear below the paragraph. Choose **Mobile** at the top of the editor and check that the tiles are easy to read and tap.
 2. In the page preview, click a tile and check that it opens the corresponding range. [StockTiles](../components/get-started/stock-tiles.md)
-3. Click **Save**, shown as a floppy disk. Your first homepage is ready as a draft. [Save and publish](../pages/save-publish.md)
+3. Click **Save**, shown as a floppy disk. Your first homepage is saved as a draft in the CMS. [Save and publish](../pages/save-publish.md)
 
 If your practice shop is still waiting for stock, use a [Button](../components/navigation/button.md) labeled **See what’s available** and link it to your existing range page for now.
 

@@ -1,6 +1,6 @@
 # Slider
 
-[Navigatie](README.md) · [English](../../../en/components/navigation/slider.md) · [Deutsch](../../../de/components/navigation/slider.md)
+[Navigatie](README.md) · [English](../../../en/components/navigation/slider.md) · [Deutsch](../../../de/components/navigation/slider.md) · [Français](../../../fr/components/navigation/slider.md) · [Español](../../../es/components/navigation/slider.md)
 
 Met **Slider** zet je een reeks dia’s op een pagina. Een bezoeker kan bijvoorbeeld door een reeks afbeeldingen bladeren op dezelfde plek op de pagina. In het CMS is de Slider een **component**, oftewel een onderdeel dat je aan de pagina toevoegt.
 

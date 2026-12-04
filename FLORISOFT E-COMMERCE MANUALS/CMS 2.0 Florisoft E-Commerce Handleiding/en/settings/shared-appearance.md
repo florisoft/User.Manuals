@@ -1,6 +1,6 @@
 # Shared styles and color groups
 
-[Overview](README.md) · [Nederlands](../../nl/settings/shared-appearance.md) · [Deutsch](../../de/settings/shared-appearance.md)
+[Overview](README.md) · [Nederlands](../../nl/settings/shared-appearance.md) · [Deutsch](../../de/settings/shared-appearance.md) · [Français](../../fr/settings/shared-appearance.md) · [Español](../../es/settings/shared-appearance.md)
 
 Shared styles help keep components consistent. A change can appear in more than one place.
 

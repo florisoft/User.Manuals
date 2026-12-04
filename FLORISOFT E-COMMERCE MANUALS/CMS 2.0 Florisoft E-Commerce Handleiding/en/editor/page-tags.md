@@ -1,6 +1,6 @@
 # Link page content with tags
 
-[Overview](README.md) · [Nederlands](../../nl/editor/page-tags.md) · [Deutsch](../../de/editor/page-tags.md)
+[Overview](README.md) · [Nederlands](../../nl/editor/page-tags.md) · [Deutsch](../../de/editor/page-tags.md) · [Français](../../fr/editor/page-tags.md) · [Español](../../es/editor/page-tags.md)
 
 Use **Tag** to fill a component setting with a value from the page settings. A heading can use the page title, for example, or a Layout can use both the page image and the page link.
 
@@ -22,6 +22,6 @@ Use **Tag** to fill a component setting with a value from the page settings. A h
 1. Set the image in your [blog page](../pages/blog.md) settings and check the article’s URL.
 2. Open the article card template used by the [Blog component](../components/advanced/blog.md) on your homepage. Select the **Layout** that should serve as the clickable image.
 3. Open the tab with the gear icon and choose both **Image** and **Link** under **Tag**.
-4. Open the blog overview on your homepage. **Image** shows the image for that article. **Link** makes the entire Layout clickable and opens the URL for the same article. Click the image to check it.
+4. Check the blog overview on your homepage in the CMS preview. **Image** shows the image for that article. **Link** makes the entire Layout clickable and opens the URL for the same article. Click the image to check it.
 
 When the Blog component shows several articles, the same template uses each article’s own image and destination.

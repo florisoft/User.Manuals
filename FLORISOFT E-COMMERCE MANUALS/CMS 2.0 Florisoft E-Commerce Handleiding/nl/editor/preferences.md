@@ -1,6 +1,6 @@
 # Voorkeuren voor je werkruimte
 
-[Overzicht](README.md) · [English](../../en/editor/preferences.md) · [Deutsch](../../de/editor/preferences.md)
+[Overzicht](README.md) · [English](../../en/editor/preferences.md) · [Deutsch](../../de/editor/preferences.md) · [Français](../../fr/editor/preferences.md) · [Español](../../es/editor/preferences.md)
 
 Met Voorkeuren pas je aan hoe de CMS-editor er voor jou uitziet en werkt.
 

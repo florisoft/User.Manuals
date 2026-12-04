@@ -1,8 +1,8 @@
 # Instellingen en beheer
 
-[Handleiding](../README.md) · [English](../../en/settings/README.md) · [Deutsch](../../de/settings/README.md)
+[Handleiding](../README.md) · [English](../../en/settings/README.md) · [Deutsch](../../de/settings/README.md) · [Français](../../fr/settings/README.md) · [Español](../../es/settings/README.md)
 
-Beheer instellingen die op meerdere pagina’s of op de hele webshop van toepassing kunnen zijn.
+Pas in het CMS instellingen aan voor meerdere pagina’s of de hele webshop, zoals Templates, voetteksten en doorverwijzingen.
 
 - [Het thema bekijken](theme-editor.md)
 - [Links en doorverwijzingen beheren](links-redirects.md)

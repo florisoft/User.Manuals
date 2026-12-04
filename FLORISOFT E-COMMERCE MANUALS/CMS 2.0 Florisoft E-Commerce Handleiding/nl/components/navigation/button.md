@@ -1,6 +1,6 @@
 # Button
 
-[Navigatie](README.md) · [English](../../../en/components/navigation/button.md) · [Deutsch](../../../de/components/navigation/button.md)
+[Navigatie](README.md) · [English](../../../en/components/navigation/button.md) · [Deutsch](../../../de/components/navigation/button.md) · [Français](../../../fr/components/navigation/button.md) · [Español](../../../es/components/navigation/button.md)
 
 Voeg een knop toe waarmee iemand naar een andere pagina of webadres gaat. Gebruik een korte tekst die de bestemming aankondigt, zoals **Bekijk het assortiment**.
 

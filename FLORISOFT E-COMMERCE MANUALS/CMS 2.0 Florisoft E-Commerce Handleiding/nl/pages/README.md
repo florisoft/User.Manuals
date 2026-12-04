@@ -1,8 +1,8 @@
 # Pagina’s en publiceren
 
-[Handleiding](../README.md) · [English](../../en/pages/README.md) · [Deutsch](../../de/pages/README.md)
+[Handleiding](../README.md) · [English](../../en/pages/README.md) · [Deutsch](../../de/pages/README.md) · [Français](../../fr/pages/README.md) · [Español](../../es/pages/README.md)
 
-Beheer pagina’s, blogberichten en wijzigingen die je wilt publiceren.
+Beheer pagina’s en blogberichten in het CMS en bepaal welke wijzigingen je publiceert.
 
 - [Een pagina aanmaken en beheren](manage-pages.md)
 - [Pagina’s groeperen met categorieën](categories.md)

@@ -1,6 +1,6 @@
 # Header
 
-[Erste Schritte](README.md) · [Nederlands](../../../nl/components/get-started/header.md) · [English](../../../en/components/get-started/header.md)
+[Erste Schritte](README.md) · [Nederlands](../../../nl/components/get-started/header.md) · [English](../../../en/components/get-started/header.md) · [Français](../../../fr/components/get-started/header.md) · [Español](../../../es/components/get-started/header.md)
 
 Fügen Sie eine Haupt- oder Zwischenüberschrift hinzu. Die Überschriftenebene zeigt, wo sie in der Textstruktur steht.
 

@@ -1,8 +1,8 @@
 # Footer
 
-[Navigatie](README.md) · [English](../../../en/components/navigation/footer.md) · [Deutsch](../../../de/components/navigation/footer.md)
+[Navigatie](README.md) · [English](../../../en/components/navigation/footer.md) · [Deutsch](../../../de/components/navigation/footer.md) · [Français](../../../fr/components/navigation/footer.md) · [Español](../../../es/components/navigation/footer.md)
 
-Gebruik **Footer** voor de voettekst onderaan je webshop. Je stelt bijvoorbeeld contactgegevens, openingstijden en links op één plek in. Na publicatie zien bezoekers de wijziging op alle pagina’s die deze voettekst gebruiken.
+Met **Footer** stel je in het CMS de voettekst in, met bijvoorbeeld contactgegevens, openingstijden en links. Na publicatie zien bezoekers de wijziging onderaan alle webshoppagina’s die deze voettekst gebruiken.
 
 ## Waar vind je dit onderdeel?
 

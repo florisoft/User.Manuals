@@ -1,6 +1,6 @@
 # Header
 
-[Get Started](README.md) · [Nederlands](../../../nl/components/get-started/header.md) · [Deutsch](../../../de/components/get-started/header.md)
+[Get Started](README.md) · [Nederlands](../../../nl/components/get-started/header.md) · [Deutsch](../../../de/components/get-started/header.md) · [Français](../../../fr/components/get-started/header.md) · [Español](../../../es/components/get-started/header.md)
 
 Add a title or subheading. The heading level indicates where the heading fits in the structure of your text.
 

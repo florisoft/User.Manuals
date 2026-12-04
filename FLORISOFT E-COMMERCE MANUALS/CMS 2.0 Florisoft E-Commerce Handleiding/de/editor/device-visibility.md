@@ -1,6 +1,6 @@
 # Bildschirmgrößen und Sichtbarkeit
 
-[Übersicht](README.md) · [Nederlands](../../nl/editor/device-visibility.md) · [English](../../en/editor/device-visibility.md)
+[Übersicht](README.md) · [Nederlands](../../nl/editor/device-visibility.md) · [English](../../en/editor/device-visibility.md) · [Français](../../fr/editor/device-visibility.md) · [Español](../../es/editor/device-visibility.md)
 
 Besucher können Ihre Seite auf einem Computer, Tablet oder Smartphone ansehen. Prüfen Sie, ob der Inhalt bei jeder Größe lesbar bleibt.
 

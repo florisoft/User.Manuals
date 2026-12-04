@@ -1,6 +1,6 @@
 # Titel und Beschreibung für Suchmaschinen bearbeiten
 
-[Übersicht](README.md) · [Nederlands](../../nl/pages/seo.md) · [English](../../en/pages/seo.md)
+[Übersicht](README.md) · [Nederlands](../../nl/pages/seo.md) · [English](../../en/pages/seo.md) · [Français](../../fr/pages/seo.md) · [Español](../../es/pages/seo.md)
 
 Mit SEO-Einstellungen helfen Sie Suchmaschinen, das Thema Ihrer Seite zu verstehen.
 

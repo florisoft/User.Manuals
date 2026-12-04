@@ -1,6 +1,6 @@
 # Paragraph
 
-[Erste Schritte](README.md) · [Nederlands](../../../nl/components/get-started/paragraph.md) · [English](../../../en/components/get-started/paragraph.md)
+[Erste Schritte](README.md) · [Nederlands](../../../nl/components/get-started/paragraph.md) · [English](../../../en/components/get-started/paragraph.md) · [Français](../../../fr/components/get-started/paragraph.md) · [Español](../../../es/components/get-started/paragraph.md)
 
 Verwenden Sie **Paragraph** für einen einfachen Text, etwa eine Erklärung oder kurze Einführung. Sie können ihn auf eine oder mehrere Spalten verteilen. Für mehr Formatierungsoptionen oder Platzhalter verwenden Sie [Text](../basic/text.md).
 

@@ -1,6 +1,6 @@
 # Get Started
 
-[Components](../README.md) · [Nederlands](../../../nl/components/get-started/README.md) · [Deutsch](../../../de/components/get-started/README.md)
+[Components](../README.md) · [Nederlands](../../../nl/components/get-started/README.md) · [Deutsch](../../../de/components/get-started/README.md) · [Français](../../../fr/components/get-started/README.md) · [Español](../../../es/components/get-started/README.md)
 
 - [Header](header.md)
 - [Hero](hero.md)

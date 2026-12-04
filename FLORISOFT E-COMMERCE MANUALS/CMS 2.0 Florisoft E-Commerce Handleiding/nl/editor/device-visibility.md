@@ -1,6 +1,6 @@
 # Schermformaten en zichtbaarheid
 
-[Overzicht](README.md) · [English](../../en/editor/device-visibility.md) · [Deutsch](../../de/editor/device-visibility.md)
+[Overzicht](README.md) · [English](../../en/editor/device-visibility.md) · [Deutsch](../../de/editor/device-visibility.md) · [Français](../../fr/editor/device-visibility.md) · [Español](../../es/editor/device-visibility.md)
 
 Bezoekers kunnen je pagina op een computer, tablet of telefoon bekijken. Controleer per formaat of de inhoud leesbaar blijft.
 

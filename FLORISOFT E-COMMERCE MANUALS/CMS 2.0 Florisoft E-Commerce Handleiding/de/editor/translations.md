@@ -1,6 +1,6 @@
 # Inhalte übersetzen
 
-[Übersicht](README.md) · [Nederlands](../../nl/editor/translations.md) · [English](../../en/editor/translations.md)
+[Übersicht](README.md) · [Nederlands](../../nl/editor/translations.md) · [English](../../en/editor/translations.md) · [Français](../../fr/editor/translations.md) · [Español](../../es/editor/translations.md)
 
 Wenn Ihr Webshop mehrere Sprachen verwendet, können Sie den Text für jede Sprache einzeln eingeben.
 

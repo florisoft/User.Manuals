@@ -1,6 +1,6 @@
 # ProductsDisplay
 
-[Get Started](README.md) · [Nederlands](../../../nl/components/get-started/products-display.md) · [Deutsch](../../../de/components/get-started/products-display.md)
+[Get Started](README.md) · [Nederlands](../../../nl/components/get-started/products-display.md) · [Deutsch](../../../de/components/get-started/products-display.md) · [Français](../../../fr/components/get-started/products-display.md) · [Español](../../../es/components/get-started/products-display.md)
 
 Highlight a selection from the shop’s range. Visitors can see items directly on the page.
 

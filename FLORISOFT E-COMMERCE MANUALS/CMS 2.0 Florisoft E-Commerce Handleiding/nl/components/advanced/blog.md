@@ -1,6 +1,6 @@
 # Blog
 
-[Geavanceerd](README.md) · [English](../../../en/components/advanced/blog.md) · [Deutsch](../../../de/components/advanced/blog.md)
+[Geavanceerd](README.md) · [English](../../../en/components/advanced/blog.md) · [Deutsch](../../../de/components/advanced/blog.md) · [Français](../../../fr/components/advanced/blog.md) · [Español](../../../es/components/advanced/blog.md)
 
 Toon een overzicht waar bezoekers blogartikelen kunnen vinden. Gebruik dit op een pagina waarop je recente berichten of berichten over een onderwerp wilt verzamelen.
 

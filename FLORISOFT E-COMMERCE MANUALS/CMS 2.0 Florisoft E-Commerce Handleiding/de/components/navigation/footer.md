@@ -1,8 +1,8 @@
 # Footer
 
-[Navigation](README.md) · [Nederlands](../../../nl/components/navigation/footer.md) · [English](../../../en/components/navigation/footer.md)
+[Navigation](README.md) · [Nederlands](../../../nl/components/navigation/footer.md) · [English](../../../en/components/navigation/footer.md) · [Français](../../../fr/components/navigation/footer.md) · [Español](../../../es/components/navigation/footer.md)
 
-Mit **Footer** gestalten Sie die Fußzeile Ihres Webshops. Kontaktdaten, Öffnungszeiten und Links pflegen Sie zentral. Nach der Veröffentlichung erscheint die Änderung auf allen Seiten, die diese Fußzeile verwenden.
+Mit **Footer** pflegen Sie Kontaktdaten, Öffnungszeiten und Links zentral im CMS. Nach der Veröffentlichung sehen Besucher die Änderung am Ende jeder Webshop-Seite, die diese Fußzeile verwendet.
 
 ## Komponente finden
 

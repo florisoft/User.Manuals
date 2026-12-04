@@ -1,8 +1,8 @@
 # Seiten und Veröffentlichung
 
-[Anleitung](../README.md) · [Nederlands](../../nl/pages/README.md) · [English](../../en/pages/README.md)
+[Anleitung](../README.md) · [Nederlands](../../nl/pages/README.md) · [English](../../en/pages/README.md) · [Français](../../fr/pages/README.md) · [Español](../../es/pages/README.md)
 
-Verwalten Sie Seiten, Blogbeiträge und Änderungen, die Sie veröffentlichen möchten.
+Verwalten Sie Seiten und Blogbeiträge im CMS und wählen Sie, welche Änderungen Sie veröffentlichen.
 
 - [Eine Seite erstellen und verwalten](manage-pages.md)
 - [Seiten in Kategorien gruppieren](categories.md)

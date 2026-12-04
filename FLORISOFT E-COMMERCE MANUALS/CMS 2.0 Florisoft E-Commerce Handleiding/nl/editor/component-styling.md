@@ -1,6 +1,6 @@
 # De opmaak van een onderdeel aanpassen
 
-[Overzicht](README.md) · [English](../../en/editor/component-styling.md) · [Deutsch](../../de/editor/component-styling.md)
+[Overzicht](README.md) · [English](../../en/editor/component-styling.md) · [Deutsch](../../de/editor/component-styling.md) · [Français](../../fr/editor/component-styling.md) · [Español](../../es/editor/component-styling.md)
 
 Geef een onderdeel een passende kleur, afmeting of tussenruimte. De beschikbare instellingen hangen af van het geselecteerde onderdeel.
 

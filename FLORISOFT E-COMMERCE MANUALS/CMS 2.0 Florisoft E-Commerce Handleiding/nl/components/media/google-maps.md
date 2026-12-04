@@ -1,6 +1,6 @@
 # Google Maps
 
-[Media](README.md) · [English](../../../en/components/media/google-maps.md) · [Deutsch](../../../de/components/media/google-maps.md)
+[Media](README.md) · [English](../../../en/components/media/google-maps.md) · [Deutsch](../../../de/components/media/google-maps.md) · [Français](../../../fr/components/media/google-maps.md) · [Español](../../../es/components/media/google-maps.md)
 
 Toon een kaart aan bezoekers, bijvoorbeeld om een afhaallocatie te laten zien.
 

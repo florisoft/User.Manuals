@@ -1,6 +1,6 @@
 # Niveau 3 · Vind planten voor jouw plek
 
-[Snel starten](README.md) · [English](../../en/quickstart/level-3.md) · [Deutsch](../../de/quickstart/level-3.md)
+[Snel starten](README.md) · [English](../../en/quickstart/level-3.md) · [Deutsch](../../de/quickstart/level-3.md) · [Français](../../fr/quickstart/level-3.md) · [Español](../../es/quickstart/level-3.md)
 
 Maak een assortimenthomepage met twee ingangen en een raster met uitgelichte producten. Links staan de uitleg en een knop naar zonplanten. Rechts staan een foto en een knop naar schaduwplanten. Op mobiel staan beide blokken onder elkaar. Daaronder staat op elk scherm het productraster. Leg een foto, de adressen van twee bestaande categoriepagina’s en een bestaand aanbod met producten klaar. Pas de voorbeeldteksten aan je assortiment aan.
 
@@ -45,4 +45,4 @@ Maak een assortimenthomepage met twee ingangen en een raster met uitgelichte pro
 
 1. Open beide knoppen in het paginavoorbeeld en controleer of ze elk naar de juiste categorie leiden.
 2. Controleer op **Desktop** en **Mobile** of de gekozen producten onder de twee blokken verschijnen en of de kaarten leesbaar zijn.
-3. Klik op **Opslaan** bij het diskettepictogram. Je assortimenthomepage staat klaar als concept. [Opslaan en publiceren](../pages/save-publish.md)
+3. Klik op **Opslaan** bij het diskettepictogram. Je assortimenthomepage staat als concept in het CMS. [Opslaan en publiceren](../pages/save-publish.md)

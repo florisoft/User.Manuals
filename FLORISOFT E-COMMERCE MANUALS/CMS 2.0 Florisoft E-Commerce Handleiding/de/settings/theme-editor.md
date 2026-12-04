@@ -1,10 +1,10 @@
 # Das Theme ansehen
 
-[Übersicht](README.md) · [Nederlands](../../nl/settings/theme-editor.md) · [English](../../en/settings/theme-editor.md)
+[Übersicht](README.md) · [Nederlands](../../nl/settings/theme-editor.md) · [English](../../en/settings/theme-editor.md) · [Français](../../fr/settings/theme-editor.md) · [Español](../../es/settings/theme-editor.md)
 
 Ein Theme legt gemeinsame Gestaltungseinstellungen für den Webshop fest. Eine Änderung am Theme kann mehrere Seiten gleichzeitig betreffen.
 
-1. Öffnen Sie den Webshop oder die Vorschau und suchen Sie nach der Schaltfläche für den Theme-Editor, sofern verfügbar.
+1. Öffnen Sie den Webshop oder die CMS-Vorschau. Öffnen Sie über die entsprechende Schaltfläche den Theme-Editor, sofern verfügbar. Dort finden Sie die Theme-Einstellungen.
 2. Prüfen Sie, welches Theme aktiv ist. Öffnen Sie die Farb- oder Stileinstellungen, die Sie prüfen möchten.
 3. Prüfen Sie nach einer freigegebenen Änderung mehrere Seiten auf Lesbarkeit und einheitliche Darstellung.
 
@@ -14,7 +14,7 @@ Ein Theme legt gemeinsame Gestaltungseinstellungen für den Webshop fest. Eine �
 2. Wählen Sie das Theme, das standardmäßig im Webshop verwendet werden soll.
 3. Klicken Sie auf **Set as default**.
 4. Prüfen Sie den Namen des Themes und wählen Sie im Bestätigungsdialog erneut **Set as default**. Das gewählte Theme ist nun als **Default** gekennzeichnet.
-5. Melden Sie sich erneut an und prüfen Sie den Webshop mit dem neuen Standard-Theme.
+5. Melden Sie sich erneut an. Öffnen Sie einige Seiten im Webshop, um das neue Standard-Theme zu prüfen.
 
 ![Der niederländische Bestätigungsdialog zeigt das ausgewählte Theme und die Schaltfläche zum Festlegen als Standard.](../../assets/screenshots/guides/default-theme-confirm.nl.jpg)
 

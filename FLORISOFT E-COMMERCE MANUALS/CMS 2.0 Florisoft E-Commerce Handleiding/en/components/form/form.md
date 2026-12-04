@@ -1,6 +1,6 @@
 # Form
 
-[Form](README.md) · [Nederlands](../../../nl/components/form/form.md) · [Deutsch](../../../de/components/form/form.md)
+[Form](README.md) · [Nederlands](../../../nl/components/form/form.md) · [Deutsch](../../../de/components/form/form.md) · [Français](../../../fr/components/form/form.md) · [Español](../../../es/components/form/form.md)
 
 Build a form with fields suited to your request. For example, ask for a subject and message in an information request.
 
@@ -33,7 +33,7 @@ Use reCAPTCHA v3 to protect the form from automated spam. Google assesses the su
 
 ### 2. Configure reCAPTCHA for the storefront
 
-Open the storefront settings or ask your storefront administrator to do this step.
+These settings are part of the storefront configuration. Open the storefront settings or ask your storefront administrator to configure them.
 
 | Storefront setting | Value |
 | --- | --- |
@@ -47,7 +47,7 @@ Save the settings and have the storefront restarted. Keep the **Secret Key** in 
 
 1. Select **Form** in **Navigator** and enable **Use Recaptcha**. If the option is disabled, check that reCAPTCHA is active in the storefront settings and that both keys have been entered.
 2. Save the page and publish the change in the test environment. [Save and publish](../../pages/save-publish.md)
-3. Open the form page on the registered domain. Submit the form with test data and check the confirmation and submission record. [Form tracking](../../settings/form-tracking.md)
+3. Open the form page on the test storefront using the registered domain. Submit the form with test data and check the confirmation. Then check form tracking in the CMS for the submission record. [Form tracking](../../settings/form-tracking.md)
 
 ## Example
 

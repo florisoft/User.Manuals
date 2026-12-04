@@ -1,6 +1,6 @@
 # Stufe 3 · Pflanzen für Ihren Standort finden
 
-[Schnellstart](README.md) · [Nederlands](../../nl/quickstart/level-3.md) · [English](../../en/quickstart/level-3.md)
+[Schnellstart](README.md) · [Nederlands](../../nl/quickstart/level-3.md) · [English](../../en/quickstart/level-3.md) · [Français](../../fr/quickstart/level-3.md) · [Español](../../es/quickstart/level-3.md)
 
 Erstellen Sie eine Katalog-Startseite mit zwei Einstiegen ins Sortiment und einem Raster mit ausgewählten Produkten. Links stehen eine Einführung und eine Schaltfläche zu Pflanzen für sonnige Standorte. Rechts stehen ein Foto und eine Schaltfläche zu Schattenpflanzen. Auf dem Smartphone stehen die Bereiche untereinander. Das Produktraster erscheint auf allen Bildschirmgrößen darunter. Halten Sie ein Foto, die Adressen zweier vorhandener Kategorieseiten und ein vorhandenes Angebot mit Produkten bereit. Passen Sie die Beispieltexte an Ihr Sortiment an.
 
@@ -45,4 +45,4 @@ Erstellen Sie eine Katalog-Startseite mit zwei Einstiegen ins Sortiment und eine
 
 1. Klicken Sie in der Vorschau auf beide Schaltflächen und prüfen Sie, ob sie jeweils die richtige Kategorie öffnen.
 2. Prüfen Sie unter **Desktop** und **Mobilgerät**, ob die ausgewählten Produkte unter den beiden Bereichen erscheinen und die Karten gut lesbar sind.
-3. Klicken Sie auf **Speichern** (Diskettensymbol). Ihre Katalog-Startseite ist als Entwurf gespeichert. [Speichern und veröffentlichen](../pages/save-publish.md)
+3. Klicken Sie auf **Speichern** (Diskettensymbol). Ihre Katalog-Startseite ist als Entwurf im CMS gespeichert. [Speichern und veröffentlichen](../pages/save-publish.md)

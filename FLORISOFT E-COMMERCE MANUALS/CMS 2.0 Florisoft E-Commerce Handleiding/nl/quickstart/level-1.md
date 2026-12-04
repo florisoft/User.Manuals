@@ -1,6 +1,6 @@
 # Niveau 1 · Het actuele aanbod
 
-[Snel starten](README.md) · [English](../../en/quickstart/level-1.md) · [Deutsch](../../de/quickstart/level-1.md)
+[Snel starten](README.md) · [English](../../en/quickstart/level-1.md) · [Deutsch](../../de/quickstart/level-1.md) · [Français](../../fr/quickstart/level-1.md) · [Español](../../es/quickstart/level-1.md)
 
 Maak een eenvoudige kwekerijhomepage. Bezoekers lezen in één zin wat je kweekt en zien meteen je beschikbare aanbod als voorraadtegels. Gebruik hiervoor een webshop waarin al voorraad beschikbaar is.
 
@@ -34,7 +34,7 @@ Pas *tuinplanten* aan als je iets anders kweekt.
 
 1. Controleer of de voorraadtegels onder de tekst staan. Kies **Mobile** bovenaan de editor en kijk of de tegels leesbaar zijn en gemakkelijk aan te tikken zijn.
 2. Klik in het paginavoorbeeld op een tegel en controleer of het bijbehorende aanbod opent. [StockTiles](../components/get-started/stock-tiles.md)
-3. Klik op **Opslaan** bij het diskettepictogram. Je eerste homepage staat klaar als concept. [Opslaan en publiceren](../pages/save-publish.md)
+3. Klik op **Opslaan** bij het diskettepictogram. Je eerste homepage staat als concept in het CMS. [Opslaan en publiceren](../pages/save-publish.md)
 
 Is er nog geen voorraad beschikbaar voor je oefenpagina? Gebruik voorlopig een [Button](../components/navigation/button.md) met **Bekijk het aanbod** en laat die naar je bestaande aanbodpagina verwijzen.
 

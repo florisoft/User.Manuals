@@ -1,6 +1,6 @@
 # Blogbeiträge und Blogkategorien
 
-[Übersicht](README.md) · [Nederlands](../../nl/pages/blog.md) · [English](../../en/pages/blog.md)
+[Übersicht](README.md) · [Nederlands](../../nl/pages/blog.md) · [English](../../en/pages/blog.md) · [Français](../../fr/pages/blog.md) · [Español](../../es/pages/blog.md)
 
 Gruppieren Sie Beiträge zu verwandten Themen in Blogkategorien. Der Blogbeitrag ist der Artikel, den Besucher lesen.
 

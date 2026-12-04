@@ -1,6 +1,6 @@
 # Layout
 
-[Base](README.md) · [Nederlands](../../../nl/components/basic/layout.md) · [English](../../../en/components/basic/layout.md)
+[Base](README.md) · [Nederlands](../../../nl/components/basic/layout.md) · [English](../../../en/components/basic/layout.md) · [Français](../../../fr/components/basic/layout.md) · [Español](../../../es/components/basic/layout.md)
 
 **Layout** ist der Baustein für den Seitenaufbau. Gruppieren Sie damit Komponenten, etwa ein Bild neben einem Text, oder geben Sie einem ganzen Abschnitt einen gemeinsamen Hintergrund. In einem Layout können Sie mehrere weitere Layouts unterbringen. Jeder Block kann dann eigene Inhalte, eine eigene Breite und eine eigene Anordnung haben.
 

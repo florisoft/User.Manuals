@@ -1,6 +1,6 @@
 # UwAccount
 
-[Gebruiker](README.md) · [English](../../../en/components/user/uw-account.md) · [Deutsch](../../../de/components/user/uw-account.md)
+[Gebruiker](README.md) · [English](../../../en/components/user/uw-account.md) · [Deutsch](../../../de/components/user/uw-account.md) · [Français](../../../fr/components/user/uw-account.md) · [Español](../../../es/components/user/uw-account.md)
 
 Toon links naar accountfuncties, zoals klantgegevens en het wijzigen van een wachtwoord, op een pagina in je webshop.
 

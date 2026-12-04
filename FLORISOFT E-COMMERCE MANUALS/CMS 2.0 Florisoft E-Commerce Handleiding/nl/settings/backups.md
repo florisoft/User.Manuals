@@ -1,6 +1,6 @@
 # Back-ups bekijken
 
-[Overzicht](README.md) · [English](../../en/settings/backups.md) · [Deutsch](../../de/settings/backups.md)
+[Overzicht](README.md) · [English](../../en/settings/backups.md) · [Deutsch](../../de/settings/backups.md) · [Français](../../fr/settings/backups.md) · [Español](../../es/settings/backups.md)
 
 Een back-up is een reservekopie waarmee een beheerder kan beoordelen welke inhoud beschikbaar is voor herstel.
 

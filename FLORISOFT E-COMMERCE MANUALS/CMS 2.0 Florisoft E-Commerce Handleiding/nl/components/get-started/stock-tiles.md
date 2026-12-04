@@ -1,6 +1,6 @@
 # StockTiles
 
-[Aan de slag](README.md) · [English](../../../en/components/get-started/stock-tiles.md) · [Deutsch](../../../de/components/get-started/stock-tiles.md)
+[Aan de slag](README.md) · [English](../../../en/components/get-started/stock-tiles.md) · [Deutsch](../../../de/components/get-started/stock-tiles.md) · [Français](../../../fr/components/get-started/stock-tiles.md) · [Español](../../../es/components/get-started/stock-tiles.md)
 
 Toon voorraad als tegels op je webshop. Zo kan een bezoeker het beschikbare aanbod sneller herkennen.
 

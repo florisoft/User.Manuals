@@ -1,6 +1,6 @@
 # Header
 
-[Aan de slag](README.md) · [English](../../../en/components/get-started/header.md) · [Deutsch](../../../de/components/get-started/header.md)
+[Aan de slag](README.md) · [English](../../../en/components/get-started/header.md) · [Deutsch](../../../de/components/get-started/header.md) · [Français](../../../fr/components/get-started/header.md) · [Español](../../../es/components/get-started/header.md)
 
 Voeg een titel of tussenkop toe. Kies het kopniveau om aan te geven waar die kop in de opbouw van je tekst hoort.
 

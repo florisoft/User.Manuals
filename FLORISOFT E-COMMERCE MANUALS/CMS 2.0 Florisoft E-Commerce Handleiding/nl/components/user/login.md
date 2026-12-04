@@ -1,6 +1,6 @@
 # Login
 
-[Gebruiker](README.md) · [English](../../../en/components/user/login.md) · [Deutsch](../../../de/components/user/login.md)
+[Gebruiker](README.md) · [English](../../../en/components/user/login.md) · [Deutsch](../../../de/components/user/login.md) · [Français](../../../fr/components/user/login.md) · [Español](../../../es/components/user/login.md)
 
 Voeg een inlogformulier toe aan een pagina van je webshop. Je kiest de kop boven het formulier en de pagina waarop bezoekers na het inloggen moeten uitkomen.
 

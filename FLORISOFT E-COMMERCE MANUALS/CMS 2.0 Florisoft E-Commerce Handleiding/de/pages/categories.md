@@ -1,6 +1,6 @@
 # Seiten in Kategorien gruppieren
 
-[Übersicht](README.md) · [Nederlands](../../nl/pages/categories.md) · [English](../../en/pages/categories.md)
+[Übersicht](README.md) · [Nederlands](../../nl/pages/categories.md) · [English](../../en/pages/categories.md) · [Français](../../fr/pages/categories.md) · [Español](../../es/pages/categories.md)
 
 Eine Kategorie fasst passende Seiten zusammen, etwa Informationen zu Lieferung und Abholung.
 

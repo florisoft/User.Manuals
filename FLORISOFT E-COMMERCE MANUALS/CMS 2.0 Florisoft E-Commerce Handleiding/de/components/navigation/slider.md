@@ -1,6 +1,6 @@
 # Slider
 
-[Navigation](README.md) · [Nederlands](../../../nl/components/navigation/slider.md) · [English](../../../en/components/navigation/slider.md)
+[Navigation](README.md) · [Nederlands](../../../nl/components/navigation/slider.md) · [English](../../../en/components/navigation/slider.md) · [Français](../../../fr/components/navigation/slider.md) · [Español](../../../es/components/navigation/slider.md)
 
 Mit **Slider** zeigen Sie mehrere Elemente nacheinander an. Besucher können zum Beispiel mehrere Bilder an derselben Stelle der Seite durchblättern.
 

@@ -1,6 +1,6 @@
 # Button
 
-[Navigation](README.md) · [Nederlands](../../../nl/components/navigation/button.md) · [Deutsch](../../../de/components/navigation/button.md)
+[Navigation](README.md) · [Nederlands](../../../nl/components/navigation/button.md) · [Deutsch](../../../de/components/navigation/button.md) · [Français](../../../fr/components/navigation/button.md) · [Español](../../../es/components/navigation/button.md)
 
 Add a button that takes visitors to another page or web address. Use a short label that tells visitors where it leads, such as **View the range**.
 

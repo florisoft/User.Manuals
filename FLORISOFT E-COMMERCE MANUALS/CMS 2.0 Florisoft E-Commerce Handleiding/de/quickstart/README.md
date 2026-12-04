@@ -1,8 +1,8 @@
 # Schnellstart
 
-[Anleitung](../README.md) · [Nederlands](../../nl/quickstart/README.md) · [English](../../en/quickstart/README.md)
+[Anleitung](../README.md) · [Nederlands](../../nl/quickstart/README.md) · [English](../../en/quickstart/README.md) · [Français](../../fr/quickstart/README.md) · [Español](../../es/quickstart/README.md)
 
-Wählen Sie, welche Startseite Sie erstellen möchten. Jede Anleitung beginnt mit einer leeren Seite und führt Sie bis zur Vorschau und zum Speichern.
+Wählen Sie, welche Startseite Sie erstellen möchten. In jeder Anleitung beginnen Sie mit einer leeren Seite, prüfen Ihre Startseite in der CMS-Vorschau und speichern sie als Entwurf.
 
 | Anleitung | Ihre Startseite | Das lernen Sie |
 | --- | --- | --- |

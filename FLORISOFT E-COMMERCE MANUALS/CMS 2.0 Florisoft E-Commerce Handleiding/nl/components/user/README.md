@@ -1,6 +1,6 @@
 # Gebruiker
 
-[Componenten](../README.md) · [English](../../../en/components/user/README.md) · [Deutsch](../../../de/components/user/README.md)
+[Componenten](../README.md) · [English](../../../en/components/user/README.md) · [Deutsch](../../../de/components/user/README.md) · [Français](../../../fr/components/user/README.md) · [Español](../../../es/components/user/README.md)
 
 - [Login](login.md)
 - [UwAccount](uw-account.md)

@@ -1,6 +1,6 @@
 # Navigatie
 
-[Componenten](../README.md) · [English](../../../en/components/navigation/README.md) · [Deutsch](../../../de/components/navigation/README.md)
+[Componenten](../README.md) · [English](../../../en/components/navigation/README.md) · [Deutsch](../../../de/components/navigation/README.md) · [Français](../../../fr/components/navigation/README.md) · [Español](../../../es/components/navigation/README.md)
 
 - [Breadcrumbs](breadcrumbs.md)
 - [Button](button.md)

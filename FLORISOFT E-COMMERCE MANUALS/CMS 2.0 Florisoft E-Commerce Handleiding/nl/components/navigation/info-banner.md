@@ -1,6 +1,6 @@
 # InfoBanner
 
-[Navigatie](README.md) · [English](../../../en/components/navigation/info-banner.md) · [Deutsch](../../../de/components/navigation/info-banner.md)
+[Navigatie](README.md) · [English](../../../en/components/navigation/info-banner.md) · [Deutsch](../../../de/components/navigation/info-banner.md) · [Français](../../../fr/components/navigation/info-banner.md) · [Español](../../../es/components/navigation/info-banner.md)
 
 Laat een mededeling opvallen. Gebruik een banner bijvoorbeeld voor een aangepaste openingstijd of een verwijzing naar meer informatie.
 

@@ -1,6 +1,6 @@
 # Onderdelen toevoegen en ordenen
 
-[Overzicht](README.md) · [English](../../en/editor/manage-components.md) · [Deutsch](../../de/editor/manage-components.md)
+[Overzicht](README.md) · [English](../../en/editor/manage-components.md) · [Deutsch](../../de/editor/manage-components.md) · [Français](../../fr/editor/manage-components.md) · [Español](../../es/editor/manage-components.md)
 
 Een component is een onderdeel van een pagina, zoals een kop, afbeelding of formulier. Gebruik de Navigator om de onderdelen terug te vinden.
 

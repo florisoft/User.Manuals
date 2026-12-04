@@ -1,6 +1,6 @@
 # Pagina’s groeperen met categorieën
 
-[Overzicht](README.md) · [English](../../en/pages/categories.md) · [Deutsch](../../de/pages/categories.md)
+[Overzicht](README.md) · [English](../../en/pages/categories.md) · [Deutsch](../../de/pages/categories.md) · [Français](../../fr/pages/categories.md) · [Español](../../es/pages/categories.md)
 
 Een categorie kan verwante pagina’s bij elkaar brengen, bijvoorbeeld informatie over levering en afhalen.
 

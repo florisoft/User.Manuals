@@ -1,0 +1,95 @@
+# Layout
+
+[base](README.md) · [Nederlands](../../../nl/components/basic/layout.md) · [English](../../../en/components/basic/layout.md) · [Deutsch](../../../de/components/basic/layout.md) · [Español](../../../es/components/basic/layout.md)
+
+**Layout** structure une page. Regroupez des composants, par exemple une image à côté d’un texte, ou appliquez un arrière-plan commun à toute une section. Vous pouvez imbriquer plusieurs Layouts dans un autre Layout. Chaque bloc peut alors avoir son propre contenu, sa largeur et sa disposition.
+
+## Trouver le composant
+
+Ouvrez la page dans l’éditeur du CMS. Dans le **Navigator**, à droite, cliquez sur le bouton d’ajout de composant à côté de la page ou du groupe. Recherchez **Layout** et cliquez sur **+** en bas à droite de sa vignette. [Ajouter et organiser des composants](../../editor/manage-components.md)
+
+![Vignette Layout dans le sélecteur. Le bouton d’ajout se trouve en bas à droite.](../../../assets/screenshots/components/layout/picker.en.jpg)
+
+## Imbriquer des Layouts dans une section
+
+1. Ajoutez un **Layout** pour toute la section. C’est le Layout extérieur.
+2. Dans le **Navigator**, cliquez sur le bouton d’ajout à côté de ce Layout et ajoutez un autre **Layout** à l’intérieur.
+3. Ajoutez de la même façon un second Layout à côté du premier. Vérifiez que les deux ont un niveau de retrait sous le Layout extérieur.
+4. Cliquez sur le bouton d’ajout du premier Layout imbriqué et ajoutez [Paragraph](../get-started/paragraph.md) pour une courte explication.
+5. Ajoutez [Image](../media/image.md) au second Layout imbriqué et choisissez une image. Pour un titre au-dessus du texte, ajoutez [Header](../get-started/header.md).
+
+![Le Layout extérieur contient deux Layouts imbriqués. Le premier contient Paragraph, le second Image.](../../../assets/screenshots/components/layout/nested-layouts.en.jpg)
+
+Utilisez le **Layout extérieur** pour disposer ensemble les Layouts imbriqués. Sélectionnez un **Layout imbriqué** pour régler sa largeur ou organiser son contenu.
+
+## Choisir entre Flexbox et la grille
+
+Sélectionnez le Layout extérieur dans le **Navigator** et ouvrez **Disposition**. Dans **Type de disposition**, choisissez l’icône des colonnes pour **Flexbox** ou l’icône en quadrillage pour **Grille**.
+
+| Type de disposition | Quand l’utiliser |
+| --- | --- |
+| **Flexbox** | Pour des éléments en ligne ou en colonne. Par exemple, placez un texte à côté d’une image ou empilez un titre, un texte et un bouton. |
+| **Grille** | Pour des blocs répartis sur des lignes et des colonnes. Par exemple, alignez des cartes de catégorie selon un motif régulier. |
+
+![Dans Layout type, l’icône de gauche sélectionne Flexbox.](../../../assets/screenshots/components/layout/flex-type.en.jpg)
+![Dans Layout type, l’icône de droite sélectionne Grid.](../../../assets/screenshots/components/layout/grid-type.en.jpg)
+
+Utilisez **Répartition** pour distribuer les éléments dans l’espace disponible et **Alignement** pour aligner leurs bords ou leurs centres.
+
+Dans **Espace entre les éléments**, choisissez un petit, moyen ou grand espacement, ou indiquez une valeur personnalisée, par exemple `16px`. Développez le champ pour régler séparément les espacements des lignes et des colonnes. Contrôlez le résultat dans l’aperçu.
+
+![Les préréglages Small, Medium et Large figurent à côté de l’option Custom sélectionnée.](../../../assets/screenshots/components/layout/gap-size.en.jpg)
+
+Avec **Flexbox**, utilisez **Direction flex** pour placer les éléments côte à côte ou les empiler. Utilisez **Retour à la ligne** pour décider s’ils peuvent passer à la ligne suivante quand l’espace manque. Avec **Grille**, réglez l’alignement et les espacements pour le quadrillage.
+
+## Répartir la largeur entre Layouts imbriqués
+
+1. Sélectionnez le premier Layout imbriqué dans le **Navigator**.
+2. Ouvrez **Disposition** et réglez **Largeur relative** pour l’écran sélectionné. Avec **Flexbox**, utilisez le curseur de **1** à **12**. Avec **Grille**, cliquez sur le bloc correspondant au nombre de colonnes voulues, par exemple le huitième pour **8 / 12**.
+3. Sélectionnez le Layout imbriqué suivant et choisissez sa propre valeur. Donnez des valeurs égales aux blocs qui doivent occuper le même espace. Augmentez la valeur du bloc qui doit occuper une plus grande part de la même ligne.
+4. Vérifiez les proportions dans l’aperçu. Les espacements et la largeur d’écran disponible influencent la place de chaque bloc.
+
+![En Flexbox, le curseur de largeur relative du premier Layout imbriqué est réglé sur 8.](../../../assets/screenshots/components/layout/relative-width.en.jpg)
+![En mode Grid, huit blocs sur douze sont sélectionnés. La valeur 8 / 12 figure en dessous.](../../../assets/screenshots/components/layout/grid-relative-width.en.jpg)
+
+Dans cet exemple, choisissez une ligne **Flexbox**. Réglez le Layout imbriqué avec **Paragraph** sur **8** et celui avec **Image** sur **4**. Le texte occupe ainsi plus de place que l’image. Pour trois cartes de même largeur, essayez une **Grille** avec trois Layouts réglés de la même façon, par exemple sur **4** chacun. Vérifiez leur répartition dans l’aperçu.
+
+**Format** règle la largeur d’un Layout placé directement dans un conteneur, par exemple juste sous la page. Utilisez **Largeur relative** sur les Layouts imbriqués pour répartir l’espace *à l’intérieur* de la section.
+
+## Adapter la disposition aux mobiles
+
+1. En haut de l’éditeur, choisissez l’affichage sur ordinateur et sélectionnez le Layout extérieur.
+2. Ouvrez **Disposition**. Choisissez par exemple **Flexbox** en ligne pour afficher deux blocs côte à côte.
+3. Choisissez **Mobile** en haut de l’éditeur et rouvrez **Disposition** sur le même composant.
+4. Dans **Direction flex**, cliquez sur la flèche vers le bas pour choisir la colonne. Les blocs s’empilent sur mobile.
+5. Contrôlez aussi la tablette. Pour chaque taille, vérifiez l’ordre, la largeur du texte et les espacements. Ajustez la largeur relative pour la taille sélectionnée si nécessaire.
+
+![Dans les réglages mobiles, la flèche vers le bas sélectionne la disposition en colonne.](../../../assets/screenshots/components/layout/mobile-direction.en.jpg)
+
+Voir aussi [Tailles d’écran et visibilité](../../editor/device-visibility.md) et [Mettre en forme un composant](../../editor/component-styling.md).
+
+## Définir un lien par langue
+
+1. Sélectionnez **Layout** dans le **Navigator** et ouvrez la section du lien.
+2. Sélectionnez la langue sous **Modifier les traductions**.
+3. Indiquez la destination dans **Adresse du lien**, dans la colonne de la langue concernée. Répétez pour les langues qui ont besoin d’une autre destination.
+4. Ouvrez l’aperçu du CMS dans chaque langue et cliquez sur le bloc pour vérifier le lien.
+
+![L’écran des traductions affiche des adresses différentes pour le néerlandais et l’allemand.](../../../assets/screenshots/components/layout/translated-link.en.jpg)
+
+## Superposer une couleur à l’arrière-plan
+
+1. Sélectionnez le Layout et ouvrez l’onglet de style avec l’icône de palette.
+2. Dans **Arrière-plan**, ouvrez **Propriétés de superposition** et choisissez une **Couleur de superposition**.
+3. Réglez l’**Opacité de superposition**. À **0 %**, la couche est transparente. À **100 %**, elle est opaque. Essayez **45 %** et vérifiez que le texte sur l’image reste lisible.
+
+![Le curseur Overlay opacity est réglé sur 45 %.](../../../assets/screenshots/components/layout/overlay-opacity.en.jpg)
+
+## Ajouter une vidéo d’arrière-plan
+
+1. Ouvrez **Médias** dans les réglages du **Layout**.
+2. Utilisez **Changer le média** pour choisir un fichier vidéo dans la médiathèque ou indiquez l’**URL de la vidéo**.
+3. Si nécessaire, choisissez une **Image d’aperçu** lorsque le réglage est disponible.
+4. Vérifiez dans l’aperçu du CMS que la vidéo apparaît et que le contenu du bloc reste lisible.
+
+![La rubrique Media contient le bouton Change media et le champ Video URL.](../../../assets/screenshots/components/layout/background-video.en.jpg)

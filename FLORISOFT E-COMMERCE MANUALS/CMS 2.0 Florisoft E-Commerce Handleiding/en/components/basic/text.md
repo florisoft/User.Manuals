@@ -1,6 +1,6 @@
 # Text
 
-[Basic](README.md) · [Nederlands](../../../nl/components/basic/text.md) · [Deutsch](../../../de/components/basic/text.md)
+[Basic](README.md) · [Nederlands](../../../nl/components/basic/text.md) · [Deutsch](../../../de/components/basic/text.md) · [Français](../../../fr/components/basic/text.md) · [Español](../../../es/components/basic/text.md)
 
 Use **Text** when you need more formatting options, such as lists, links, or placeholders. You can format the text in the editor or write it in **Markdown**. For a simple paragraph or short introduction, [Paragraph](../get-started/paragraph.md) is the easiest choice.
 

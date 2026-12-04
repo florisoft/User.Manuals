@@ -1,6 +1,6 @@
 # Layout
 
-[Basis](README.md) · [English](../../../en/components/basic/layout.md) · [Deutsch](../../../de/components/basic/layout.md)
+[Basis](README.md) · [English](../../../en/components/basic/layout.md) · [Deutsch](../../../de/components/basic/layout.md) · [Français](../../../fr/components/basic/layout.md) · [Español](../../../es/components/basic/layout.md)
 
 **Layout** is het basisblok waarmee je een pagina opbouwt. Je gebruikt het om onderdelen te groeperen, zoals een afbeelding naast tekst, of om een hele sectie een gezamenlijke achtergrond te geven. Je kunt ook meerdere Layouts in één Layout plaatsen. Zo verdeel je een sectie in blokken die elk hun eigen inhoud, breedte en indeling hebben.
 

@@ -1,6 +1,6 @@
 # Manage images and files
 
-[Overview](README.md) · [Nederlands](../../nl/media/library.md) · [Deutsch](../../de/media/library.md)
+[Overview](README.md) · [Nederlands](../../nl/media/library.md) · [Deutsch](../../de/media/library.md) · [Français](../../fr/media/library.md) · [Español](../../es/media/library.md)
 
 **Media** is where you find files to use on pages, such as images and videos.
 
@@ -8,7 +8,7 @@ You need CMS administrator access to look up, upload, or delete files in the med
 
 1. Open the CMS menu and choose **Media**.
 2. Open **Media Library** and browse to the folder you need. Open **Upload** to add a new file.
-3. Open the page and select a component that uses a file, such as [Image](../components/media/image.md).
+3. Open the page in the CMS editor and select a component that uses a file, such as [Image](../components/media/image.md).
 4. Select the file in the editor. In the preview, check that the image is clear and fits the page.
 
 ![Open the menu (1) and choose Media in the CMS section (2).](../../assets/screenshots/guides/menu.nl.png)

@@ -1,6 +1,6 @@
 # Paragraph
 
-[Get Started](README.md) · [Nederlands](../../../nl/components/get-started/paragraph.md) · [Deutsch](../../../de/components/get-started/paragraph.md)
+[Get Started](README.md) · [Nederlands](../../../nl/components/get-started/paragraph.md) · [Deutsch](../../../de/components/get-started/paragraph.md) · [Français](../../../fr/components/get-started/paragraph.md) · [Español](../../../es/components/get-started/paragraph.md)
 
 Start with **Paragraph** for a simple passage of text, such as an explanation or a short introduction. You can arrange it in one or more columns. For more formatting options or placeholders, use [Text](../basic/text.md).
 

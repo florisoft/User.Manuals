@@ -1,6 +1,6 @@
 # Level 2 · Spring in bloom
 
-[Quickstart](README.md) · [Nederlands](../../nl/quickstart/level-2.md) · [Deutsch](../../de/quickstart/level-2.md)
+[Quickstart](README.md) · [Nederlands](../../nl/quickstart/level-2.md) · [Deutsch](../../de/quickstart/level-2.md) · [Français](../../fr/quickstart/level-2.md) · [Español](../../es/quickstart/level-2.md)
 
 Build a campaign homepage with a large opening photo, one button to the collection, and a second photo that shows how to use the collection. Have a wide collection photo, a photo showing the plants in use, and the address of an existing collection page ready.
 
@@ -29,4 +29,4 @@ Build a campaign homepage with a large opening photo, one button to the collecti
 
 1. Choose **Desktop** and then **Mobile**. Check that the Hero text is readable over the photo, the main subject stays visible, and the inspiration section follows it.
 2. In the page preview, click **Explore the spring collection** and check the destination.
-3. Click **Save**, shown as a floppy disk. Your campaign homepage is ready as a draft. [Save and publish](../pages/save-publish.md)
+3. Click **Save**, shown as a floppy disk. Your campaign homepage is saved as a draft in the CMS. [Save and publish](../pages/save-publish.md)

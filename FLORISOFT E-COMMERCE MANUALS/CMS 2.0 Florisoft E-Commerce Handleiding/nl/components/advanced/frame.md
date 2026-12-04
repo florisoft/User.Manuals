@@ -1,6 +1,6 @@
 # Frame
 
-[Geavanceerd](README.md) · [English](../../../en/components/advanced/frame.md) · [Deutsch](../../../de/components/advanced/frame.md)
+[Geavanceerd](README.md) · [English](../../../en/components/advanced/frame.md) · [Deutsch](../../../de/components/advanced/frame.md) · [Français](../../../fr/components/advanced/frame.md) · [Español](../../../es/components/advanced/frame.md)
 
 Gebruik **Frame** om hetzelfde inhoudsblok op meerdere pagina’s te tonen. De inhoud komt uit een Template. Als je die Template bijwerkt, verandert het blok overal waar die is gekoppeld.
 

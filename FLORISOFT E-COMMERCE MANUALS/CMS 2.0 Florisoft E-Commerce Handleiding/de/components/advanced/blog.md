@@ -1,6 +1,6 @@
 # Blog
 
-[Erweitert](README.md) · [Nederlands](../../../nl/components/advanced/blog.md) · [English](../../../en/components/advanced/blog.md)
+[Erweitert](README.md) · [Nederlands](../../../nl/components/advanced/blog.md) · [English](../../../en/components/advanced/blog.md) · [Français](../../../fr/components/advanced/blog.md) · [Español](../../../es/components/advanced/blog.md)
 
 Zeigen Sie Besuchern eine Übersicht Ihrer Blogbeiträge, etwa der neuesten Artikel oder der Beiträge zu einem bestimmten Thema.
 

@@ -1,6 +1,6 @@
 # Components
 
-[Manual](../README.md) · [Nederlands](../../nl/components/README.md) · [Deutsch](../../de/components/README.md)
+[Manual](../README.md) · [Nederlands](../../nl/components/README.md) · [Deutsch](../../de/components/README.md) · [Français](../../fr/components/README.md) · [Español](../../es/components/README.md)
 
 Look for the component in the same category as in the CMS picker. Each guide explains when to use the component and how to set it up.
 

@@ -1,6 +1,6 @@
 # Find your way around the editor
 
-[Overview](README.md) · [Nederlands](../../nl/editor/workspace.md) · [Deutsch](../../de/editor/workspace.md)
+[Overview](README.md) · [Nederlands](../../nl/editor/workspace.md) · [Deutsch](../../de/editor/workspace.md) · [Français](../../fr/editor/workspace.md) · [Español](../../es/editor/workspace.md)
 
 The editor has three areas. The controls are on the left, the page preview is in the middle, and Navigator is on the right.
 

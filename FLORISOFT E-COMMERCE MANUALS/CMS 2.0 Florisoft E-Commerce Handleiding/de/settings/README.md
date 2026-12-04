@@ -1,8 +1,8 @@
 # Einstellungen und Verwaltung
 
-[Anleitung](../README.md) · [Nederlands](../../nl/settings/README.md) · [English](../../en/settings/README.md)
+[Anleitung](../README.md) · [Nederlands](../../nl/settings/README.md) · [English](../../en/settings/README.md) · [Français](../../fr/settings/README.md) · [Español](../../es/settings/README.md)
 
-Verwalten Sie Einstellungen, die für mehrere Seiten oder den gesamten Webshop gelten können.
+Passen Sie im CMS Einstellungen für mehrere Seiten oder den gesamten Webshop an, etwa Templates, Fußzeilen und Weiterleitungen.
 
 - [Das Theme ansehen](theme-editor.md)
 - [Links und Weiterleitungen verwalten](links-redirects.md)

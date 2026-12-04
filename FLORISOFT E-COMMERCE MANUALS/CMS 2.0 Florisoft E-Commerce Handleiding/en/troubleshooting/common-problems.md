@@ -1,6 +1,6 @@
 # Fix common problems
 
-[Overview](README.md) · [Nederlands](../../nl/troubleshooting/common-problems.md) · [Deutsch](../../de/troubleshooting/common-problems.md)
+[Overview](README.md) · [Nederlands](../../nl/troubleshooting/common-problems.md) · [Deutsch](../../de/troubleshooting/common-problems.md) · [Français](../../fr/troubleshooting/common-problems.md) · [Español](../../es/troubleshooting/common-problems.md)
 
 Start with what you see on screen. These checks can help narrow down the cause.
 

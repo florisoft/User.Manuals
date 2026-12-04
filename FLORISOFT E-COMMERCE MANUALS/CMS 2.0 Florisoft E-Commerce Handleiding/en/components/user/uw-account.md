@@ -1,6 +1,6 @@
 # UwAccount
 
-[User](README.md) · [Nederlands](../../../nl/components/user/uw-account.md) · [Deutsch](../../../de/components/user/uw-account.md)
+[User](README.md) · [Nederlands](../../../nl/components/user/uw-account.md) · [Deutsch](../../../de/components/user/uw-account.md) · [Français](../../../fr/components/user/uw-account.md) · [Español](../../../es/components/user/uw-account.md)
 
 Display links to account functions on a storefront page, such as customer details and changing a password.
 

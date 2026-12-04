@@ -1,6 +1,6 @@
 # Hero
 
-[Get Started](README.md) · [Nederlands](../../../nl/components/get-started/hero.md) · [Deutsch](../../../de/components/get-started/hero.md)
+[Get Started](README.md) · [Nederlands](../../../nl/components/get-started/hero.md) · [Deutsch](../../../de/components/get-started/hero.md) · [Français](../../../fr/components/get-started/hero.md) · [Español](../../../es/components/get-started/hero.md)
 
 Create a large introductory section with an image, title, and button. It helps visitors understand what the page is about as soon as they arrive.
 

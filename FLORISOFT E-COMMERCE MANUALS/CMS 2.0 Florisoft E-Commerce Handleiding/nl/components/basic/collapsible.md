@@ -1,6 +1,6 @@
 # Collapsible
 
-[Basis](README.md) · [English](../../../en/components/basic/collapsible.md) · [Deutsch](../../../de/components/basic/collapsible.md)
+[Basis](README.md) · [English](../../../en/components/basic/collapsible.md) · [Deutsch](../../../de/components/basic/collapsible.md) · [Français](../../../fr/components/basic/collapsible.md) · [Español](../../../es/components/basic/collapsible.md)
 
 Gebruik **Collapsible** om inhoud onder een klikbare kop te zetten. Bezoekers kunnen het blok uitklappen om de inhoud te lezen en weer inklappen. Gebruik het bijvoorbeeld voor het antwoord op een veelgestelde vraag.
 

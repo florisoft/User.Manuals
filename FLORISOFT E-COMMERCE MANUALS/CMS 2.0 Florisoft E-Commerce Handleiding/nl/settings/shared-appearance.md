@@ -1,6 +1,6 @@
 # Gedeelde opmaak en kleurgroepen
 
-[Overzicht](README.md) · [English](../../en/settings/shared-appearance.md) · [Deutsch](../../de/settings/shared-appearance.md)
+[Overzicht](README.md) · [English](../../en/settings/shared-appearance.md) · [Deutsch](../../de/settings/shared-appearance.md) · [Français](../../fr/settings/shared-appearance.md) · [Español](../../es/settings/shared-appearance.md)
 
 Gedeelde opmaak helpt onderdelen herkenbaar te houden. Een aanpassing kan op meer dan één plek zichtbaar zijn.
 

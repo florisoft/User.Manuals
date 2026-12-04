@@ -1,6 +1,6 @@
 # Veelvoorkomende problemen oplossen
 
-[Overzicht](README.md) · [English](../../en/troubleshooting/common-problems.md) · [Deutsch](../../de/troubleshooting/common-problems.md)
+[Overzicht](README.md) · [English](../../en/troubleshooting/common-problems.md) · [Deutsch](../../de/troubleshooting/common-problems.md) · [Français](../../fr/troubleshooting/common-problems.md) · [Español](../../es/troubleshooting/common-problems.md)
 
 Begin bij wat je op het scherm ziet. Met de controles hieronder kun je de oorzaak vaak verder afbakenen.
 

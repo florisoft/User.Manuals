@@ -1,6 +1,6 @@
 # Workspace preferences
 
-[Overview](README.md) · [Nederlands](../../nl/editor/preferences.md) · [Deutsch](../../de/editor/preferences.md)
+[Overview](README.md) · [Nederlands](../../nl/editor/preferences.md) · [Deutsch](../../de/editor/preferences.md) · [Français](../../fr/editor/preferences.md) · [Español](../../es/editor/preferences.md)
 
 Preferences control the appearance and behavior of your CMS editor.
 

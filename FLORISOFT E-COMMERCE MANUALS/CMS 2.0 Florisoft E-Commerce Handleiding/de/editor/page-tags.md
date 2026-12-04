@@ -1,6 +1,6 @@
 # Seiteninhalte mit Tags verknüpfen
 
-[Übersicht](README.md) · [Nederlands](../../nl/editor/page-tags.md) · [English](../../en/editor/page-tags.md)
+[Übersicht](README.md) · [Nederlands](../../nl/editor/page-tags.md) · [English](../../en/editor/page-tags.md) · [Français](../../fr/editor/page-tags.md) · [Español](../../es/editor/page-tags.md)
 
 Mit **Tag** übernehmen Sie Werte aus den Seiteneinstellungen in eine Komponente. So kann eine Überschrift den Seitentitel übernehmen. Ein Layout kann das Seitenbild und den Seitenlink zugleich verwenden.
 
@@ -22,6 +22,6 @@ Mit **Tag** übernehmen Sie Werte aus den Seiteneinstellungen in eine Komponente
 1. Legen Sie in den Einstellungen Ihrer [Blogseite](../pages/blog.md) das Bild fest und prüfen Sie die URL des Beitrags.
 2. Öffnen Sie das Template für die Beitragskarte, das die [Blog-Komponente](../components/advanced/blog.md) auf der Startseite verwendet. Wählen Sie das **Layout** aus, das das anklickbare Bild enthalten soll.
 3. Öffnen Sie die Registerkarte mit dem Zahnradsymbol und wählen Sie unter **Tag** sowohl **Image** als auch **Link**.
-4. Öffnen Sie die Blogübersicht auf Ihrer Startseite. **Image** zeigt das Bild des Beitrags. **Link** macht das gesamte Layout anklickbar und führt zur URL desselben Beitrags. Klicken Sie zur Kontrolle auf das Bild.
+4. Prüfen Sie die Blogübersicht Ihrer Startseite in der CMS-Vorschau. **Image** zeigt das Bild des Beitrags. **Link** macht das gesamte Layout anklickbar und führt zur URL desselben Beitrags. Klicken Sie zur Kontrolle auf das Bild.
 
 Zeigt die Blog-Komponente mehrere Beiträge, verwendet dasselbe Template Bild und Link des jeweiligen Beitrags.

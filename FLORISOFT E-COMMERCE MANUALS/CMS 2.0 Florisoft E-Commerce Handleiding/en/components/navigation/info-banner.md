@@ -1,6 +1,6 @@
 # InfoBanner
 
-[Navigation](README.md) · [Nederlands](../../../nl/components/navigation/info-banner.md) · [Deutsch](../../../de/components/navigation/info-banner.md)
+[Navigation](README.md) · [Nederlands](../../../nl/components/navigation/info-banner.md) · [Deutsch](../../../de/components/navigation/info-banner.md) · [Français](../../../fr/components/navigation/info-banner.md) · [Español](../../../es/components/navigation/info-banner.md)
 
 Draw attention to an announcement. Use a banner, for example, for a change in opening hours or to link to more information.
 

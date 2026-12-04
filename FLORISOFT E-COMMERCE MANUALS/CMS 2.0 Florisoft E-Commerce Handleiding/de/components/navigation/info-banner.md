@@ -1,6 +1,6 @@
 # InfoBanner
 
-[Navigation](README.md) · [Nederlands](../../../nl/components/navigation/info-banner.md) · [English](../../../en/components/navigation/info-banner.md)
+[Navigation](README.md) · [Nederlands](../../../nl/components/navigation/info-banner.md) · [English](../../../en/components/navigation/info-banner.md) · [Français](../../../fr/components/navigation/info-banner.md) · [Español](../../../es/components/navigation/info-banner.md)
 
 Machen Sie auf eine Mitteilung aufmerksam, etwa auf geänderte Öffnungszeiten, oder verlinken Sie weiterführende Informationen.
 

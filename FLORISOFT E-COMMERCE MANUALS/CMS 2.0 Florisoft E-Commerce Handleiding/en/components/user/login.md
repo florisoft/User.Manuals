@@ -1,6 +1,6 @@
 # Login
 
-[User](README.md) · [Nederlands](../../../nl/components/user/login.md) · [Deutsch](../../../de/components/user/login.md)
+[User](README.md) · [Nederlands](../../../nl/components/user/login.md) · [Deutsch](../../../de/components/user/login.md) · [Français](../../../fr/components/user/login.md) · [Español](../../../es/components/user/login.md)
 
 Add a sign-in form to a storefront page. You can set the heading above the form and choose where visitors go after they sign in.
 

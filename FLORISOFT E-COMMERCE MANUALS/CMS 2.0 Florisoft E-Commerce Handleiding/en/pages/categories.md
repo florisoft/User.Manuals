@@ -1,6 +1,6 @@
 # Group pages with categories
 
-[Overview](README.md) · [Nederlands](../../nl/pages/categories.md) · [Deutsch](../../de/pages/categories.md)
+[Overview](README.md) · [Nederlands](../../nl/pages/categories.md) · [Deutsch](../../de/pages/categories.md) · [Français](../../fr/pages/categories.md) · [Español](../../es/pages/categories.md)
 
 A category can group related pages, such as information about delivery and collection.
 

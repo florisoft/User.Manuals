@@ -1,6 +1,6 @@
 # Componenten
 
-[Handleiding](../README.md) · [English](../../en/components/README.md) · [Deutsch](../../de/components/README.md)
+[Handleiding](../README.md) · [English](../../en/components/README.md) · [Deutsch](../../de/components/README.md) · [Français](../../fr/components/README.md) · [Español](../../es/components/README.md)
 
 Zoek het onderdeel in dezelfde categorie als in de CMS-kiezer. Bij elk onderdeel lees je waarvoor je het gebruikt en hoe je het instelt.
 

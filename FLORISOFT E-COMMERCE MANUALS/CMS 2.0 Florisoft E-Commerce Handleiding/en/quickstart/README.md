@@ -1,8 +1,8 @@
 # Quickstart
 
-[Manual](../README.md) · [Nederlands](../../nl/quickstart/README.md) · [Deutsch](../../de/quickstart/README.md)
+[Manual](../README.md) · [Nederlands](../../nl/quickstart/README.md) · [Deutsch](../../de/quickstart/README.md) · [Français](../../fr/quickstart/README.md) · [Español](../../es/quickstart/README.md)
 
-Choose the homepage you want to build. Each route starts with a blank page and ends with a homepage you can preview and save.
+Choose the homepage you want to build. In each route, you start with a blank page, preview your homepage in the CMS, and save it as a draft.
 
 | Route | What you build | What you learn |
 | --- | --- | --- |

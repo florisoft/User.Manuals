@@ -1,6 +1,6 @@
 # Google Maps
 
-[Medien](README.md) · [Nederlands](../../../nl/components/media/google-maps.md) · [English](../../../en/components/media/google-maps.md)
+[Medien](README.md) · [Nederlands](../../../nl/components/media/google-maps.md) · [English](../../../en/components/media/google-maps.md) · [Français](../../../fr/components/media/google-maps.md) · [Español](../../../es/components/media/google-maps.md)
 
 Zeigen Sie Besuchern eine Karte, etwa damit sie einen Abholort leichter finden.
 

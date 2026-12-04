@@ -1,6 +1,6 @@
 # Video
 
-[Media](README.md) · [English](../../../en/components/media/video.md) · [Deutsch](../../../de/components/media/video.md)
+[Media](README.md) · [English](../../../en/components/media/video.md) · [Deutsch](../../../de/components/media/video.md) · [Français](../../../fr/components/media/video.md) · [Español](../../../es/components/media/video.md)
 
 Plaats een video op de pagina. Hiermee kun je bijvoorbeeld een product laten zien of uitleg geven.
 

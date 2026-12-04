@@ -1,6 +1,6 @@
 # Login
 
-[Benutzer](README.md) · [Nederlands](../../../nl/components/user/login.md) · [English](../../../en/components/user/login.md)
+[Benutzer](README.md) · [Nederlands](../../../nl/components/user/login.md) · [English](../../../en/components/user/login.md) · [Français](../../../fr/components/user/login.md) · [Español](../../../es/components/user/login.md)
 
 Fügen Sie einer Webshop-Seite ein Anmeldeformular hinzu. Sie können die Überschrift über dem Formular und die Zielseite nach der Anmeldung festlegen.
 

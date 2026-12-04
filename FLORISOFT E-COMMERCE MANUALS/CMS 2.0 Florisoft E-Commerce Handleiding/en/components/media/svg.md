@@ -1,6 +1,6 @@
 # SVG
 
-[Media](README.md) · [Nederlands](../../../nl/components/media/svg.md) · [Deutsch](../../../de/components/media/svg.md)
+[Media](README.md) · [Nederlands](../../../nl/components/media/svg.md) · [Deutsch](../../../de/components/media/svg.md) · [Français](../../../fr/components/media/svg.md) · [Español](../../../es/components/media/svg.md)
 
 Add a scalable icon or logo. An **SVG** stays sharp when displayed at different sizes.
 

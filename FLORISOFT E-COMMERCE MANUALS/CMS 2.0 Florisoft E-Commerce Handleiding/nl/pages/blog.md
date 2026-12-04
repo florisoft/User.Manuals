@@ -1,6 +1,6 @@
 # Blogpagina’s en categorieën
 
-[Overzicht](README.md) · [English](../../en/pages/blog.md) · [Deutsch](../../de/pages/blog.md)
+[Overzicht](README.md) · [English](../../en/pages/blog.md) · [Deutsch](../../de/pages/blog.md) · [Français](../../fr/pages/blog.md) · [Español](../../es/pages/blog.md)
 
 Gebruik blogcategorieën om berichten over hetzelfde onderwerp te groeperen. Een blogpagina is het artikel dat bezoekers lezen.
 

@@ -1,6 +1,6 @@
 # Breadcrumbs
 
-[Navigatie](README.md) · [English](../../../en/components/navigation/breadcrumbs.md) · [Deutsch](../../../de/components/navigation/breadcrumbs.md)
+[Navigatie](README.md) · [English](../../../en/components/navigation/breadcrumbs.md) · [Deutsch](../../../de/components/navigation/breadcrumbs.md) · [Français](../../../fr/components/navigation/breadcrumbs.md) · [Español](../../../es/components/navigation/breadcrumbs.md)
 
 Toon bezoekers waar ze zijn op je website. Een broodkruimelpad is een rij links, bijvoorbeeld **Home → Inspiratie → Voorjaarsbloemen**.
 

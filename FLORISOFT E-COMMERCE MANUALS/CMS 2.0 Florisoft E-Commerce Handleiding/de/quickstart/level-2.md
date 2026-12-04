@@ -1,6 +1,6 @@
 # Stufe 2 · Der Frühling blüht
 
-[Schnellstart](README.md) · [Nederlands](../../nl/quickstart/level-2.md) · [English](../../en/quickstart/level-2.md)
+[Schnellstart](README.md) · [Nederlands](../../nl/quickstart/level-2.md) · [English](../../en/quickstart/level-2.md) · [Français](../../fr/quickstart/level-2.md) · [Español](../../es/quickstart/level-2.md)
 
 Erstellen Sie eine Kampagnen-Startseite mit einem großen Einstiegsbild, einer Schaltfläche zur Kollektion und einem zweiten Foto mit einer Gestaltungsidee. Halten Sie ein breites Foto der Kollektion, ein Foto der Pflanzen in Verwendung und die Adresse einer vorhandenen Kollektionsseite bereit.
 
@@ -29,4 +29,4 @@ Erstellen Sie eine Kampagnen-Startseite mit einem großen Einstiegsbild, einer S
 
 1. Wählen Sie **Desktop** und danach **Mobilgerät**. Prüfen Sie, ob der Hero-Text auf dem Foto gut lesbar ist, das Hauptmotiv sichtbar bleibt und die Gestaltungsidee darunter folgt.
 2. Klicken Sie in der Vorschau auf **Frühlingskollektion entdecken** und prüfen Sie das Linkziel.
-3. Klicken Sie auf **Speichern** (Diskettensymbol). Ihre Kampagnen-Startseite ist als Entwurf gespeichert. [Speichern und veröffentlichen](../pages/save-publish.md)
+3. Klicken Sie auf **Speichern** (Diskettensymbol). Ihre Kampagnen-Startseite ist als Entwurf im CMS gespeichert. [Speichern und veröffentlichen](../pages/save-publish.md)

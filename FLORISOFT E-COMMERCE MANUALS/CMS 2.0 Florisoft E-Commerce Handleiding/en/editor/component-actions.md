@@ -1,6 +1,6 @@
 # Copy and reuse components
 
-[Overview](README.md) · [Nederlands](../../nl/editor/component-actions.md) · [Deutsch](../../de/editor/component-actions.md)
+[Overview](README.md) · [Nederlands](../../nl/editor/component-actions.md) · [Deutsch](../../de/editor/component-actions.md) · [Français](../../fr/editor/component-actions.md) · [Español](../../es/editor/component-actions.md)
 
 Use the actions for a selected component to make a copy or create a reusable version.
 

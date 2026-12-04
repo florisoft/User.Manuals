@@ -1,6 +1,6 @@
 # Show or hide quick actions in the preview
 
-[Editor and page layout](README.md) · [Nederlands](../../nl/editor/quick-actions.md) · [Deutsch](../../de/editor/quick-actions.md)
+[Editor and page layout](README.md) · [Nederlands](../../nl/editor/quick-actions.md) · [Deutsch](../../de/editor/quick-actions.md) · [Français](../../fr/editor/quick-actions.md) · [Español](../../es/editor/quick-actions.md)
 
 The CMS editor shows an example of your page next to the editing panel. This is the **preview**. The **+** buttons in the preview help you add an item such as text or an image. The CMS calls each item a **component**.
 

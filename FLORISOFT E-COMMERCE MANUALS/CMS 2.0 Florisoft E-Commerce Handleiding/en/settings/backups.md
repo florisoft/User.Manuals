@@ -1,6 +1,6 @@
 # View backups
 
-[Overview](README.md) · [Nederlands](../../nl/settings/backups.md) · [Deutsch](../../de/settings/backups.md)
+[Overview](README.md) · [Nederlands](../../nl/settings/backups.md) · [Deutsch](../../de/settings/backups.md) · [Français](../../fr/settings/backups.md) · [Español](../../es/settings/backups.md)
 
 A backup is a copy that an administrator can use to determine what content is available for recovery.
 

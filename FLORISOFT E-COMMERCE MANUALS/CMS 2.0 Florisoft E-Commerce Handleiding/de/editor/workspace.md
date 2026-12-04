@@ -1,6 +1,6 @@
 # Sich im Editor zurechtfinden
 
-[Übersicht](README.md) · [Nederlands](../../nl/editor/workspace.md) · [English](../../en/editor/workspace.md)
+[Übersicht](README.md) · [Nederlands](../../nl/editor/workspace.md) · [English](../../en/editor/workspace.md) · [Français](../../fr/editor/workspace.md) · [Español](../../es/editor/workspace.md)
 
 Der Editor hat drei Bereiche. Links liegen die Bedienelemente, in der Mitte die Seitenvorschau und rechts der Navigator.
 

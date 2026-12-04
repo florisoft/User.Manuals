@@ -1,6 +1,6 @@
 # Text
 
-[Basis](README.md) · [English](../../../en/components/basic/text.md) · [Deutsch](../../../de/components/basic/text.md)
+[Basis](README.md) · [English](../../../en/components/basic/text.md) · [Deutsch](../../../de/components/basic/text.md) · [Français](../../../fr/components/basic/text.md) · [Español](../../../es/components/basic/text.md)
 
 Gebruik **Text** als je uitgebreidere tekstopmaak nodig hebt, met bijvoorbeeld lijsten, links of placeholders. Je kunt tekst opmaken in de editor of schrijven in **Markdown**. Voor een gewone alinea of korte introductie is [Paragraph](../get-started/paragraph.md) de eenvoudigste keuze.
 

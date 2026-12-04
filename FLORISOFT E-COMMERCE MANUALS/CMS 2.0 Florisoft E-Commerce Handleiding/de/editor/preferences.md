@@ -1,6 +1,6 @@
 # Editor-Einstellungen
 
-[Übersicht](README.md) · [Nederlands](../../nl/editor/preferences.md) · [English](../../en/editor/preferences.md)
+[Übersicht](README.md) · [Nederlands](../../nl/editor/preferences.md) · [English](../../en/editor/preferences.md) · [Français](../../fr/editor/preferences.md) · [Español](../../es/editor/preferences.md)
 
 In den Einstellungen legen Sie fest, wie der CMS-Editor aussieht und sich bedienen lässt.
 

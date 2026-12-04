@@ -1,6 +1,6 @@
 # Editor and page layout
 
-[Manual](../README.md) · [Nederlands](../../nl/editor/README.md) · [Deutsch](../../de/editor/README.md)
+[Manual](../README.md) · [Nederlands](../../nl/editor/README.md) · [Deutsch](../../de/editor/README.md) · [Français](../../fr/editor/README.md) · [Español](../../es/editor/README.md)
 
 Find the controls and learn how to build a page.
 

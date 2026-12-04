@@ -1,6 +1,6 @@
 # Add and arrange components
 
-[Overview](README.md) · [Nederlands](../../nl/editor/manage-components.md) · [Deutsch](../../de/editor/manage-components.md)
+[Overview](README.md) · [Nederlands](../../nl/editor/manage-components.md) · [Deutsch](../../de/editor/manage-components.md) · [Français](../../fr/editor/manage-components.md) · [Español](../../es/editor/manage-components.md)
 
 A component is an item on a page, such as a heading, picture, or form. Use Navigator to find the items on your page.
 

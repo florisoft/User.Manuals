@@ -1,6 +1,6 @@
 # Edit a page’s search title and description
 
-[Overview](README.md) · [Nederlands](../../nl/pages/seo.md) · [Deutsch](../../de/pages/seo.md)
+[Overview](README.md) · [Nederlands](../../nl/pages/seo.md) · [Deutsch](../../de/pages/seo.md) · [Français](../../fr/pages/seo.md) · [Español](../../es/pages/seo.md)
 
 SEO refers to settings that help search engines understand what your page is about.
 

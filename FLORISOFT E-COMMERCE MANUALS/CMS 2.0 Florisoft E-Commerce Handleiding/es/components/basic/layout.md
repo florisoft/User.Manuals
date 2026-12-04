@@ -1,0 +1,95 @@
+# Layout
+
+[Básico](README.md) · [Nederlands](../../../nl/components/basic/layout.md) · [English](../../../en/components/basic/layout.md) · [Deutsch](../../../de/components/basic/layout.md) · [Français](../../../fr/components/basic/layout.md)
+
+**Layout** sirve para estructurar una página. Agrupa componentes, como una imagen junto a un texto, o aplica un fondo común a toda una sección. Puedes colocar varios Layouts dentro de otro. Cada bloque puede tener su propio contenido, anchura y disposición.
+
+## Buscar el componente
+
+Abre la página en el editor del CMS. En **Navigator**, a la derecha, pulsa el botón para añadir un componente junto a la página o al grupo. Busca **Layout** y pulsa **+** en la esquina inferior derecha de su tarjeta. [Añadir y ordenar componentes](../../editor/manage-components.md)
+
+![Tarjeta de Layout en el selector. El botón para añadirlo está abajo a la derecha.](../../../assets/screenshots/components/layout/picker.en.jpg)
+
+## Anidar Layouts en una sección
+
+1. Añade un **Layout** para toda la sección. Será el Layout exterior.
+2. En **Navigator**, pulsa el botón para añadir un componente junto a ese Layout. Añade otro **Layout** dentro.
+3. Añade del mismo modo un segundo Layout anidado junto al primero. Comprueba que ambos tienen un nivel de sangría bajo el Layout exterior.
+4. Pulsa el botón para añadir un componente en el primer Layout anidado y añade [Paragraph](../get-started/paragraph.md) para una explicación breve.
+5. Añade [Image](../media/image.md) al segundo Layout anidado y elige una imagen. Si quieres un encabezado sobre el texto, añade [Header](../get-started/header.md).
+
+![El Layout exterior contiene dos Layouts anidados. El primero contiene Paragraph y el segundo Image.](../../../assets/screenshots/components/layout/nested-layouts.en.jpg)
+
+Usa el **Layout exterior** para ajustar cómo se colocan entre sí los Layouts anidados. Selecciona un **Layout anidado** para ajustar su anchura o distribuir su contenido.
+
+## Elegir entre Flexbox y cuadrícula
+
+Selecciona el Layout exterior en **Navigator** y abre **Disposición**. En **Tipo de disposición**, elige el icono de columnas para **Flexbox** o el icono de cuadrícula para **Cuadrícula**.
+
+| Tipo | Cuándo usarlo |
+| --- | --- |
+| **Flexbox** | Para colocar elementos en una fila o columna. Por ejemplo, coloca texto junto a una imagen, o apila un encabezado, texto y un botón. |
+| **Cuadrícula** | Para organizar bloques en filas y columnas. Por ejemplo, alinea tarjetas de categorías en un patrón regular. |
+
+![En Layout type, el icono izquierdo selecciona Flexbox.](../../../assets/screenshots/components/layout/flex-type.en.jpg)
+![En Layout type, el icono derecho selecciona Grid.](../../../assets/screenshots/components/layout/grid-type.en.jpg)
+
+Usa **Distribución** para repartir los elementos en el espacio disponible y **Alineación** para alinear sus bordes o sus centros.
+
+En **Espacio entre elementos**, elige una separación pequeña, mediana o grande, o introduce un valor personalizado como `16px`. Despliega el ajuste para indicar por separado la separación de filas y de columnas. Comprueba el resultado en la vista previa.
+
+![Los tamaños Small, Medium y Large aparecen junto a la opción Custom seleccionada.](../../../assets/screenshots/components/layout/gap-size.en.jpg)
+
+En **Flexbox**, usa **Dirección flex** para situar los elementos en fila o en columna. Con **Ajuste de línea**, elige si los elementos pasan a otra línea cuando falta espacio. En **Cuadrícula**, ajusta la alineación y la separación de la cuadrícula.
+
+## Repartir la anchura entre Layouts anidados
+
+1. Selecciona el primer Layout anidado en **Navigator**.
+2. Abre **Disposición** y ajusta **Ancho relativo** para el tamaño de pantalla elegido. En **Flexbox**, usa el control de **1** a **12**. En **Cuadrícula**, pulsa el bloque que corresponde al número de columnas deseado, por ejemplo el octavo para **8 / 12**.
+3. Selecciona el siguiente Layout anidado y ajusta su valor. Pon el mismo valor en los bloques que deben repartirse el espacio por igual. Dale un valor mayor al bloque que debe ocupar más de la misma fila.
+4. Comprueba las proporciones en la vista previa. La separación y el ancho disponible de pantalla influyen en el espacio de cada bloque.
+
+![En Flexbox, el control de ancho relativo del primer Layout anidado está en 8.](../../../assets/screenshots/components/layout/relative-width.en.jpg)
+![En Grid se han seleccionado ocho de los doce bloques. Debajo aparece 8 / 12.](../../../assets/screenshots/components/layout/grid-relative-width.en.jpg)
+
+Para este ejemplo, usa **Flexbox** en fila. Pon **8** en el Layout anidado que contiene **Paragraph** y **4** en el que contiene **Image**. Así la explicación tiene más espacio. Para tres tarjetas iguales, prueba una **Cuadrícula** con tres Layouts anidados del mismo valor, por ejemplo **4** cada uno. Revisa en la vista previa cómo se reparten por filas.
+
+**Tamaño** controla la anchura de un Layout que está directamente en un contenedor, por ejemplo justo debajo de la página. Usa **Ancho relativo** en los Layouts anidados para repartir el espacio *dentro* de la sección.
+
+## Adaptar la disposición a móviles
+
+1. Elige la vista de escritorio arriba en el editor y selecciona el Layout exterior.
+2. Abre **Disposición** y usa, por ejemplo, **Flexbox** en fila para mostrar dos bloques uno al lado del otro.
+3. Elige **Móvil** arriba en el editor y vuelve a abrir **Disposición** para el mismo componente.
+4. En **Dirección flex**, pulsa la flecha hacia abajo para elegir la dirección de columna. En el móvil, los bloques quedan uno debajo del otro.
+5. Revisa también la vista de tableta. Comprueba el orden, la anchura del texto y la separación en cada tamaño. Ajusta el ancho relativo del tamaño seleccionado si hace falta.
+
+![En los ajustes para móviles, la flecha hacia abajo selecciona la dirección de columna.](../../../assets/screenshots/components/layout/mobile-direction.en.jpg)
+
+Consulta también [Tamaños de pantalla y visibilidad](../../editor/device-visibility.md) y [Dar estilo a un componente](../../editor/component-styling.md).
+
+## Definir un enlace por idioma
+
+1. Selecciona **Layout** en **Navigator** y abre el bloque de enlace.
+2. Elige el idioma en **Editar traducciones**.
+3. Introduce el destino en **Dirección del enlace**, en la columna del idioma. Repítelo para los demás idiomas que necesiten un destino diferente.
+4. Abre la vista previa del CMS en cada idioma y pulsa el bloque para comprobar el enlace.
+
+![La pantalla de traducciones muestra direcciones distintas para neerlandés y alemán.](../../../assets/screenshots/components/layout/translated-link.en.jpg)
+
+## Añadir un color sobre el fondo
+
+1. Selecciona el Layout y abre la pestaña de estilo con el icono de paleta.
+2. En **Fondo**, abre **Propiedades de superposición** y elige un **Color de superposición**.
+3. Ajusta la **Opacidad de superposición**. Con **0 %**, la capa es transparente. Con **100 %**, es opaca. Prueba con **45 %** y comprueba que el texto se sigue leyendo sobre la imagen.
+
+![El control Overlay opacity está en el 45 %.](../../../assets/screenshots/components/layout/overlay-opacity.en.jpg)
+
+## Configurar un vídeo de fondo
+
+1. Abre **Medios** en los ajustes de **Layout**.
+2. Usa **Modificar medios** para elegir un vídeo de la biblioteca multimedia o introduce la **URL del vídeo**.
+3. Si hace falta y está disponible el ajuste, elige una **Imagen de vista previa**.
+4. Comprueba en la vista previa del CMS que aparece el vídeo y que se lee el contenido del bloque.
+
+![La sección Media contiene el botón Change media y el campo Video URL.](../../../assets/screenshots/components/layout/background-video.en.jpg)

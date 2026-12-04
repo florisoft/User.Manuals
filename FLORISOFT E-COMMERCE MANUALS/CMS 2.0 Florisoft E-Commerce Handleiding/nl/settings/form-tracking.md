@@ -1,6 +1,6 @@
 # Formulierregistratie bekijken
 
-[Overzicht](README.md) · [English](../../en/settings/form-tracking.md) · [Deutsch](../../de/settings/form-tracking.md)
+[Overzicht](README.md) · [English](../../en/settings/form-tracking.md) · [Deutsch](../../de/settings/form-tracking.md) · [Français](../../fr/settings/form-tracking.md) · [Español](../../es/settings/form-tracking.md)
 
 Gebruik **Formulierregistratie** om te controleren welke formuliergebeurtenissen het CMS heeft ontvangen.
 

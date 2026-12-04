@@ -1,6 +1,6 @@
 # UwAccount
 
-[Benutzer](README.md) · [Nederlands](../../../nl/components/user/uw-account.md) · [English](../../../en/components/user/uw-account.md)
+[Benutzer](README.md) · [Nederlands](../../../nl/components/user/uw-account.md) · [English](../../../en/components/user/uw-account.md) · [Français](../../../fr/components/user/uw-account.md) · [Español](../../../es/components/user/uw-account.md)
 
 Zeigen Sie auf einer Webshop-Seite Links zu Kontofunktionen an, etwa für Kundendaten und das Ändern des Passworts.
 

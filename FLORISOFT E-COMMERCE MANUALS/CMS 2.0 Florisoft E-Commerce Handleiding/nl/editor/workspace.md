@@ -1,6 +1,6 @@
 # Je weg vinden in de editor
 
-[Overzicht](README.md) · [English](../../en/editor/workspace.md) · [Deutsch](../../de/editor/workspace.md)
+[Overzicht](README.md) · [English](../../en/editor/workspace.md) · [Deutsch](../../de/editor/workspace.md) · [Français](../../fr/editor/workspace.md) · [Español](../../es/editor/workspace.md)
 
 De editor heeft drie gebieden. Links bedien je het CMS, in het midden staat het voorbeeld van de pagina en rechts zie je de Navigator.
 

@@ -1,6 +1,6 @@
 # De titel en beschrijving voor zoekmachines aanpassen
 
-[Overzicht](README.md) · [English](../../en/pages/seo.md) · [Deutsch](../../de/pages/seo.md)
+[Overzicht](README.md) · [English](../../en/pages/seo.md) · [Deutsch](../../de/pages/seo.md) · [Français](../../fr/pages/seo.md) · [Español](../../es/pages/seo.md)
 
 SEO is de verzamelnaam voor instellingen die zoekmachines helpen begrijpen waar je pagina over gaat.
 

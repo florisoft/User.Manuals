@@ -1,6 +1,6 @@
 # Form
 
-[Bilden](README.md) · [Nederlands](../../../nl/components/form/form.md) · [English](../../../en/components/form/form.md)
+[Bilden](README.md) · [Nederlands](../../../nl/components/form/form.md) · [English](../../../en/components/form/form.md) · [Français](../../../fr/components/form/form.md) · [Español](../../../es/components/form/form.md)
 
 Die Komponente **Form** heißt in der deutschen Komponentenauswahl **Bilden**.
 
@@ -33,7 +33,7 @@ Mit reCAPTCHA v3 schützen Sie das Formular vor automatisiertem Spam. Google bew
 
 ### 2. reCAPTCHA für den Webshop konfigurieren
 
-Öffnen Sie die Webshop-Einstellungen oder bitten Sie Ihren Webshop-Administrator, diesen Schritt auszuführen.
+Diese Einstellungen gehören zur Webshop-Konfiguration. Öffnen Sie die Webshop-Einstellungen oder bitten Sie Ihren Webshop-Administrator, sie zu konfigurieren.
 
 | Webshop-Einstellung | Wert |
 | --- | --- |
@@ -47,7 +47,7 @@ Speichern Sie die Einstellungen und lassen Sie den Webshop neu starten. Bewahren
 
 1. Wählen Sie **Form** im **Navigator** und aktivieren Sie **Recaptcha verwenden**. Falls die Option deaktiviert ist, prüfen Sie, ob reCAPTCHA in den Webshop-Einstellungen aktiv ist und beide Schlüssel eingetragen sind.
 2. Speichern Sie die Seite und veröffentlichen Sie die Änderung in der Testumgebung. [Speichern und veröffentlichen](../../pages/save-publish.md)
-3. Öffnen Sie die Formularseite unter der registrierten Domain. Senden Sie das Formular mit Testdaten ab und prüfen Sie die Bestätigung sowie den Eintrag zur Übermittlung. [Formularereignisse prüfen](../../settings/form-tracking.md)
+3. Öffnen Sie die Formularseite im Test-Webshop unter der registrierten Domain. Senden Sie das Formular mit Testdaten ab und prüfen Sie die Bestätigung. Sehen Sie danach in der Formularverfolgung des CMS nach, ob die Übermittlung erfasst wurde. [Formularereignisse prüfen](../../settings/form-tracking.md)
 
 ## Beispiel
 

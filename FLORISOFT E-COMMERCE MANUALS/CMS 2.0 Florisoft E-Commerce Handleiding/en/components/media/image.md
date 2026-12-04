@@ -1,6 +1,6 @@
 # Image
 
-[Media](README.md) · [Nederlands](../../../nl/components/media/image.md) · [Deutsch](../../../de/components/media/image.md)
+[Media](README.md) · [Nederlands](../../../nl/components/media/image.md) · [Deutsch](../../../de/components/media/image.md) · [Français](../../../fr/components/media/image.md) · [Español](../../../es/components/media/image.md)
 
 Add an image to a page, such as a product photo or illustration.
 

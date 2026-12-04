@@ -1,8 +1,8 @@
 # Footer
 
-[Navigation](README.md) · [Nederlands](../../../nl/components/navigation/footer.md) · [Deutsch](../../../de/components/navigation/footer.md)
+[Navigation](README.md) · [Nederlands](../../../nl/components/navigation/footer.md) · [Deutsch](../../../de/components/navigation/footer.md) · [Français](../../../fr/components/navigation/footer.md) · [Español](../../../es/components/navigation/footer.md)
 
-Use **Footer** for the section at the bottom of your storefront. You can set contact details, opening hours, and links in one place. After publishing, visitors see the change on every page that uses this footer.
+Use **Footer** in the CMS to set contact details, opening hours, and links in one place. After publishing, visitors see the change at the bottom of every storefront page that uses this footer.
 
 ## Where to find this component
 

@@ -1,6 +1,6 @@
 # Editor en paginaopbouw
 
-[Handleiding](../README.md) · [English](../../en/editor/README.md) · [Deutsch](../../de/editor/README.md)
+[Handleiding](../README.md) · [English](../../en/editor/README.md) · [Deutsch](../../de/editor/README.md) · [Français](../../fr/editor/README.md) · [Español](../../es/editor/README.md)
 
 Vind de bediening en leer hoe je een pagina opbouwt.
 

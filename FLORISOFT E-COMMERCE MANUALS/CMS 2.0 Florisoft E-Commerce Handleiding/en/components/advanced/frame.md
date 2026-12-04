@@ -1,6 +1,6 @@
 # Frame
 
-[Advanced](README.md) · [Nederlands](../../../nl/components/advanced/frame.md) · [Deutsch](../../../de/components/advanced/frame.md)
+[Advanced](README.md) · [Nederlands](../../../nl/components/advanced/frame.md) · [Deutsch](../../../de/components/advanced/frame.md) · [Français](../../../fr/components/advanced/frame.md) · [Español](../../../es/components/advanced/frame.md)
 
 Use **Frame** to show the same block of content on multiple pages. The content comes from a template. When you update the template, the block changes wherever it is linked to that template.
 

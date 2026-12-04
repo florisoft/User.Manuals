@@ -1,6 +1,6 @@
 # Translate content
 
-[Overview](README.md) · [Nederlands](../../nl/editor/translations.md) · [Deutsch](../../de/editor/translations.md)
+[Overview](README.md) · [Nederlands](../../nl/editor/translations.md) · [Deutsch](../../de/editor/translations.md) · [Français](../../fr/editor/translations.md) · [Español](../../es/editor/translations.md)
 
 If your storefront uses several languages, you can enter a separate version of the text for each language.
 

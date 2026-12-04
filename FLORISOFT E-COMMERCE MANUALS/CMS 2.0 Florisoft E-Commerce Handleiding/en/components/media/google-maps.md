@@ -1,6 +1,6 @@
 # Google Maps
 
-[Media](README.md) · [Nederlands](../../../nl/components/media/google-maps.md) · [Deutsch](../../../de/components/media/google-maps.md)
+[Media](README.md) · [Nederlands](../../../nl/components/media/google-maps.md) · [Deutsch](../../../de/components/media/google-maps.md) · [Français](../../../fr/components/media/google-maps.md) · [Español](../../../es/components/media/google-maps.md)
 
 Show visitors a map, for example to help them find a pickup location.
 

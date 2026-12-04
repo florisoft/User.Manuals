@@ -1,6 +1,6 @@
 # Niveau 2 · Voorjaar in bloei
 
-[Snel starten](README.md) · [English](../../en/quickstart/level-2.md) · [Deutsch](../../de/quickstart/level-2.md)
+[Snel starten](README.md) · [English](../../en/quickstart/level-2.md) · [Deutsch](../../de/quickstart/level-2.md) · [Français](../../fr/quickstart/level-2.md) · [Español](../../es/quickstart/level-2.md)
 
 Maak een campagnehomepage met een grote openingsfoto, één knop naar de collectie en een tweede foto die laat zien hoe je de collectie kunt gebruiken. Leg een brede foto van de collectie, een sfeerfoto en het adres van een bestaande collectiepagina klaar.
 
@@ -29,4 +29,4 @@ Maak een campagnehomepage met een grote openingsfoto, één knop naar de collect
 
 1. Kies **Desktop** en daarna **Mobile**. Controleer of de Hero-tekst goed afsteekt tegen de foto, het onderwerp zichtbaar blijft en het sfeerblok daarna verschijnt.
 2. Klik in het paginavoorbeeld op **Bekijk de voorjaarscollectie** en controleer de bestemming.
-3. Klik op **Opslaan** bij het diskettepictogram. Je campagnehomepage staat klaar als concept. [Opslaan en publiceren](../pages/save-publish.md)
+3. Klik op **Opslaan** bij het diskettepictogram. Je campagnehomepage staat als concept in het CMS. [Opslaan en publiceren](../pages/save-publish.md)

@@ -1,6 +1,6 @@
 # SVG
 
-[Media](README.md) · [English](../../../en/components/media/svg.md) · [Deutsch](../../../de/components/media/svg.md)
+[Media](README.md) · [English](../../../en/components/media/svg.md) · [Deutsch](../../../de/components/media/svg.md) · [Français](../../../fr/components/media/svg.md) · [Español](../../../es/components/media/svg.md)
 
 Voeg een schaalbaar pictogram of logo toe. Een **SVG** blijft scherp als het groter of kleiner wordt weergegeven.
 

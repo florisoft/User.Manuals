@@ -1,6 +1,6 @@
 # Slider
 
-[Navigation](README.md) · [Nederlands](../../../nl/components/navigation/slider.md) · [Deutsch](../../../de/components/navigation/slider.md)
+[Navigation](README.md) · [Nederlands](../../../nl/components/navigation/slider.md) · [Deutsch](../../../de/components/navigation/slider.md) · [Français](../../../fr/components/navigation/slider.md) · [Español](../../../es/components/navigation/slider.md)
 
 Use **Slider** to show a series of slides on a page. For example, visitors can browse through several images in the same spot on the page. The CMS calls Slider a **component**, which is an item you add to a page.
 

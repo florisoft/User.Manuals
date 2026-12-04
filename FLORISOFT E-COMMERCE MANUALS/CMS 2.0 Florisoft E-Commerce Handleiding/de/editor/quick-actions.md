@@ -1,6 +1,6 @@
 # Schnellaktionen in der Vorschau ein- und ausblenden
 
-[Editor und Seitenaufbau](README.md) · [Nederlands](../../nl/editor/quick-actions.md) · [English](../../en/editor/quick-actions.md)
+[Editor und Seitenaufbau](README.md) · [Nederlands](../../nl/editor/quick-actions.md) · [English](../../en/editor/quick-actions.md) · [Français](../../fr/editor/quick-actions.md) · [Español](../../es/editor/quick-actions.md)
 
 Neben dem Einstellungsfeld zeigt der CMS-Editor eine **Vorschau** Ihrer Seite. Mit den **+**-Schaltflächen in der Vorschau fügen Sie Komponenten wie Texte oder Bilder hinzu.
 

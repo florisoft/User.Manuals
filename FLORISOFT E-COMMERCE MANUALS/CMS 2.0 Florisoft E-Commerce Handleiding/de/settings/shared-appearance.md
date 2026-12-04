@@ -1,6 +1,6 @@
 # Gemeinsame Stile und Farbgruppen
 
-[Übersicht](README.md) · [Nederlands](../../nl/settings/shared-appearance.md) · [English](../../en/settings/shared-appearance.md)
+[Übersicht](README.md) · [Nederlands](../../nl/settings/shared-appearance.md) · [English](../../en/settings/shared-appearance.md) · [Français](../../fr/settings/shared-appearance.md) · [Español](../../es/settings/shared-appearance.md)
 
 Gemeinsame Stile sorgen für ein einheitliches Erscheinungsbild. Änderungen können an mehreren Stellen sichtbar werden.
 

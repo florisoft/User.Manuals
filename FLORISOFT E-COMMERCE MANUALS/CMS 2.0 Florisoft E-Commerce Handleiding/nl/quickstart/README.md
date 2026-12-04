@@ -1,8 +1,8 @@
 # Snel starten
 
-[Handleiding](../README.md) · [English](../../en/quickstart/README.md) · [Deutsch](../../de/quickstart/README.md)
+[Handleiding](../README.md) · [English](../../en/quickstart/README.md) · [Deutsch](../../de/quickstart/README.md) · [Français](../../fr/quickstart/README.md) · [Español](../../es/quickstart/README.md)
 
-Kies de homepage die je wilt bouwen. Elke route begint met een lege pagina en eindigt met een homepage die je kunt bekijken en opslaan.
+Kies de homepage die je wilt bouwen. In elke route begin je met een lege pagina, bekijk je je homepage in de CMS-preview en sla je die op als concept.
 
 | Route | Wat je bouwt | Wat je leert |
 | --- | --- | --- |

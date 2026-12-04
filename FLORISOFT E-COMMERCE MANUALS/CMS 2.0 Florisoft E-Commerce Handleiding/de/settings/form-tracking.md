@@ -1,6 +1,6 @@
 # Formularereignisse prüfen
 
-[Übersicht](README.md) · [Nederlands](../../nl/settings/form-tracking.md) · [English](../../en/settings/form-tracking.md)
+[Übersicht](README.md) · [Nederlands](../../nl/settings/form-tracking.md) · [English](../../en/settings/form-tracking.md) · [Français](../../fr/settings/form-tracking.md) · [Español](../../es/settings/form-tracking.md)
 
 In der Formularverfolgung sehen Sie, welche Formularereignisse das CMS empfangen hat.
 

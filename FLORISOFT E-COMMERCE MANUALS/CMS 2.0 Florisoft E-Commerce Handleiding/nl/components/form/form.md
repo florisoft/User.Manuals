@@ -1,6 +1,6 @@
 # Formulier
 
-[Formulier](README.md) · [English](../../../en/components/form/form.md) · [Deutsch](../../../de/components/form/form.md)
+[Formulier](README.md) · [English](../../../en/components/form/form.md) · [Deutsch](../../../de/components/form/form.md) · [Français](../../../fr/components/form/form.md) · [Español](../../../es/components/form/form.md)
 
 Bouw een formulier met velden die passen bij je vraag. Vraag bijvoorbeeld om een onderwerp en een bericht bij een informatieverzoek.
 
@@ -33,7 +33,7 @@ Gebruik reCAPTCHA v3 om het formulier tegen automatische spam te beschermen. Goo
 
 ### 2. Stel reCAPTCHA in voor de webshop
 
-Open de webshopinstellingen of laat dit doen door de webshopbeheerder.
+Deze instellingen horen bij de configuratie van de webshop. Open de webshopinstellingen of vraag de webshopbeheerder om dit te doen.
 
 | Webshopinstelling | Waarde |
 | --- | --- |
@@ -47,7 +47,7 @@ Sla de instellingen op en laat de webshop opnieuw starten. Bewaar de **Secret Ke
 
 1. Selecteer **Formulier** in de **Navigator** en schakel **Gebruik Recaptcha** in. Is de optie uitgeschakeld, controleer dan of reCAPTCHA actief is in de webshopinstellingen en beide sleutels zijn ingevuld.
 2. Sla de pagina op en publiceer de wijziging in de testomgeving. [Opslaan en publiceren](../../pages/save-publish.md)
-3. Open de formulierpagina op het geregistreerde domein. Verstuur het formulier met testgegevens en controleer de bevestiging en de registratie van de verzending. [Formulierregistratie](../../settings/form-tracking.md)
+3. Open de formulierpagina in de testwebshop op het geregistreerde domein. Verstuur het formulier met testgegevens en controleer de bevestiging. Kijk daarna in de formulierregistratie van het CMS of de verzending is vastgelegd. [Formulierregistratie](../../settings/form-tracking.md)
 
 ## Voorbeeld
 

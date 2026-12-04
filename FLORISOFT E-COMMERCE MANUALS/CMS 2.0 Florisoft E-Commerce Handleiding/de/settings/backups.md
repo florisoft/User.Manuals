@@ -1,6 +1,6 @@
 # Sicherungen ansehen
 
-[Übersicht](README.md) · [Nederlands](../../nl/settings/backups.md) · [English](../../en/settings/backups.md)
+[Übersicht](README.md) · [Nederlands](../../nl/settings/backups.md) · [English](../../en/settings/backups.md) · [Français](../../fr/settings/backups.md) · [Español](../../es/settings/backups.md)
 
 Anhand von Sicherungskopien können Administratoren feststellen, welche Inhalte sich wiederherstellen lassen.
 

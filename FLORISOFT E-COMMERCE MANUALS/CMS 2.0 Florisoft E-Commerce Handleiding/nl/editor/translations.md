@@ -1,6 +1,6 @@
 # Inhoud vertalen
 
-[Overzicht](README.md) · [English](../../en/editor/translations.md) · [Deutsch](../../de/editor/translations.md)
+[Overzicht](README.md) · [English](../../en/editor/translations.md) · [Deutsch](../../de/editor/translations.md) · [Français](../../fr/editor/translations.md) · [Español](../../es/editor/translations.md)
 
 Als je webshop meerdere talen gebruikt, kun je tekst voor elke taal apart invullen.
 

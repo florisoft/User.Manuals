@@ -1,8 +1,8 @@
 # Eine Seite erstellen und verwalten
 
-[Übersicht](README.md) · [Nederlands](../../nl/pages/manage-pages.md) · [English](../../en/pages/manage-pages.md)
+[Übersicht](README.md) · [Nederlands](../../nl/pages/manage-pages.md) · [English](../../en/pages/manage-pages.md) · [Français](../../fr/pages/manage-pages.md) · [Español](../../es/pages/manage-pages.md)
 
-Eine Seite ist ein Bereich Ihres Webshops mit eigener Webadresse. In der Seitenliste finden und organisieren Sie Ihre Seiten.
+In der Seitenliste des CMS erstellen, finden und ordnen Sie Seiten. Jede Seite hat eine eigene Adresse im Webshop.
 
 Öffnen Sie oben links das Menü mit den drei Linien. Wählen Sie **Content management (CMS)** und dann **Seiten**.
 

@@ -1,6 +1,6 @@
 # Button
 
-[Navigation](README.md) · [Nederlands](../../../nl/components/navigation/button.md) · [English](../../../en/components/navigation/button.md)
+[Navigation](README.md) · [Nederlands](../../../nl/components/navigation/button.md) · [English](../../../en/components/navigation/button.md) · [Français](../../../fr/components/navigation/button.md) · [Español](../../../es/components/navigation/button.md)
 
 Fügen Sie eine Schaltfläche hinzu, die Besucher zu einer anderen Seite oder Webadresse führt. Verwenden Sie eine kurze Beschriftung, die das Ziel deutlich macht, etwa **Sortiment ansehen**.
 

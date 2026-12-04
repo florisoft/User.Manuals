@@ -1,6 +1,6 @@
 # Level 3 · Find plants for your space
 
-[Quickstart](README.md) · [Nederlands](../../nl/quickstart/level-3.md) · [Deutsch](../../de/quickstart/level-3.md)
+[Quickstart](README.md) · [Nederlands](../../nl/quickstart/level-3.md) · [Deutsch](../../de/quickstart/level-3.md) · [Français](../../fr/quickstart/level-3.md) · [Español](../../es/quickstart/level-3.md)
 
 Build a catalogue homepage with two ways into the range and a grid of featured products. The left section has an introduction and a button for plants that thrive in sun. The right section has a photo and a button for shade plants. On mobile, the sections stack. The product grid appears below them on every screen. Have a photo, the addresses of two existing category pages, and an existing offer with products ready. Adjust the example copy to suit your range.
 
@@ -45,4 +45,4 @@ Build a catalogue homepage with two ways into the range and a grid of featured p
 
 1. Click both buttons in the page preview and check that each opens the correct category.
 2. Check on **Desktop** and **Mobile** that the selected products appear below the two sections and that the cards are readable.
-3. Click **Save**, shown as a floppy disk. Your catalogue homepage is ready as a draft. [Save and publish](../pages/save-publish.md)
+3. Click **Save**, shown as a floppy disk. Your catalogue homepage is saved as a draft in the CMS. [Save and publish](../pages/save-publish.md)

@@ -1,6 +1,6 @@
 # Basis
 
-[Componenten](../README.md) · [English](../../../en/components/basic/README.md) · [Deutsch](../../../de/components/basic/README.md)
+[Componenten](../README.md) · [English](../../../en/components/basic/README.md) · [Deutsch](../../../de/components/basic/README.md) · [Français](../../../fr/components/basic/README.md) · [Español](../../../es/components/basic/README.md)
 
 - [Collapsible](collapsible.md)
 - [Layout](layout.md)

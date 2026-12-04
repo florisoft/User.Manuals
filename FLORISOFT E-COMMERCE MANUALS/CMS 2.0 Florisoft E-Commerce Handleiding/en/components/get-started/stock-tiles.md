@@ -1,6 +1,6 @@
 # StockTiles
 
-[Get Started](README.md) · [Nederlands](../../../nl/components/get-started/stock-tiles.md) · [Deutsch](../../../de/components/get-started/stock-tiles.md)
+[Get Started](README.md) · [Nederlands](../../../nl/components/get-started/stock-tiles.md) · [Deutsch](../../../de/components/get-started/stock-tiles.md) · [Français](../../../fr/components/get-started/stock-tiles.md) · [Español](../../../es/components/get-started/stock-tiles.md)
 
 Show stock as tiles on the storefront so visitors can identify the available range more quickly.
 

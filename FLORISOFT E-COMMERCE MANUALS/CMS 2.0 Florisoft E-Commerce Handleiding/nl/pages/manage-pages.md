@@ -1,8 +1,8 @@
 # Een pagina aanmaken en beheren
 
-[Overzicht](README.md) · [English](../../en/pages/manage-pages.md) · [Deutsch](../../de/pages/manage-pages.md)
+[Overzicht](README.md) · [English](../../en/pages/manage-pages.md) · [Deutsch](../../de/pages/manage-pages.md) · [Français](../../fr/pages/manage-pages.md) · [Español](../../es/pages/manage-pages.md)
 
-Een pagina is een plek in je webshop met een eigen webadres. In het paginaoverzicht kun je pagina’s terugvinden en ordenen.
+In het paginaoverzicht van het CMS maak, vind en orden je pagina’s. Elke pagina heeft een eigen webadres in de webshop.
 
 Open linksboven het menu met drie streepjes. Kies **Content management (CMS)** en daarna **Pagina’s**.
 

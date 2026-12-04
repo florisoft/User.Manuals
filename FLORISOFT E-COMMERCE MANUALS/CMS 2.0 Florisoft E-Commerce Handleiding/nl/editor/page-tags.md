@@ -1,6 +1,6 @@
 # Pagina-inhoud koppelen met tags
 
-[Overzicht](README.md) · [English](../../en/editor/page-tags.md) · [Deutsch](../../de/editor/page-tags.md)
+[Overzicht](README.md) · [English](../../en/editor/page-tags.md) · [Deutsch](../../de/editor/page-tags.md) · [Français](../../fr/editor/page-tags.md) · [Español](../../es/editor/page-tags.md)
 
 Met een **Tag** laat je een component een waarde uit de pagina-instellingen gebruiken. Zo kan een kop de paginatitel overnemen of een Layout de afbeelding én de link van de pagina gebruiken.
 
@@ -22,6 +22,6 @@ Met een **Tag** laat je een component een waarde uit de pagina-instellingen gebr
 1. Stel bij je [blogpagina](../pages/blog.md) de afbeelding in en controleer het webadres van het artikel.
 2. Open **Templates** in het CMS-menu en zoek de Template die aan het [Blog-onderdeel](../components/advanced/blog.md) op je homepage is gekoppeld. Open die Template en selecteer de **Layout** die als klikbare afbeelding moet dienen.
 3. Open het tabblad met het tandwielpictogram en selecteer bij **Tag** zowel **Image** als **Link**.
-4. Open het blogoverzicht op je homepage. **Image** toont de afbeelding van het betreffende artikel. **Link** maakt de hele Layout klikbaar en leidt naar het webadres van datzelfde artikel. Klik op de afbeelding om dit te controleren.
+4. Bekijk het blogoverzicht van je homepage in de CMS-preview. **Image** toont de afbeelding van het betreffende artikel. **Link** maakt de hele Layout klikbaar en leidt naar het webadres van datzelfde artikel. Klik op de afbeelding om dit te controleren.
 
 Als het Blog-onderdeel meerdere artikelen toont, gebruikt dezelfde Template voor elke kaart de afbeelding en bestemming van het eigen artikel.

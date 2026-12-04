@@ -1,6 +1,6 @@
 # Breadcrumbs
 
-[Navigation](README.md) · [Nederlands](../../../nl/components/navigation/breadcrumbs.md) · [English](../../../en/components/navigation/breadcrumbs.md)
+[Navigation](README.md) · [Nederlands](../../../nl/components/navigation/breadcrumbs.md) · [English](../../../en/components/navigation/breadcrumbs.md) · [Français](../../../fr/components/navigation/breadcrumbs.md) · [Español](../../../es/components/navigation/breadcrumbs.md)
 
 Zeigen Sie Besuchern, wo sie sich auf Ihrer Website befinden. Breadcrumbs sind eine Reihe von Links, etwa **Startseite → Inspiration → Frühlingsblumen**.
 

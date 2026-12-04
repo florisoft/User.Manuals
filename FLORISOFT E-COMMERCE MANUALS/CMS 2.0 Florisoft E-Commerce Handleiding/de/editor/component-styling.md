@@ -1,6 +1,6 @@
 # Eine Komponente gestalten
 
-[Übersicht](README.md) · [Nederlands](../../nl/editor/component-styling.md) · [English](../../en/editor/component-styling.md)
+[Übersicht](README.md) · [Nederlands](../../nl/editor/component-styling.md) · [English](../../en/editor/component-styling.md) · [Français](../../fr/editor/component-styling.md) · [Español](../../es/editor/component-styling.md)
 
 Ändern Sie Farbe, Größe oder Abstände. Welche Optionen zur Verfügung stehen, hängt von der Komponente ab.
 

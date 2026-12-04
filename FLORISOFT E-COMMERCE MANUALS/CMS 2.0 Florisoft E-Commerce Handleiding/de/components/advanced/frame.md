@@ -1,6 +1,6 @@
 # Frame
 
-[Erweitert](README.md) · [Nederlands](../../../nl/components/advanced/frame.md) · [English](../../../en/components/advanced/frame.md)
+[Erweitert](README.md) · [Nederlands](../../../nl/components/advanced/frame.md) · [English](../../../en/components/advanced/frame.md) · [Français](../../../fr/components/advanced/frame.md) · [Español](../../../es/components/advanced/frame.md)
 
 Mit **Frame** zeigen Sie denselben Inhaltsblock auf mehreren Seiten. Der Inhalt stammt aus einem Template. Wenn Sie das Template aktualisieren, ändert sich der Block überall, wo er mit diesem Template verknüpft ist.
 

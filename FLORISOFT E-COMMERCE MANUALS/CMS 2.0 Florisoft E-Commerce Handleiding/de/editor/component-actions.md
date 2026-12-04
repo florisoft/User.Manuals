@@ -1,6 +1,6 @@
 # Komponenten kopieren und wiederverwenden
 
-[Übersicht](README.md) · [Nederlands](../../nl/editor/component-actions.md) · [English](../../en/editor/component-actions.md)
+[Übersicht](README.md) · [Nederlands](../../nl/editor/component-actions.md) · [English](../../en/editor/component-actions.md) · [Français](../../fr/editor/component-actions.md) · [Español](../../es/editor/component-actions.md)
 
 Über das Aktionsmenü einer Komponente erstellen Sie eine Kopie oder speichern die Komponente zur Wiederverwendung.
 

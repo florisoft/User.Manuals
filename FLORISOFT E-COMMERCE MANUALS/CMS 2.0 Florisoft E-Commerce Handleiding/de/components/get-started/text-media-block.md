@@ -1,6 +1,6 @@
 # TextMediaBlock
 
-[Erste Schritte](README.md) · [Nederlands](../../../nl/components/get-started/text-media-block.md) · [English](../../../en/components/get-started/text-media-block.md)
+[Erste Schritte](README.md) · [Nederlands](../../../nl/components/get-started/text-media-block.md) · [English](../../../en/components/get-started/text-media-block.md) · [Français](../../../fr/components/get-started/text-media-block.md) · [Español](../../../es/components/get-started/text-media-block.md)
 
 Kombinieren Sie Text mit einem Bild oder Video in einem Abschnitt, etwa eine kurze Erklärung mit einem Foto daneben.
 

@@ -1,8 +1,8 @@
 # Settings and administration
 
-[Manual](../README.md) · [Nederlands](../../nl/settings/README.md) · [Deutsch](../../de/settings/README.md)
+[Manual](../README.md) · [Nederlands](../../nl/settings/README.md) · [Deutsch](../../de/settings/README.md) · [Français](../../fr/settings/README.md) · [Español](../../es/settings/README.md)
 
-Manage settings that may apply to several pages or the entire storefront.
+Use the CMS to adjust settings for several pages or the entire storefront, such as templates, footers, and redirects.
 
 - [View the theme](theme-editor.md)
 - [Manage links and redirects](links-redirects.md)

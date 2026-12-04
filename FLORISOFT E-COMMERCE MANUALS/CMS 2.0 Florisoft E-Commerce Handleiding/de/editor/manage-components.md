@@ -1,6 +1,6 @@
 # Komponenten hinzufügen und anordnen
 
-[Übersicht](README.md) · [Nederlands](../../nl/editor/manage-components.md) · [English](../../en/editor/manage-components.md)
+[Übersicht](README.md) · [Nederlands](../../nl/editor/manage-components.md) · [English](../../en/editor/manage-components.md) · [Français](../../fr/editor/manage-components.md) · [Español](../../es/editor/manage-components.md)
 
 Eine Komponente ist ein Element auf einer Seite, etwa eine Überschrift, ein Bild oder ein Formular. Im Navigator finden Sie die Elemente Ihrer Seite.
 

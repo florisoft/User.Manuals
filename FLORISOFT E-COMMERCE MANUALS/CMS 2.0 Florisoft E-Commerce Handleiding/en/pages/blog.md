@@ -1,6 +1,6 @@
 # Blog posts and categories
 
-[Overview](README.md) · [Nederlands](../../nl/pages/blog.md) · [Deutsch](../../de/pages/blog.md)
+[Overview](README.md) · [Nederlands](../../nl/pages/blog.md) · [Deutsch](../../de/pages/blog.md) · [Français](../../fr/pages/blog.md) · [Español](../../es/pages/blog.md)
 
 Use blog categories to group posts about the same topic. A blog post is the article visitors read.
 

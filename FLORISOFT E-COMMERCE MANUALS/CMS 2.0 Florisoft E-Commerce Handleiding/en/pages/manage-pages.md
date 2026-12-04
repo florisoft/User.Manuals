@@ -1,8 +1,8 @@
 # Create and manage a page
 
-[Overview](README.md) · [Nederlands](../../nl/pages/manage-pages.md) · [Deutsch](../../de/pages/manage-pages.md)
+[Overview](README.md) · [Nederlands](../../nl/pages/manage-pages.md) · [Deutsch](../../de/pages/manage-pages.md) · [Français](../../fr/pages/manage-pages.md) · [Español](../../es/pages/manage-pages.md)
 
-A page is a place in your storefront with its own web address. The page list helps you find and organize pages.
+Use the page list in the CMS to create, find, and organize pages. Each page has its own address on the storefront.
 
 Open the three-line menu in the top left. Choose **Content management (CMS)**, then **Pages**.
 

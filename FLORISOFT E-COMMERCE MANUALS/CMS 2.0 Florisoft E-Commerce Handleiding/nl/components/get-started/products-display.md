@@ -1,6 +1,6 @@
 # ProductsDisplay
 
-[Aan de slag](README.md) · [English](../../../en/components/get-started/products-display.md) · [Deutsch](../../../de/components/get-started/products-display.md)
+[Aan de slag](README.md) · [English](../../../en/components/get-started/products-display.md) · [Deutsch](../../../de/components/get-started/products-display.md) · [Français](../../../fr/components/get-started/products-display.md) · [Español](../../../es/components/get-started/products-display.md)
 
 Licht een selectie uit het webshopaanbod uit. Bezoekers krijgen meteen producten op de pagina te zien.
 

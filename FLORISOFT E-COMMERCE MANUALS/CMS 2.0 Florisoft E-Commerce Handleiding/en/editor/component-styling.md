@@ -1,6 +1,6 @@
 # Style a component
 
-[Overview](README.md) · [Nederlands](../../nl/editor/component-styling.md) · [Deutsch](../../de/editor/component-styling.md)
+[Overview](README.md) · [Nederlands](../../nl/editor/component-styling.md) · [Deutsch](../../de/editor/component-styling.md) · [Français](../../fr/editor/component-styling.md) · [Español](../../es/editor/component-styling.md)
 
 Adjust a component’s color, size, or spacing. The available settings depend on the component you select.
 

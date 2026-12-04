@@ -1,6 +1,6 @@
 # Layout
 
-[Basic](README.md) · [Nederlands](../../../nl/components/basic/layout.md) · [Deutsch](../../../de/components/basic/layout.md)
+[Basic](README.md) · [Nederlands](../../../nl/components/basic/layout.md) · [Deutsch](../../../de/components/basic/layout.md) · [Français](../../../fr/components/basic/layout.md) · [Español](../../../es/components/basic/layout.md)
 
 **Layout** is the building block you use to structure a page. Use it to group components, such as an image beside text, or give an entire section a shared background. You can also place several Layouts inside another Layout. Each block can then have its own content, width, and arrangement.
 

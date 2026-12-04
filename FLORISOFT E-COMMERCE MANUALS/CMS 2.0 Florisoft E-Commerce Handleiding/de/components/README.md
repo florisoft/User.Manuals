@@ -1,6 +1,6 @@
 # Komponenten
 
-[Anleitung](../README.md) · [Nederlands](../../nl/components/README.md) · [English](../../en/components/README.md)
+[Anleitung](../README.md) · [Nederlands](../../nl/components/README.md) · [English](../../en/components/README.md) · [Français](../../fr/components/README.md) · [Español](../../es/components/README.md)
 
 Suchen Sie die Komponente in derselben Kategorie wie in der CMS-Komponentenauswahl. Jede Anleitung erklärt, wofür Sie die Komponente verwenden und wie Sie sie einrichten.
 

@@ -1,6 +1,6 @@
 # Paragraph
 
-[Aan de slag](README.md) · [English](../../../en/components/get-started/paragraph.md) · [Deutsch](../../../de/components/get-started/paragraph.md)
+[Aan de slag](README.md) · [English](../../../en/components/get-started/paragraph.md) · [Deutsch](../../../de/components/get-started/paragraph.md) · [Français](../../../fr/components/get-started/paragraph.md) · [Español](../../../es/components/get-started/paragraph.md)
 
 Begin met **Paragraph** als je eenvoudig doorlopende tekst wilt plaatsen, zoals een uitleg of korte introductie. Je kunt de tekst in één of meer kolommen zetten. Voor uitgebreidere tekstopmaak of placeholders gebruik je [Text](../basic/text.md).
 

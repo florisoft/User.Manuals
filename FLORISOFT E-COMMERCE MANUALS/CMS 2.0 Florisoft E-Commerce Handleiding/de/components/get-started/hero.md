@@ -1,6 +1,6 @@
 # Hero
 
-[Erste Schritte](README.md) · [Nederlands](../../../nl/components/get-started/hero.md) · [English](../../../en/components/get-started/hero.md)
+[Erste Schritte](README.md) · [Nederlands](../../../nl/components/get-started/hero.md) · [English](../../../en/components/get-started/hero.md) · [Français](../../../fr/components/get-started/hero.md) · [Español](../../../es/components/get-started/hero.md)
 
 Erstellen Sie einen großen Einstiegsbereich mit Bild, Titel und Schaltfläche. So erkennen Besucher beim Öffnen, worum es auf der Seite geht.
 

@@ -1,6 +1,6 @@
 # Häufige Probleme beheben
 
-[Übersicht](README.md) · [Nederlands](../../nl/troubleshooting/common-problems.md) · [English](../../en/troubleshooting/common-problems.md)
+[Übersicht](README.md) · [Nederlands](../../nl/troubleshooting/common-problems.md) · [English](../../en/troubleshooting/common-problems.md) · [Français](../../fr/troubleshooting/common-problems.md) · [Español](../../es/troubleshooting/common-problems.md)
 
 Gehen Sie von dem aus, was Sie auf dem Bildschirm sehen. Diese Prüfungen helfen, die Ursache einzugrenzen.
 

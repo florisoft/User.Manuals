@@ -1,6 +1,6 @@
 # Blog
 
-[Advanced](README.md) · [Nederlands](../../../nl/components/advanced/blog.md) · [Deutsch](../../../de/components/advanced/blog.md)
+[Advanced](README.md) · [Nederlands](../../../nl/components/advanced/blog.md) · [Deutsch](../../../de/components/advanced/blog.md) · [Français](../../../fr/components/advanced/blog.md) · [Español](../../../es/components/advanced/blog.md)
 
 Show an overview where visitors can find blog posts. Use it on a page that brings together recent posts or posts about a topic.
 

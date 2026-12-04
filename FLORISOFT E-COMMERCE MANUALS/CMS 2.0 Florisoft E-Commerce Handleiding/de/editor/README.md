@@ -1,6 +1,6 @@
 # Editor und Seitenaufbau
 
-[Anleitung](../README.md) · [Nederlands](../../nl/editor/README.md) · [English](../../en/editor/README.md)
+[Anleitung](../README.md) · [Nederlands](../../nl/editor/README.md) · [English](../../en/editor/README.md) · [Français](../../fr/editor/README.md) · [Español](../../es/editor/README.md)
 
 Lernen Sie die Bedienelemente kennen und bauen Sie Ihre Seite auf.
 

@@ -1,10 +1,10 @@
 # View the theme
 
-[Overview](README.md) · [Nederlands](../../nl/settings/theme-editor.md) · [Deutsch](../../de/settings/theme-editor.md)
+[Overview](README.md) · [Nederlands](../../nl/settings/theme-editor.md) · [Deutsch](../../de/settings/theme-editor.md) · [Français](../../fr/settings/theme-editor.md) · [Español](../../es/settings/theme-editor.md)
 
 A theme determines shared aspects of the storefront’s appearance. A theme change may affect several pages at once.
 
-1. Open the storefront or preview and look for the theme editor button if available.
+1. Open the storefront or the CMS preview. Use the theme editor button if it is available. The theme settings are in the theme editor.
 2. Check which theme is active. Open the color or styling settings you want to review.
 3. After an authorized change, check several pages for readability and consistency.
 
@@ -14,7 +14,7 @@ A theme determines shared aspects of the storefront’s appearance. A theme chan
 2. Select the theme you want to use as the storefront default.
 3. Click **Set as default**.
 4. Check the theme name and click **Set as default** again in the confirmation dialog. The selected theme is marked **Default**.
-5. Sign in again to see the new default theme. Check the storefront with the new theme.
+5. Sign in again. Open a few pages on the storefront to check the new default theme.
 
 ![The confirmation dialog in Dutch shows the selected theme and the Set as default button.](../../assets/screenshots/guides/default-theme-confirm.nl.jpg)
 

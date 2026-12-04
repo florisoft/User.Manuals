@@ -1,6 +1,6 @@
 # Collapsible
 
-[Base](README.md) · [Nederlands](../../../nl/components/basic/collapsible.md) · [English](../../../en/components/basic/collapsible.md)
+[Base](README.md) · [Nederlands](../../../nl/components/basic/collapsible.md) · [English](../../../en/components/basic/collapsible.md) · [Français](../../../fr/components/basic/collapsible.md) · [Español](../../../es/components/basic/collapsible.md)
 
 Mit **Collapsible** platzieren Sie Inhalte unter einer anklickbaren Überschrift. Besucher können den Block öffnen, um den Inhalt zu lesen, und ihn wieder schließen. Das eignet sich zum Beispiel für die Antwort auf eine häufige Frage.
 

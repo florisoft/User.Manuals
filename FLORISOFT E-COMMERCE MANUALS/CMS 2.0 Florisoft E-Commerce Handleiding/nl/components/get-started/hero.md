@@ -1,6 +1,6 @@
 # Hero
 
-[Aan de slag](README.md) · [English](../../../en/components/get-started/hero.md) · [Deutsch](../../../de/components/get-started/hero.md)
+[Aan de slag](README.md) · [English](../../../en/components/get-started/hero.md) · [Deutsch](../../../de/components/get-started/hero.md) · [Français](../../../fr/components/get-started/hero.md) · [Español](../../../es/components/get-started/hero.md)
 
 Maak een groot openingsblok voor een pagina, met bijvoorbeeld een afbeelding, titel en knop. Zo ziet de bezoeker meteen waar de pagina over gaat.
 

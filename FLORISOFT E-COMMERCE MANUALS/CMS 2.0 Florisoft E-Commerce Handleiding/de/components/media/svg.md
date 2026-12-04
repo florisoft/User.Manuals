@@ -1,6 +1,6 @@
 # SVG
 
-[Medien](README.md) · [Nederlands](../../../nl/components/media/svg.md) · [English](../../../en/components/media/svg.md)
+[Medien](README.md) · [Nederlands](../../../nl/components/media/svg.md) · [English](../../../en/components/media/svg.md) · [Français](../../../fr/components/media/svg.md) · [Español](../../../es/components/media/svg.md)
 
 Fügen Sie ein skalierbares Symbol oder Logo hinzu. Eine **SVG** bleibt bei unterschiedlichen Größen scharf.
 

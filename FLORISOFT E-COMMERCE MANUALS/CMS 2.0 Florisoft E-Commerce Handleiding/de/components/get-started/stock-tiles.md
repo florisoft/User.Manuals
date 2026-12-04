@@ -1,6 +1,6 @@
 # StockTiles
 
-[Erste Schritte](README.md) · [Nederlands](../../../nl/components/get-started/stock-tiles.md) · [English](../../../en/components/get-started/stock-tiles.md)
+[Erste Schritte](README.md) · [Nederlands](../../../nl/components/get-started/stock-tiles.md) · [English](../../../en/components/get-started/stock-tiles.md) · [Français](../../../fr/components/get-started/stock-tiles.md) · [Español](../../../es/components/get-started/stock-tiles.md)
 
 Zeigen Sie Bestand als Kacheln im Webshop an, damit Besucher das verfügbare Sortiment schnell erfassen.
 
