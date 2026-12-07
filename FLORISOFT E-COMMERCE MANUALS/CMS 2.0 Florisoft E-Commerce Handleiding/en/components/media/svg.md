@@ -18,8 +18,10 @@ The **SVG** tile in the component picker. Click **+** in the lower right to add 
 2. Use the SVG file or source requested by the component editor.
 3. Check its size and readability in the page preview.
 
-## Example
+## Set the color
 
-![An envelope icon is selected under Image. Color is set to dark green.](../../../assets/screenshots/components/svg/example.en.png)
+Use **Color** to recolor a single-color SVG, such as an icon. If the SVG contains multiple colors, **Color** is unavailable and the graphic keeps its original colors. Check the result in the CMS preview.
 
-1. An envelope icon is selected under **Image**. **Color** is set to dark green.
+![The Dutch editor shows a single-color seedling icon under Afbeelding. The Kleur option is available below it.](../../../assets/screenshots/components/svg/svg-color.nl.jpg)
+
+1. A single-color seedling icon is selected. Use **Color** to change its color.

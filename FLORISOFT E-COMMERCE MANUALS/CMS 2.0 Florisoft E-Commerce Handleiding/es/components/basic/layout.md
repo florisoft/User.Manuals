@@ -45,16 +45,18 @@ En **Flexbox**, usa **Dirección flex** para situar los elementos en fila o en c
 ## Repartir la anchura entre Layouts anidados
 
 1. Selecciona el primer Layout anidado en **Navigator**.
-2. Abre **Disposición** y ajusta **Ancho relativo** para el tamaño de pantalla elegido. En **Flexbox**, usa el control de **1** a **12**. En **Cuadrícula**, pulsa el bloque que corresponde al número de columnas deseado, por ejemplo el octavo para **8 / 12**.
+2. Abre **Disposición** y ajusta **Ancho de columna** para el tamaño de pantalla elegido. En **Flexbox**, usa el control de **1** a **12**. En **Cuadrícula**, pulsa el bloque que corresponde al número de columnas deseado, por ejemplo el octavo para **8 / 12**.
 3. Selecciona el siguiente Layout anidado y ajusta su valor. Pon el mismo valor en los bloques que deben repartirse el espacio por igual. Dale un valor mayor al bloque que debe ocupar más de la misma fila.
 4. Comprueba las proporciones en la vista previa. La separación y el ancho disponible de pantalla influyen en el espacio de cada bloque.
 
-![En Flexbox, el control de ancho relativo del primer Layout anidado está en 8.](../../../assets/screenshots/components/layout/relative-width.en.jpg)
-![En Grid se han seleccionado ocho de los doce bloques. Debajo aparece 8 / 12.](../../../assets/screenshots/components/layout/grid-relative-width.en.jpg)
+Las imágenes muestran **Kolombreedte**, el nombre de **Ancho de columna** en neerlandés.
+
+![En Flexbox, el ancho de columna del primer Layout anidado está en 8.](../../../assets/screenshots/components/layout/column-width-flex.nl.jpg)
+![Hay ocho columnas seleccionadas en la cuadrícula. Debajo aparece 8 / 12.](../../../assets/screenshots/components/layout/column-width-grid.nl.jpg)
 
 Para este ejemplo, usa **Flexbox** en fila. Pon **8** en el Layout anidado que contiene **Paragraph** y **4** en el que contiene **Image**. Así la explicación tiene más espacio. Para tres tarjetas iguales, prueba una **Cuadrícula** con tres Layouts anidados del mismo valor, por ejemplo **4** cada uno. Revisa en la vista previa cómo se reparten por filas.
 
-**Tamaño** controla la anchura de un Layout que está directamente en un contenedor, por ejemplo justo debajo de la página. Usa **Ancho relativo** en los Layouts anidados para repartir el espacio *dentro* de la sección.
+**Tamaño** controla la anchura de un Layout que está directamente en un contenedor, por ejemplo justo debajo de la página. Usa **Ancho de columna** en los Layouts anidados para repartir el espacio *dentro* de la sección.
 
 ## Adaptar la disposición a móviles
 
@@ -62,7 +64,7 @@ Para este ejemplo, usa **Flexbox** en fila. Pon **8** en el Layout anidado que c
 2. Abre **Disposición** y usa, por ejemplo, **Flexbox** en fila para mostrar dos bloques uno al lado del otro.
 3. Elige **Móvil** arriba en el editor y vuelve a abrir **Disposición** para el mismo componente.
 4. En **Dirección flex**, pulsa la flecha hacia abajo para elegir la dirección de columna. En el móvil, los bloques quedan uno debajo del otro.
-5. Revisa también la vista de tableta. Comprueba el orden, la anchura del texto y la separación en cada tamaño. Ajusta el ancho relativo del tamaño seleccionado si hace falta.
+5. Revisa también la vista de tableta. Comprueba el orden, la anchura del texto y la separación en cada tamaño. Ajusta el ancho de columna del tamaño seleccionado si hace falta.
 
 ![En los ajustes para móviles, la flecha hacia abajo selecciona la dirección de columna.](../../../assets/screenshots/components/layout/mobile-direction.en.jpg)
 

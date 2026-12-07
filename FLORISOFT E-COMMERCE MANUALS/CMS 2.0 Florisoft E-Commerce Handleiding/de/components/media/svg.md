@@ -16,6 +16,8 @@ Fügen Sie ein skalierbares Symbol oder Logo hinzu. Eine **SVG** bleibt bei unte
 2. Geben Sie die SVG-Datei oder den Quelltext an, den der Komponenteneditor verlangt.
 3. Prüfen Sie Größe und Erkennbarkeit in der Seitenvorschau.
 
-## Beispiel
+## Farbe einstellen
 
-![Unter Image ist ein Umschlagsymbol ausgewählt. Unter Color ist Dunkelgrün eingestellt.](../../../assets/screenshots/components/svg/example.en.png)
+Mit **Farbe** können Sie eine einfarbige SVG ändern, etwa die Farbe eines Symbols. Bei einer mehrfarbigen SVG ist **Farbe** nicht verfügbar. Die Grafik behält ihre ursprünglichen Farben. Prüfen Sie das Ergebnis in der CMS-Vorschau.
+
+![Das einfarbige Keimlingssymbol steht unter Afbeelding. Darunter ist die Farboption Kleur verfügbar.](../../../assets/screenshots/components/svg/svg-color.nl.jpg)

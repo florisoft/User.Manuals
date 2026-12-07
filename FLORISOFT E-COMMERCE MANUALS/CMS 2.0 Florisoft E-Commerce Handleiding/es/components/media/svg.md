@@ -16,6 +16,8 @@ Abre la página en el editor del CMS. En **Navigator**, a la derecha, pulsa el b
 2. Indica el archivo SVG o el código que solicita el editor del componente.
 3. Comprueba el tamaño y la legibilidad en la vista previa del CMS.
 
-## Ejemplo
+## Ajustar el color
 
-![En Image está seleccionado un icono de sobre y el color es verde oscuro.](../../../assets/screenshots/components/svg/example.en.png)
+Usa **Color** para cambiar el color de un SVG monocromo, por ejemplo un icono. Si el SVG tiene varios colores, la opción **Color** no está disponible y el gráfico conserva sus colores originales. Comprueba el resultado en la vista previa del CMS.
+
+![En Afbeelding aparece un icono monocromo de un brote. Debajo está disponible el ajuste Kleur.](../../../assets/screenshots/components/svg/svg-color.nl.jpg)

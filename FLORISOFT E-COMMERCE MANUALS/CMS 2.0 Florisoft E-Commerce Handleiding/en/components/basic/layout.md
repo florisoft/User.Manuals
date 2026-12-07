@@ -48,17 +48,19 @@ With **Flexbox**, use **Flex direction** to place items next to one another or s
 ## Divide the width between nested Layouts
 
 1. Select the first nested Layout in **Navigator**.
-2. Open **Layout** and set **Relative width** for the selected screen size. With **Flexbox**, use the slider from **1** to **12**. With **Grid**, click the block that matches the number of columns you want. For example, click the eighth block for **8 / 12**.
+2. Open **Layout** and set **Column width** for the selected screen size. With **Flexbox**, use the slider from **1** to **12**. With **Grid**, click the block that matches the number of columns you want. For example, click the eighth block for **8 / 12**.
 3. Select the next nested Layout and set its own value. Use equal values for blocks that should share the space evenly. Give a block a higher value when it should use more of the same row.
 4. Check the proportions in the preview. The gaps between blocks and the available screen size affect how much room each block gets.
 
-![In Flexbox, the Relative width slider for the first nested Layout is set to 8.](../../../assets/screenshots/components/layout/relative-width.en.jpg)
+The screenshots show **Kolombreedte**, the Dutch label for **Column width**.
 
-![With Grid, eight of the twelve Relative width blocks are selected. The value 8 / 12 appears below them.](../../../assets/screenshots/components/layout/grid-relative-width.en.jpg)
+![The first nested Layout has a Flexbox column width of 8.](../../../assets/screenshots/components/layout/column-width-flex.nl.jpg)
+
+![Eight grid columns are selected. The value 8 / 12 appears below them.](../../../assets/screenshots/components/layout/column-width-grid.nl.jpg)
 
 For this example, use a **Flexbox** row. Set the nested Layout with **Paragraph** to **8** and the one with **Image** to **4**. This gives the explanation more room than the image. For three equal cards, try a **Grid** with three nested Layouts set to the same value, such as **4** each. Check in the preview how the cards are distributed across rows.
 
-**Size** controls the width of a Layout placed directly in a container, such as immediately under the page. Use **Relative width** on nested Layouts to divide the space *inside* the section.
+**Size** controls the width of a Layout placed directly in a container, such as immediately under the page. Use **Column width** on nested Layouts to divide the space *inside* the section.
 
 ## Use a different layout on mobile
 
@@ -66,7 +68,7 @@ For this example, use a **Flexbox** row. Set the nested Layout with **Paragraph*
 2. Open **Layout** and, for example, choose **Flexbox** with the row direction to show two blocks side by side.
 3. Choose **Mobile** at the top of the editor and reopen **Layout** for the same component.
 4. Under **Flex direction**, choose the column direction using the down arrow. The blocks stack on mobile.
-5. Check **Tablet** as well. At each screen size, review the order, text width, and gaps. Adjust the relative width for the selected size as needed.
+5. Check **Tablet** as well. At each screen size, review the order, text width, and gaps. Adjust the column width for the selected size as needed.
 
 ![In the mobile settings, the down arrow under Flex direction is selected for the column direction.](../../../assets/screenshots/components/layout/mobile-direction.en.jpg)
 

@@ -46,17 +46,19 @@ Bei **Flexbox** ordnen Sie Elemente mit **Flex-Richtung** neben- oder untereinan
 ## Die Breite zwischen verschachtelten Layouts aufteilen
 
 1. Wählen Sie das erste verschachtelte Layout im **Navigator**.
-2. Öffnen Sie **Layout** und stellen Sie **Relative Breite** für die gewählte Bildschirmgröße ein. Bei **Flexbox** verwenden Sie den Schieberegler von **1** bis **12**. Bei **Raster** klicken Sie auf das Feld für die gewünschte Spaltenzahl, etwa auf das achte Feld für **8 / 12**.
+2. Öffnen Sie **Layout** und stellen Sie **Spaltenbreite** für die gewählte Bildschirmgröße ein. Bei **Flexbox** verwenden Sie den Schieberegler von **1** bis **12**. Bei **Raster** klicken Sie auf das Feld für die gewünschte Spaltenzahl, etwa auf das achte Feld für **8 / 12**.
 3. Wählen Sie das nächste verschachtelte Layout und geben Sie ihm einen eigenen Wert. Verwenden Sie gleiche Werte, wenn Blöcke gleich viel Platz erhalten sollen. Geben Sie einem Block einen größeren Wert, wenn er mehr Platz in derselben Zeile einnehmen soll.
 4. Prüfen Sie die Proportionen in der Vorschau. Die Abstände zwischen den Blöcken und die verfügbare Bildschirmbreite beeinflussen, wie viel Platz jeder Block erhält.
 
-![In Flexbox steht der Schieberegler Relative width für das erste verschachtelte Layout auf 8.](../../../assets/screenshots/components/layout/relative-width.en.jpg)
+Die Abbildungen zeigen **Kolombreedte**, die niederländische Bezeichnung für **Spaltenbreite**.
 
-![In Grid sind acht der zwölf Felder unter Relative width ausgewählt. Darunter steht 8 / 12.](../../../assets/screenshots/components/layout/grid-relative-width.en.jpg)
+![Die Spaltenbreite des ersten verschachtelten Layouts steht in Flexbox auf 8.](../../../assets/screenshots/components/layout/column-width-flex.nl.jpg)
+
+![Im Raster sind acht Spalten ausgewählt. Darunter steht 8 / 12.](../../../assets/screenshots/components/layout/column-width-grid.nl.jpg)
 
 Verwenden Sie für dieses Beispiel eine **Flexbox**-Zeile. Geben Sie dem verschachtelten Layout mit **Paragraph** den Wert **8** und dem Layout mit **Image** den Wert **4**. Die Erklärung erhält so mehr Platz als das Bild. Für drei gleich breite Karten können Sie ein **Raster** mit drei verschachtelten Layouts einrichten und jedem den Wert **4** geben. Prüfen Sie in der Vorschau, wie sich die Karten auf die Zeilen verteilen.
 
-**Größe** steuert die Breite eines Layouts, das direkt in einem Container steht, etwa unmittelbar unter der Seite. Mit **Relative Breite** teilen Sie den Platz *innerhalb* eines Abschnitts unter den verschachtelten Layouts auf.
+**Größe** steuert die Breite eines Layouts, das direkt in einem Container steht, etwa unmittelbar unter der Seite. Mit **Spaltenbreite** teilen Sie den Platz *innerhalb* eines Abschnitts unter den verschachtelten Layouts auf.
 
 ## Ein anderes Layout für Smartphones einstellen
 

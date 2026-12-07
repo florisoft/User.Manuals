@@ -45,16 +45,18 @@ Avec **Flexbox**, utilisez **Direction flex** pour placer les éléments côte �
 ## Répartir la largeur entre Layouts imbriqués
 
 1. Sélectionnez le premier Layout imbriqué dans le **Navigator**.
-2. Ouvrez **Disposition** et réglez **Largeur relative** pour l’écran sélectionné. Avec **Flexbox**, utilisez le curseur de **1** à **12**. Avec **Grille**, cliquez sur le bloc correspondant au nombre de colonnes voulues, par exemple le huitième pour **8 / 12**.
+2. Ouvrez **Disposition** et réglez **Largeur de colonne** pour l’écran sélectionné. Avec **Flexbox**, utilisez le curseur de **1** à **12**. Avec **Grille**, cliquez sur le bloc correspondant au nombre de colonnes voulues, par exemple le huitième pour **8 / 12**.
 3. Sélectionnez le Layout imbriqué suivant et choisissez sa propre valeur. Donnez des valeurs égales aux blocs qui doivent occuper le même espace. Augmentez la valeur du bloc qui doit occuper une plus grande part de la même ligne.
 4. Vérifiez les proportions dans l’aperçu. Les espacements et la largeur d’écran disponible influencent la place de chaque bloc.
 
-![En Flexbox, le curseur de largeur relative du premier Layout imbriqué est réglé sur 8.](../../../assets/screenshots/components/layout/relative-width.en.jpg)
-![En mode Grid, huit blocs sur douze sont sélectionnés. La valeur 8 / 12 figure en dessous.](../../../assets/screenshots/components/layout/grid-relative-width.en.jpg)
+Les images montrent **Kolombreedte**, le libellé néerlandais de **Largeur de colonne**.
+
+![En Flexbox, la largeur de colonne du premier Layout imbriqué est réglée sur 8.](../../../assets/screenshots/components/layout/column-width-flex.nl.jpg)
+![Huit colonnes de la grille sont sélectionnées. La valeur 8 / 12 figure en dessous.](../../../assets/screenshots/components/layout/column-width-grid.nl.jpg)
 
 Dans cet exemple, choisissez une ligne **Flexbox**. Réglez le Layout imbriqué avec **Paragraph** sur **8** et celui avec **Image** sur **4**. Le texte occupe ainsi plus de place que l’image. Pour trois cartes de même largeur, essayez une **Grille** avec trois Layouts réglés de la même façon, par exemple sur **4** chacun. Vérifiez leur répartition dans l’aperçu.
 
-**Format** règle la largeur d’un Layout placé directement dans un conteneur, par exemple juste sous la page. Utilisez **Largeur relative** sur les Layouts imbriqués pour répartir l’espace *à l’intérieur* de la section.
+**Format** règle la largeur d’un Layout placé directement dans un conteneur, par exemple juste sous la page. Utilisez **Largeur de colonne** sur les Layouts imbriqués pour répartir l’espace *à l’intérieur* de la section.
 
 ## Adapter la disposition aux mobiles
 
@@ -62,7 +64,7 @@ Dans cet exemple, choisissez une ligne **Flexbox**. Réglez le Layout imbriqué 
 2. Ouvrez **Disposition**. Choisissez par exemple **Flexbox** en ligne pour afficher deux blocs côte à côte.
 3. Choisissez **Mobile** en haut de l’éditeur et rouvrez **Disposition** sur le même composant.
 4. Dans **Direction flex**, cliquez sur la flèche vers le bas pour choisir la colonne. Les blocs s’empilent sur mobile.
-5. Contrôlez aussi la tablette. Pour chaque taille, vérifiez l’ordre, la largeur du texte et les espacements. Ajustez la largeur relative pour la taille sélectionnée si nécessaire.
+5. Contrôlez aussi la tablette. Pour chaque taille, vérifiez l’ordre, la largeur du texte et les espacements. Ajustez la largeur de colonne pour la taille sélectionnée si nécessaire.
 
 ![Dans les réglages mobiles, la flèche vers le bas sélectionne la disposition en colonne.](../../../assets/screenshots/components/layout/mobile-direction.en.jpg)
 

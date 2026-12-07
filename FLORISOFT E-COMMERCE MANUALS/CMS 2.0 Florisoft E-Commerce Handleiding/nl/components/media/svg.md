@@ -18,8 +18,10 @@ De tegel **SVG** in de Engelse componentkiezer. Klik rechtsonder op de **+** om 
 2. Gebruik het SVG-bestand of de bron die de editor bij dit onderdeel vraagt.
 3. Controleer de grootte en leesbaarheid in het paginavoorbeeld.
 
-## Voorbeeld
+## Kleur instellen
 
-![Bij Image is een enveloppictogram geselecteerd. Met Color is een donkergroene kleur ingesteld.](../../../assets/screenshots/components/svg/example.en.png)
+Gebruik **Kleur** om een eenkleurige SVG, zoals een pictogram, een andere kleur te geven. Bij een meerkleurige SVG is **Kleur** niet beschikbaar. De SVG behoudt dan de oorspronkelijke kleuren. Controleer het resultaat in de CMS-preview.
 
-1. Bij **Image** is een enveloppictogram geselecteerd. Met **Color** is een donkergroene kleur ingesteld.
+![Bij Afbeelding staat een eenkleurig kiempictogram. Daaronder is de optie Kleur beschikbaar.](../../../assets/screenshots/components/svg/svg-color.nl.jpg)
+
+1. Bij **Afbeelding** is een eenkleurig kiempictogram geselecteerd. Met **Kleur** kun je de kleur aanpassen.

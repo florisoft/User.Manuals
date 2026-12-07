@@ -48,17 +48,17 @@ Bij **Flexbox** kies je met **Flexrichting** of de onderdelen naast of onder elk
 ## De breedte van sub-Layouts verdelen
 
 1. Selecteer de eerste sub-Layout in de **Navigator**.
-2. Open **Indeling** en stel **Relatieve breedte** (**Relative width**) in voor het gekozen schermformaat. Bij **Flexbox** gebruik je de schuifregelaar van **1** tot **12**. Bij **Grid** klik je op het vakje dat overeenkomt met het gewenste aantal kolommen. Klik bijvoorbeeld op het achtste vakje voor **8 / 12**.
+2. Open **Indeling** en stel **Kolombreedte** (**Column width**) in voor het gekozen schermformaat. Bij **Flexbox** gebruik je de schuifregelaar van **1** tot **12**. Bij **Grid** klik je op het vakje dat overeenkomt met het gewenste aantal kolommen. Klik bijvoorbeeld op het achtste vakje voor **8 / 12**.
 3. Selecteer de volgende sub-Layout en stel daar de eigen waarde in. Gebruik gelijke waarden voor blokken die gelijk verdeeld moeten worden. Geef een blok een hogere waarde als het meer ruimte mag krijgen in dezelfde rij.
 4. Bekijk de verhouding in de preview. De ruimte tussen de blokken en het beschikbare schermformaat beïnvloeden hoeveel ruimte elk blok werkelijk krijgt.
 
-![Bij Flexbox staat de schuifregelaar Relative width van de eerste sub-Layout op 8.](../../../assets/screenshots/components/layout/relative-width.en.jpg)
+![De Kolombreedte-regelaar van de eerste sub-Layout staat in Flexbox op 8.](../../../assets/screenshots/components/layout/column-width-flex.nl.jpg)
 
-![Bij Grid zijn acht van de twaalf vakjes bij Relative width geselecteerd. Onder de vakjes staat 8 / 12.](../../../assets/screenshots/components/layout/grid-relative-width.en.jpg)
+![In Raster zijn acht kolomvakjes geselecteerd. Onder de vakjes staat 8 / 12.](../../../assets/screenshots/components/layout/column-width-grid.nl.jpg)
 
 Kies voor dit voorbeeld **Flexbox** in rijrichting. Stel de breedte van de sub-Layout met **Paragraph** in op **8** en die met **Image** op **4**. Zo krijgt de uitleg meer ruimte dan de afbeelding. Probeer voor drie gelijkwaardige kaarten een **Grid** met drie sub-Layouts met dezelfde waarde, bijvoorbeeld **4** per blok. Controleer in de preview hoe de kaarten over de rijen worden verdeeld.
 
-**Formaat** regelt de breedte van een Layout die rechtstreeks in een container staat, bijvoorbeeld direct onder de pagina. Gebruik **Relatieve breedte** op de sub-Layouts om de ruimte *binnen* die sectie te verdelen.
+**Formaat** regelt de breedte van een Layout die rechtstreeks in een container staat, bijvoorbeeld direct onder de pagina. Gebruik **Kolombreedte** op de sub-Layouts om de ruimte *binnen* die sectie te verdelen.
 
 ## Een andere indeling op mobiel gebruiken
 
@@ -66,7 +66,7 @@ Kies voor dit voorbeeld **Flexbox** in rijrichting. Stel de breedte van de sub-L
 2. Open **Indeling** en kies bijvoorbeeld **Flexbox** met de rijrichting om twee blokken naast elkaar te tonen.
 3. Kies bovenaan **Mobile** en open **Indeling** opnieuw voor diezelfde Layout.
 4. Kies bij **Flexrichting** de kolomrichting met het pijltje omlaag. De blokken komen op mobiel onder elkaar.
-5. Bekijk ook **Tablet**. Controleer op elk schermformaat de volgorde, tekstbreedte en ruimte tussen de onderdelen. Pas zo nodig de relatieve breedte aan voor het geselecteerde formaat.
+5. Bekijk ook **Tablet**. Controleer op elk schermformaat de volgorde, tekstbreedte en ruimte tussen de onderdelen. Pas zo nodig de kolombreedte aan voor het geselecteerde formaat.
 
 ![In de mobiele instellingen is bij Flex direction de kolomrichting met het pijltje omlaag geselecteerd.](../../../assets/screenshots/components/layout/mobile-direction.en.jpg)
 
