@@ -74,6 +74,10 @@ Para este ejemplo, usa **Flexbox** en fila. Pon **8** en el Layout anidado que c
 
 Consulta también [Tamaños de pantalla y visibilidad](../../editor/device-visibility.md) y [Dar estilo a un componente](../../editor/component-styling.md).
 
+**Consejo: usa un Layout como separador.** En una fila Flexbox o una cuadrícula, añade un Layout anidado vacío entre otros dos que tengan contenido. En **Ancho de columna**, asigna al separador, por ejemplo, **2** de las **12** unidades y **5** a cada uno de los otros bloques. Para añadir espacio vertical, usa el relleno dentro del componente o el margen fuera de él en la pestaña con el icono de paleta. Comprueba en la vista previa del CMS si la columna vacía sigue siendo útil en el móvil.
+
+**Consejo: permite recorrer las columnas con el dedo en el móvil.** Coloca los Layouts dentro de un **Slider**, con un bloque por diapositiva. Configura, por ejemplo, **3** diapositivas visibles en escritorio y **1** en móvil. Así, los bloques aparecen en fila en el ordenador y se pueden recorrer deslizando el dedo en el móvil. [Colocar Layouts en un Slider](../navigation/slider.md#colocar-layouts-en-un-slider)
+
 ## Definir un enlace por idioma
 
 1. Selecciona **Layout** en **Navigator** y abre el bloque de enlace.

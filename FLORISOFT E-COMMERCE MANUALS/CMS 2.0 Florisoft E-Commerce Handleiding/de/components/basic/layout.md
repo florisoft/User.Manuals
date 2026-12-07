@@ -76,6 +76,10 @@ Verwenden Sie für dieses Beispiel eine **Flexbox**-Zeile. Geben Sie dem verscha
 
 Siehe auch [Bildschirmgrößen und Sichtbarkeit](../../editor/device-visibility.md) und [Eine Komponente gestalten](../../editor/component-styling.md).
 
+**Tipp: Verwenden Sie ein Layout als Abstandhalter.** Fügen Sie in einer Flexbox-Zeile oder in einem Raster zwischen zwei gefüllten Layouts ein leeres verschachteltes Layout hinzu. Geben Sie dem Abstandhalter unter **Spaltenbreite** beispielsweise **2** von **12** Einheiten und den anderen Blöcken jeweils **5**. Für vertikalen Platz verwenden Sie auf der Registerkarte mit dem Palettensymbol den **Innenabstand** innerhalb einer Komponente oder den Außenabstand außerhalb. Prüfen Sie in der CMS-Vorschau, ob die leere Spalte auf dem Smartphone sinnvoll ist.
+
+**Tipp: Lassen Sie Besucher auf dem Smartphone durch die Spalten wischen.** Fügen Sie Ihre Layouts in einen **Slider** ein und verwenden Sie einen Block pro Folie. Stellen Sie beispielsweise **3** sichtbare Folien für Desktop und **1** für Mobilgeräte ein. So stehen die Blöcke auf dem Computer nebeneinander und auf dem Smartphone kann man zum nächsten Block wischen. [Layouts in einen Slider einfügen](../navigation/slider.md#layouts-in-einen-slider-einfügen)
+
 ## Einen Link pro Sprache festlegen
 
 1. Wählen Sie **Layout** im **Navigator** und öffnen Sie **Link** in den Einstellungen.

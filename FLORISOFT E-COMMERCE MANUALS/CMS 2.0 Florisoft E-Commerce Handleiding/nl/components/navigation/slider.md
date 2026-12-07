@@ -25,6 +25,12 @@ Selecteer de Slider in de **Navigator** om de instellingen te openen.
 - Gebruik **Autoplay** als de dia’s automatisch moeten wisselen. Stel het tijdsinterval zo in dat bezoekers de inhoud kunnen lezen voordat de volgende dia verschijnt.
 - Controleer de tussenruimte tussen de dia’s. Bekijk op een telefoon ook of vegen werkt als die optie aan staat.
 
+## Layouts in een Slider zetten
+
+1. Voeg een **Slider** toe. Voeg via de **Navigator** onder die Slider één **Layout** toe per dia en plaats de inhoud in de bijbehorende Layout.
+2. Selecteer de Slider. Kies **Desktop** en stel bijvoorbeeld **3** zichtbare dia’s in. Kies **Mobile** en stel **1** in. Kies voor **Tablet** wat op die breedte past.
+3. Schakel **Swipen** in. Controleer in de CMS-preview de volgorde en leesbaarheid van de blokken. Probeer op een telefoon of je naar het volgende blok kunt vegen.
+
 ## Een stukje van de volgende of vorige dia tonen
 
 Met **Previous/next slide visible (%)** stel je in hoeveel van de vorige of volgende dia te zien is. De waarde loopt van **0%** tot **50%**. Bij **0%** blijft de naastliggende dia helemaal buiten beeld. Bekijk de Slider met meerdere dia’s in de **preview**, het voorbeeld van je pagina in de editor.

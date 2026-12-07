@@ -25,6 +25,12 @@ Select Slider in **Navigator** to open its settings.
 - Use **Autoplay** if the slides should advance automatically. Set the interval so visitors can read the content before the next slide appears.
 - Check the spacing between slides. On a phone, check that swiping works if that option is on.
 
+## Put Layouts in a Slider
+
+1. Add a **Slider**. In **Navigator**, add one **Layout** under the Slider for each slide, then place the content in the corresponding Layout.
+2. Select the Slider. Choose **Desktop** and set it to show **3** slides, for example. Choose **Mobile** and set it to **1**. On **Tablet**, choose how many fit comfortably.
+3. Enable swiping. Check the order and readability of the blocks in the CMS preview. On a phone, check that you can swipe to the next block.
+
 ## Show part of the next or previous slide
 
 Use **Previous/next slide visible (%)** to control how much of the previous or next slide is visible. The range is **0%** to **50%**. At **0%**, the neighboring slide stays out of view. Check the result with several slides in the **preview**, the example of your page shown in the editor.

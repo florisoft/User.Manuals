@@ -23,6 +23,12 @@ Wählen Sie **Slider** im **Navigator**, um seine Einstellungen zu öffnen.
 - Verwenden Sie **Autoplay**, wenn die Elemente automatisch wechseln sollen. Geben Sie Besuchern genug Zeit zum Lesen.
 - Prüfen Sie den Abstand zwischen den Elementen. Prüfen Sie auf dem Smartphone, ob das Wischen funktioniert, falls die Option aktiv ist.
 
+## Layouts in einen Slider einfügen
+
+1. Fügen Sie einen **Slider** hinzu. Fügen Sie im **Navigator** pro Folie ein **Layout** unterhalb des Sliders hinzu und platzieren Sie den Inhalt im jeweiligen Layout.
+2. Wählen Sie den Slider aus. Wählen Sie **Desktop** und stellen Sie beispielsweise **3** sichtbare Folien ein. Wählen Sie **Mobilgerät** und stellen Sie **1** ein. Wählen Sie für **Tablet**, wie viele Folien Platz haben.
+3. Aktivieren Sie **Wischen**. Prüfen Sie Reihenfolge und Lesbarkeit der Blöcke in der CMS-Vorschau. Testen Sie auf einem Smartphone, ob Sie zum nächsten Block wischen können.
+
 ## Benachbarte Elemente teilweise anzeigen
 
 Mit **Previous/next slide visible (%)** legen Sie fest, wie viel vom vorherigen oder nächsten Element zu sehen ist. Der Bereich reicht von **0 %** bis **50 %**. Bei **0 %** bleibt das benachbarte Element verborgen. Prüfen Sie das Ergebnis mit mehreren Elementen in der Vorschau.

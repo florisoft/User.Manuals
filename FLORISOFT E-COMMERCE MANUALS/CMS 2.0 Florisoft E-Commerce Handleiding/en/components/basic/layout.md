@@ -78,6 +78,10 @@ For this example, use a **Flexbox** row. Set the nested Layout with **Paragraph*
 
 See also [Screen sizes and visibility](../../editor/device-visibility.md) and [Style a component](../../editor/component-styling.md).
 
+**Tip: use a Layout as a spacer.** In a Flexbox row or Grid, add an empty nested Layout between two nested Layouts with content. Under **Column width**, give the spacer **2** of the **12** units, for example, and give the other blocks **5** each. For vertical space, use **Padding** inside a component or **Margin** outside it in the tab with the palette icon. Check in the CMS preview whether the empty column still makes sense on mobile.
+
+**Tip: let visitors swipe through columns on mobile.** Put your Layouts in a **Slider** and use one block per slide. Set it to show **3** slides on Desktop and **1** on Mobile, for example. The blocks sit side by side on desktop and visitors can swipe to the next block on mobile. [Put Layouts in a Slider](../navigation/slider.md#put-layouts-in-a-slider)
+
 ## Set a link for each language
 
 1. Select **Layout** in **Navigator** and open **Link** in the settings.

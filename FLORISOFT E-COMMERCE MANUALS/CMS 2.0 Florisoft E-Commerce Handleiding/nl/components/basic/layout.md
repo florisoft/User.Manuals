@@ -76,6 +76,10 @@ Kies voor dit voorbeeld **Flexbox** in rijrichting. Stel de breedte van de sub-L
 
 Zie ook [Schermformaten en zichtbaarheid](../../editor/device-visibility.md) en [De opmaak van een onderdeel aanpassen](../../editor/component-styling.md).
 
+**Tip: gebruik een Layout als spacer.** Voeg in een Flexbox-rij of Grid een lege sub-Layout toe tussen twee gevulde sub-Layouts. Geef de spacer bij **Kolombreedte** bijvoorbeeld **2** van de **12** delen en de twee andere blokken elk **5**. Wil je verticale witruimte, gebruik dan via het paletpictogram **Padding** voor ruimte binnen een onderdeel of **Margin** voor ruimte erbuiten. Controleer in de CMS-preview of de lege kolom op mobiel nog gewenst is.
+
+**Tip: laat bezoekers op mobiel door je kolommen vegen.** Zet de Layouts in een **Slider** en plaats elk blok als afzonderlijke dia. Stel bijvoorbeeld **3** zichtbare dia’s in op Desktop en **1** op Mobile. Zo staan de blokken op desktop naast elkaar en kan de bezoeker op mobiel naar het volgende blok vegen. [Layouts in een Slider zetten](../navigation/slider.md#layouts-in-een-slider-zetten)
+
 ## Een link per taal instellen
 
 1. Selecteer **Layout** in de **Navigator** en open **Link** in de instellingen.

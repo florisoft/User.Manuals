@@ -74,6 +74,10 @@ Dans cet exemple, choisissez une ligne **Flexbox**. Réglez le Layout imbriqué 
 
 Voir aussi [Tailles d’écran et visibilité](../../editor/device-visibility.md) et [Mettre en forme un composant](../../editor/component-styling.md).
 
+**Astuce : utilisez un Layout pour espacer les colonnes.** Dans une ligne Flexbox ou une grille, insérez un Layout imbriqué vide entre deux Layouts remplis. Dans **Largeur de colonne**, donnez-lui par exemple **2** unités sur **12**, et **5** à chacun des autres blocs. Pour un espacement vertical, utilisez l’onglet avec l’icône de palette pour régler l’espacement intérieur ou extérieur d’un composant. Vérifiez dans l’aperçu du CMS si la colonne vide est utile sur mobile.
+
+**Astuce : permettez aux visiteurs de faire défiler vos colonnes sur mobile.** Placez vos Layouts dans un **Slider**, à raison d’un bloc par diapositive. Affichez par exemple **3** diapositives sur ordinateur et **1** sur mobile. Les blocs apparaissent côte à côte sur ordinateur et se parcourent d’un glissement de doigt sur mobile. [Placer des Layouts dans un Slider](../navigation/slider.md#placer-des-layouts-dans-un-slider)
+
 ## Définir un lien par langue
 
 1. Sélectionnez **Layout** dans le **Navigator** et ouvrez la section du lien.

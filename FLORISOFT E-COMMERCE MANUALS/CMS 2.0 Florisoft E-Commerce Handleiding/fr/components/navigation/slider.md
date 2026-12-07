@@ -23,6 +23,12 @@ Sélectionnez **Slider** dans le **Navigator** pour ouvrir ses réglages.
 - Activez le défilement automatique si nécessaire. Prévoyez assez de temps pour lire chaque diapositive.
 - Vérifiez l’espace entre les diapositives et, si le balayage est activé, testez-le sur téléphone.
 
+## Placer des Layouts dans un Slider
+
+1. Ajoutez un **Slider**. Dans le **Navigator**, ajoutez un **Layout** sous le Slider pour chaque diapositive. Placez le contenu dans le Layout correspondant.
+2. Sélectionnez le Slider. Choisissez **Ordinateur** et affichez par exemple **3** diapositives. Choisissez **Mobile** et réglez ce nombre sur **1**. Pour **Tablette**, choisissez le nombre adapté à la largeur.
+3. Activez le balayage. Contrôlez l’ordre et la lisibilité des blocs dans l’aperçu du CMS et essayez de passer au bloc suivant d’un glissement de doigt sur un téléphone.
+
 ## Afficher une partie de la diapositive voisine
 
 Utilisez le pourcentage visible de la diapositive précédente ou suivante (**Previous/next slide visible (%)** en anglais). La plage va de **0 %** à **50 %**. À **0 %**, elle reste masquée. Testez avec plusieurs diapositives dans l’aperçu.
