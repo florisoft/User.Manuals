@@ -22,6 +22,8 @@
 
 Im **äußeren Layout** legen Sie fest, wie die verschachtelten Layouts zueinander angeordnet sind. Wählen Sie ein **verschachteltes Layout** aus, um seine Breite oder die Anordnung seines Inhalts zu ändern.
 
+**Tipp: Geben Sie Ihren Layouts aussagekräftige Namen.** Wählen Sie oben **Desktop**, wählen Sie das Layout aus und öffnen Sie die Registerkarte mit dem Zahnradsymbol. Tragen Sie unter **Identifikationsname** etwa *Einführung* oder *Kollektionsfoto* ein. Der Name erscheint im **Navigator** neben der Komponente. So finden Sie das richtige verschachtelte Layout schneller.
+
 ## Zwischen Flexbox und Grid wählen
 
 Wählen Sie das äußere Layout im **Navigator** und öffnen Sie in seinen Einstellungen **Layout**. Wählen Sie unter **Layouttyp** das Spaltensymbol für **Flexbox** oder das Rastersymbol für **Raster**.

@@ -23,6 +23,8 @@ Crea la página de inicio de un catálogo con dos accesos al surtido y una cuadr
 | Segundo Layout anidado | **Image** | Con **Modificar imagen**, elige una foto de plantas en la sombra. Para seleccionar una foto de la biblioteca multimedia hacen falta permisos de administración del CMS. [Image](../components/media/image.md) |
 | Segundo Layout, debajo de la foto | **Button** | **Ver plantas de sombra**, con un enlace a tu categoría de plantas de sombra. |
 
+**Consejo:** pon nombres reconocibles a los dos Layouts anidados, por ejemplo *Plantas de sol* y *Plantas de sombra*. Usa **Nombre de identificación** en la pestaña con el icono de engranaje. Así encontrarás el bloque correcto al ajustar su anchura.
+
 ## 3. Ajustar la disposición a cada pantalla
 
 1. Elige la vista de escritorio arriba en el editor y selecciona el Layout exterior. Abre **Disposición**, elige **Flexbox** en **Tipo de disposición** y selecciona la dirección de fila en **Dirección flex**.

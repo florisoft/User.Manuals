@@ -23,6 +23,8 @@ Maak een assortimenthomepage met twee ingangen en een raster met uitgelichte pro
 | Tweede sub-Layout | **Image** | Kies via **Change image** een foto van planten op een schaduwrijke plek. Voor het kiezen uit de mediabibliotheek heb je CMS-beheerrechten nodig. [Image](../components/media/image.md) |
 | Tweede sub-Layout, onder de foto | **Button** | **Bekijk schaduwplanten**, met je categoriepagina voor schaduwplanten als bestemming. |
 
+**Tip:** geef de twee sub-Layouts een herkenbare naam, bijvoorbeeld *Planten voor zon* en *Planten voor schaduw*. Gebruik **Identificatie naam** op het tabblad met het tandwiel. Zo kies je straks bij het instellen van de kolombreedte makkelijk het juiste blok.
+
 ## 3. Stel de indeling in per schermformaat
 
 1. Kies **Desktop** bovenaan de editor en selecteer de buitenste Layout. Open **Indeling**, stel **Indelingstype** in op **Flexbox** en kies bij **Flexrichting** de rijrichting.

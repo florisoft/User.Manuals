@@ -23,6 +23,8 @@ Créez une page de catalogue avec deux accès à l’assortiment et une grille d
 | Second Layout imbriqué | **Image** | Avec **Changer l'image**, choisissez une photo de plantes à l’ombre. La sélection dans la médiathèque nécessite des droits d’administration du CMS. [Image](../components/media/image.md) |
 | Second Layout, sous la photo | **Button** | **Voir les plantes d’ombre**, avec un lien vers votre catégorie de plantes d’ombre. |
 
+**Astuce :** donnez aux deux Layouts imbriqués des noms faciles à reconnaître, par exemple *Plantes de soleil* et *Plantes d’ombre*. Utilisez **Nom d’identification** dans l’onglet avec l’icône d’engrenage. Vous retrouverez facilement le bon bloc en réglant sa largeur.
+
 ## 3. Adapter la disposition à chaque écran
 
 1. En haut de l’éditeur, choisissez l’affichage sur ordinateur et sélectionnez le Layout extérieur. Ouvrez **Disposition**, choisissez **Flexbox** dans **Type de disposition** et une disposition en ligne dans **Direction flex**.

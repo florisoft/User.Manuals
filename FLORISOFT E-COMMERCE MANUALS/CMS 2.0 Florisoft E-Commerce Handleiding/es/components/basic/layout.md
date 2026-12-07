@@ -22,6 +22,8 @@ Abre la página en el editor del CMS. En **Navigator**, a la derecha, pulsa el b
 
 Usa el **Layout exterior** para ajustar cómo se colocan entre sí los Layouts anidados. Selecciona un **Layout anidado** para ajustar su anchura o distribuir su contenido.
 
+**Consejo: pon nombres fáciles de reconocer a tus Layouts.** Elige **Escritorio** arriba, selecciona el Layout y abre la pestaña con el icono de engranaje. Escribe, por ejemplo, *Introducción* o *Foto de la colección* en **Nombre de identificación**. El nombre aparece junto al componente en **Navigator** y te ayuda a localizar rápidamente el Layout anidado que buscas.
+
 ## Elegir entre Flexbox y cuadrícula
 
 Selecciona el Layout exterior en **Navigator** y abre **Disposición**. En **Tipo de disposición**, elige el icono de columnas para **Flexbox** o el icono de cuadrícula para **Cuadrícula**.

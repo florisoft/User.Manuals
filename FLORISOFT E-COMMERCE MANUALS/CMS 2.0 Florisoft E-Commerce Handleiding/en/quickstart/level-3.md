@@ -23,6 +23,8 @@ Build a catalogue homepage with two ways into the range and a grid of featured p
 | Second nested Layout | **Image** | Use **Change image** to choose a photo of plants in a shady spot. Selecting a file from the media library requires CMS administrator access. [Image](../components/media/image.md) |
 | Second nested Layout, below the photo | **Button** | **Browse plants for shade**, linked to your category page for shade plants. |
 
+**Tip:** give the two nested Layouts descriptive names, such as *Plants for sun* and *Plants for shade*. Use **Identification name** on the tab with the gear icon. This makes it easier to select the right block when setting its width.
+
 ## 3. Set the layout for each screen size
 
 1. Choose **Desktop** at the top of the editor and select the outer Layout. Open **Layout**, set **Layout type** to **Flexbox**, and choose the row direction under **Flex direction**.

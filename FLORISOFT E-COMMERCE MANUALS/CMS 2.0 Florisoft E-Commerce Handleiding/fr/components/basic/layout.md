@@ -22,6 +22,8 @@ Ouvrez la page dans l’éditeur du CMS. Dans le **Navigator**, à droite, cliqu
 
 Utilisez le **Layout extérieur** pour disposer ensemble les Layouts imbriqués. Sélectionnez un **Layout imbriqué** pour régler sa largeur ou organiser son contenu.
 
+**Astuce : donnez à vos Layouts des noms faciles à reconnaître.** Choisissez **Ordinateur** en haut de l’éditeur, sélectionnez le Layout et ouvrez l’onglet avec l’icône d’engrenage. Saisissez par exemple *Introduction* ou *Photo de la collection* dans **Nom d’identification**. Le nom apparaît à côté du composant dans le **Navigator**, ce qui facilite le repérage des Layouts imbriqués.
+
 ## Choisir entre Flexbox et la grille
 
 Sélectionnez le Layout extérieur dans le **Navigator** et ouvrez **Disposition**. Dans **Type de disposition**, choisissez l’icône des colonnes pour **Flexbox** ou l’icône en quadrillage pour **Grille**.

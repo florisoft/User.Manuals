@@ -23,6 +23,8 @@ Erstellen Sie eine Katalog-Startseite mit zwei Einstiegen ins Sortiment und eine
 | Zweites verschachteltes Layout | **Image** | Wählen Sie über **Bild ändern** ein Foto mit Pflanzen an einem schattigen Standort. Für die Auswahl aus der Mediathek sind CMS-Administratorrechte erforderlich. [Image](../components/media/image.md) |
 | Zweites Layout, unter dem Foto | **Button** | **Schattenpflanzen entdecken**, verlinkt auf die passende Kategorieseite. |
 
+**Tipp:** Geben Sie den beiden verschachtelten Layouts aussagekräftige Namen, etwa *Pflanzen für sonnige Plätze* und *Schattenpflanzen*. Nutzen Sie **Identifikationsname** auf der Registerkarte mit dem Zahnradsymbol. So finden Sie beim Einstellen der Breite den richtigen Block.
+
 ## 3. Layout für die Bildschirmgrößen einstellen
 
 1. Wählen Sie oben im Editor **Desktop** und dann das äußere Layout. Öffnen Sie **Layout**, stellen Sie **Layouttyp** auf **Flexbox** und wählen Sie unter **Flex-Richtung** die Zeilenrichtung.

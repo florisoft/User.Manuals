@@ -24,6 +24,8 @@ The **Layout** tile in the component picker. Click **+** in the lower right to a
 
 Use the **outer Layout** to set how the nested Layouts are arranged together. Select a **nested Layout** to set its width or arrange the content inside it.
 
+**Tip: give your Layouts descriptive names.** Choose **Desktop** at the top, select the Layout, and open the tab with the gear icon. Enter a name such as *Introduction* or *Collection photo* under **Identification name**. The name appears beside the component in **Navigator**, making it easier to find the right nested Layout.
+
 ## Choose between Flexbox and Grid
 
 Select the outer Layout in **Navigator** and open **Layout** in its settings. Under **Layout type**, use the columns icon for **Flexbox** or the grid icon for **Grid**.

@@ -24,6 +24,8 @@ De tegel **Layout** in de Engelse componentkiezer. Klik rechtsonder op de **+** 
 
 Met de **buitenste Layout** stel je in hoe de sub-Layouts ten opzichte van elkaar staan. Selecteer een **sub-Layout** om de breedte van dat blok of de indeling van de inhoud erin te wijzigen.
 
+**Tip: geef je Layouts een herkenbare naam.** Kies bovenin **Desktop**, selecteer de Layout en open het tabblad met het tandwiel. Vul bij **Identificatie naam** bijvoorbeeld *Introductie* of *Collectiefoto* in. De naam verschijnt in de **Navigator** naast het onderdeel. Zo vind je tussen meerdere sub-Layouts snel het juiste blok terug.
+
 ## Kiezen tussen Flexbox en Grid
 
 Selecteer de buitenste Layout in de **Navigator** en open **Indeling** (**Layout** in de Engelse editor). Bij **Indelingstype** (**Layout type**) kies je **Flexbox** met het kolommenpictogram of **Grid** met het rasterpictogram.
