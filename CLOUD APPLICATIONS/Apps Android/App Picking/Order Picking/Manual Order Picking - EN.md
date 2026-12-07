@@ -212,6 +212,8 @@ During **Deliver and print via PDA**, Florisoft normally prints the packing list
 
 Each product line shows the information the picker needs to recognise the correct product and location. The default line includes the product image, description, location, customer, order number, quantity, parcel characteristics, parcel suffix, unique carrier and any instructions.
 
+When a parcel word is available, the pick line shows it below the product description as an additional identifier. The product description remains visible. Use `StockItemWordReferenceKind` to configure how the parcel word is found.
+
 The `LocationDisplayType` policy determines which location information is shown:
 
 - `LocationCode` shows the location code and is the default;

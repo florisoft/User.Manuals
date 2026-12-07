@@ -212,6 +212,8 @@ Bij **Uitleveren en printen via PDA** print Florisoft standaard de paklijst en p
 
 Iedere artikelregel toont de informatie waarmee de picker het juiste product en de juiste locatie herkent. De standaardregel bevat onder andere productfoto, omschrijving, locatie, klant, ordernummer, hoeveelheid, partijkenmerken, partijsuffix, unieke drager en eventuele instructies.
 
+Als voor de partij een woord beschikbaar is, toont de pickregel dit als extra herkenning onder de productomschrijving. De productomschrijving blijft zichtbaar. Met `StockItemWordReferenceKind` stelt u in hoe het partijwoord wordt opgezocht.
+
 De policy `LocationDisplayType` bepaalt welke locatie-informatie wordt getoond:
 
 - `LocationCode` toont de locatiecode en is de standaard;
