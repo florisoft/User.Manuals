@@ -4,6 +4,8 @@
 
 **Layout** is het basisblok waarmee je een pagina opbouwt. Je gebruikt het om onderdelen te groeperen, zoals een afbeelding naast tekst, of om een hele sectie een gezamenlijke achtergrond te geven. Je kunt ook meerdere Layouts in één Layout plaatsen. Zo verdeel je een sectie in blokken die elk hun eigen inhoud, breedte en indeling hebben.
 
+**Tip: snel een pagina opzetten?** Gebruik onderdelen uit [Aan de slag](../get-started/README.md) en plaats ze in de Navigator direct onder de pagina. Met **Header**, **Paragraph** en **StockTiles** maak je een eenvoudige homepage zonder Layout. [Volg snelstartniveau 1](../../quickstart/level-1.md).
+
 ## Waar vind je dit onderdeel?
 
 Open de pagina in de CMS-editor. Klik in de **Navigator** rechts op **Component toevoegen** naast de pagina of groep. Zoek op **Layout**. Zie [Onderdelen toevoegen en ordenen](../../editor/manage-components.md) als je die bediening nog niet kent.

@@ -4,6 +4,8 @@
 
 Erstellen Sie eine einfache Startseite für eine Gärtnerei. Besucher erfahren in einem Satz, was Sie anbauen, und sehen den verfügbaren Bestand als Kacheln. Verwenden Sie einen Webshop, in dem bereits Ware verfügbar ist.
 
+**Tipp:** Für diese Startseite brauchen Sie kein Layout. Wählen Sie die Komponenten aus [Erste Schritte](../components/get-started/README.md) und fügen Sie sie direkt unter der Seite hinzu. In der Vorschau stehen sie in der Reihenfolge des Navigators untereinander.
+
 ## 1. Seite anlegen
 
 1. Öffnen Sie unter **Content management (CMS)** den Bereich **Seiten** und klicken Sie oberhalb der Seitenliste auf **+**.

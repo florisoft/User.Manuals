@@ -4,6 +4,8 @@
 
 Maak een eenvoudige kwekerijhomepage. Bezoekers lezen in één zin wat je kweekt en zien meteen je beschikbare aanbod als voorraadtegels. Gebruik hiervoor een webshop waarin al voorraad beschikbaar is.
 
+**Tip:** voor deze homepage heb je geen Layout nodig. De onderdelen komen uit [Aan de slag](../components/get-started/README.md). Voeg ze direct onder de pagina toe. In de preview staan ze onder elkaar in de volgorde van de Navigator.
+
 ## 1. Maak de pagina aan
 
 1. Ga via **Content management (CMS)** naar **Pagina’s** en klik bovenaan op **+**.

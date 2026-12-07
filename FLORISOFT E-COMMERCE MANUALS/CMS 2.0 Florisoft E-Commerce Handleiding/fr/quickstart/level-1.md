@@ -4,6 +4,8 @@
 
 Créez une page d’accueil simple pour une pépinière. Les visiteurs découvrent en une phrase ce que vous cultivez et voient le stock disponible sous forme de vignettes. Utilisez une boutique qui dispose déjà de stock.
 
+**Astuce :** cette page d’accueil peut être créée sans Layout. Ajoutez les composants de [Premiers pas](../components/get-started/README.md) directement sous la page. Dans l’aperçu, ils apparaissent les uns sous les autres, dans l’ordre du Navigator.
+
 ## 1. Créer la page
 
 1. Dans le menu de gestion de contenu du CMS, ouvrez **Des pages** et cliquez sur **+** au-dessus de la liste.

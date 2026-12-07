@@ -4,6 +4,8 @@
 
 Build a simple grower’s homepage. Visitors can read what you grow in one sentence and see what’s available as stock tiles. Use a shop that already has stock available.
 
+**Tip:** you can build this homepage without a Layout. Choose the components from [Get Started](../components/get-started/README.md) and add them directly under the page. In the preview, they appear in the order shown in Navigator.
+
 ## 1. Create the page
 
 1. Under **Content management (CMS)**, open **Pages** and click **+** above the page list.

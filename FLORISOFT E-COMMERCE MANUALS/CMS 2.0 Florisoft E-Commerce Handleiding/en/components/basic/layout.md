@@ -4,6 +4,8 @@
 
 **Layout** is the building block you use to structure a page. Use it to group components, such as an image beside text, or give an entire section a shared background. You can also place several Layouts inside another Layout. Each block can then have its own content, width, and arrangement.
 
+**Tip: want to set up a page quickly?** Choose components from [Get Started](../get-started/README.md) and add them directly under the page in Navigator. Use **Header**, **Paragraph**, and **StockTiles** to build a simple homepage without a Layout. [Follow the level 1 quickstart](../../quickstart/level-1.md).
+
 ## Where to find this component
 
 Open the page in the CMS editor. In **Navigator** on the right, click the add-component button beside the page or group. Search for **Layout**. See [Add and arrange components](../../editor/manage-components.md) if you need help finding the controls.

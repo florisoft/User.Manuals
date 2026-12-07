@@ -4,6 +4,8 @@
 
 **Layout** sirve para estructurar una página. Agrupa componentes, como una imagen junto a un texto, o aplica un fondo común a toda una sección. Puedes colocar varios Layouts dentro de otro. Cada bloque puede tener su propio contenido, anchura y disposición.
 
+**Consejo: ¿quieres crear una página rápidamente?** Elige componentes de [Primeros pasos](../get-started/README.md) y añádelos directamente debajo de la página en Navigator. Con **Header**, **Paragraph** y **StockTiles** puedes crear una página de inicio sencilla sin Layout. [Sigue la guía de nivel 1](../../quickstart/level-1.md).
+
 ## Buscar el componente
 
 Abre la página en el editor del CMS. En **Navigator**, a la derecha, pulsa el botón para añadir un componente junto a la página o al grupo. Busca **Layout** y pulsa **+** en la esquina inferior derecha de su tarjeta. [Añadir y ordenar componentes](../../editor/manage-components.md)

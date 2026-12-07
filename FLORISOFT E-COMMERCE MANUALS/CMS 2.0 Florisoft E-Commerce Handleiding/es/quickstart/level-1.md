@@ -4,6 +4,8 @@
 
 Crea una página de inicio sencilla para un vivero. Los visitantes leen en una frase qué cultivas y ven las existencias en tarjetas. Utiliza una tienda que ya tenga stock.
 
+**Consejo:** puedes crear esta página de inicio sin Layout. Añade los componentes de [Primeros pasos](../components/get-started/README.md) directamente debajo de la página. En la vista previa aparecen uno debajo del otro, en el orden de Navigator.
+
 ## 1. Crear la página
 
 1. En el menú de gestión de contenidos del CMS, abre **Páginas** y pulsa **+** encima de la lista.

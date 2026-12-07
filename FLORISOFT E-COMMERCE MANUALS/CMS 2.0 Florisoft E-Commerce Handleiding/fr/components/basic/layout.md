@@ -4,6 +4,8 @@
 
 **Layout** structure une page. Regroupez des composants, par exemple une image à côté d’un texte, ou appliquez un arrière-plan commun à toute une section. Vous pouvez imbriquer plusieurs Layouts dans un autre Layout. Chaque bloc peut alors avoir son propre contenu, sa largeur et sa disposition.
 
+**Astuce : vous voulez créer une page rapidement ?** Choisissez des composants dans [Premiers pas](../get-started/README.md) et ajoutez-les directement sous la page dans le Navigator. Avec **Header**, **Paragraph** et **StockTiles**, vous pouvez créer une page d’accueil simple sans Layout. [Suivre le guide de niveau 1](../../quickstart/level-1.md).
+
 ## Trouver le composant
 
 Ouvrez la page dans l’éditeur du CMS. Dans le **Navigator**, à droite, cliquez sur le bouton d’ajout de composant à côté de la page ou du groupe. Recherchez **Layout** et cliquez sur **+** en bas à droite de sa vignette. [Ajouter et organiser des composants](../../editor/manage-components.md)

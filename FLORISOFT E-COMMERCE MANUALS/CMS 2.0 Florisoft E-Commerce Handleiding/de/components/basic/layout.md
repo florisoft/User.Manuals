@@ -4,6 +4,8 @@
 
 **Layout** ist der Baustein für den Seitenaufbau. Gruppieren Sie damit Komponenten, etwa ein Bild neben einem Text, oder geben Sie einem ganzen Abschnitt einen gemeinsamen Hintergrund. In einem Layout können Sie mehrere weitere Layouts unterbringen. Jeder Block kann dann eigene Inhalte, eine eigene Breite und eine eigene Anordnung haben.
 
+**Tipp: Möchten Sie schnell eine Seite erstellen?** Wählen Sie Komponenten aus [Erste Schritte](../get-started/README.md) und fügen Sie sie im Navigator direkt unter der Seite hinzu. Mit **Header**, **Paragraph** und **StockTiles** erstellen Sie eine einfache Startseite ohne Layout. [Zum Schnellstart für Stufe 1](../../quickstart/level-1.md).
+
 ## Komponente finden
 
 Öffnen Sie die Seite im CMS-Editor. Klicken Sie rechts im **Navigator** auf die Schaltfläche zum Hinzufügen einer Komponente neben der Seite oder Gruppe. Suchen Sie **Layout** und klicken Sie unten rechts auf der Kachel auf **+**. [Komponenten hinzufügen und anordnen](../../editor/manage-components.md)
