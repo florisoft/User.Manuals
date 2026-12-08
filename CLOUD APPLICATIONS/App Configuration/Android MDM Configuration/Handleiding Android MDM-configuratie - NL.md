@@ -42,6 +42,8 @@ Een configuratieprofiel geldt alleen voor de geselecteerde app. Wilt u meerdere 
 
 Uw MDM kan apparaatvariabelen ondersteunen. U kunt bijvoorbeeld een apparaatnaam als gebruikers-ID laten invullen. Gebruik daarvoor de variabelenotatie van uw eigen MDM en controleer het resultaat op een testapparaat.
 
+Wilt u voorkomen dat de centraal ingestelde gebruikers-ID in het aanmeldscherm wordt gewijzigd? Vul dan een `Userid` in en schakel in het MDM-profiel **Lock managed User ID** (`florisoft.lock_managed_user_id`) in. Synchroniseer het apparaat en open de app opnieuw. Controleer op het apparaat of de gebruikers-ID is ingevuld en niet kan worden gewijzigd.
+
 Gebruik voor `ReleaseChannel` normaal `latest`. Gebruik `update` alleen wanneer Florisoft u vraagt een update- of testversie te gebruiken.
 
 > Een wachtwoord kan niet via Managed App Configuration worden meegegeven. Managed App Configuration is bedoeld voor deze basisinstellingen; gebruikers loggen daarna volgens het normale Florisoft-proces in.
@@ -59,7 +61,7 @@ Wanneer een waarde niet is overgenomen, controleer dan of het profiel aan het ap
 
 ## Belangrijke beperking
 
-De via MDM aangeleverde `Userid` wordt als appinstelling ingevuld, maar is nog niet in alle versies tegen handmatig wijzigen beschermd. Gebruik deze instelling daarom niet als beveiligingsmaatregel of als harde garantie dat een gebruiker niet kan wisselen van gebruikers-ID. De ondersteuning om het veld bij een centraal aangeleverde waarde alleen-lezen te maken is nog in ontwikkeling.
+Een via MDM aangeleverde `Userid` is alleen tegen handmatig wijzigen beschermd als de appversie deze optie ondersteunt, een gebruikers-ID is ingesteld en **Lock managed User ID** is ingeschakeld. Controleer dit op het apparaat en gebruik deze instelling niet als zelfstandige beveiligingsmaatregel.
 
 Managed App Configuration wordt ondersteund door alle Florisoft Android-apps. Maak bij gebruik van meerdere apps altijd een afzonderlijk profiel per app.
 

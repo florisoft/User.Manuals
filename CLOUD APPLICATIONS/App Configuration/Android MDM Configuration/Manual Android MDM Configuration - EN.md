@@ -42,6 +42,8 @@ A configuration profile applies only to the selected app. If you want to manage 
 
 Your MDM may support device variables. For example, you can populate the user ID from the device name. Use the variable syntax of your own MDM and verify the result on a test device.
 
+To prevent changes to the centrally configured user ID on the sign-in screen, provide a `Userid` and enable **Lock managed User ID** (`florisoft.lock_managed_user_id`) in the MDM profile. Synchronize the device and reopen the app. Check on the device that the user ID is populated and cannot be changed.
+
 Normally use `latest` for `ReleaseChannel`. Use `update` only when Florisoft asks you to use an update or test version.
 
 > A password cannot be provided through Managed App Configuration. Managed App Configuration is intended for these basic settings; users then sign in through the normal Florisoft process.
@@ -59,7 +61,7 @@ If a value has not been applied, verify that the profile is assigned to the devi
 
 ## Important limitation
 
-The `Userid` supplied through MDM is populated as an app setting, but is not yet protected against manual changes in every version. Do not use this setting as a security measure or as a hard guarantee that a user cannot switch user IDs. Support for making the field read-only when a central value is supplied is still in development.
+The `Userid` supplied through MDM is only protected against manual changes if the app version supports this option, a user ID is configured, and **Lock managed User ID** is enabled. Verify this on the device and do not use this setting as a standalone security measure.
 
 Managed App Configuration is supported by all Florisoft Android apps. When you use multiple apps, always create a separate profile for each app.
 
