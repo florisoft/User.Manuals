@@ -1,12 +1,24 @@
-# Consulter le thème
+# Consulter et modifier un thème
 
 [Sommaire](README.md) · [Nederlands](../../nl/settings/theme-editor.md) · [English](../../en/settings/theme-editor.md) · [Deutsch](../../de/settings/theme-editor.md) · [Español](../../es/settings/theme-editor.md)
 
-Un thème définit l’apparence commune de la boutique. Une modification peut avoir des effets sur plusieurs pages à la fois.
+Un thème définit l’apparence commune de la boutique, notamment les couleurs de votre identité visuelle. Modifier une couleur du thème peut avoir un effet sur des boutons et des composants de plusieurs pages.
 
-1. Ouvrez la boutique ou l’aperçu du CMS. Si le bouton de l’éditeur de thème est disponible, utilisez-le pour accéder aux réglages.
-2. Repérez le thème actif. Ouvrez les paramètres de couleur ou de style que vous souhaitez examiner.
-3. Après une modification autorisée, vérifiez la lisibilité et la cohérence de plusieurs pages.
+## Ouvrir l’éditeur de thème
+
+1. Ouvrez la boutique ou l’aperçu du CMS et lancez l’éditeur de thème avec l’icône de palette.
+2. Vérifiez le thème sélectionné, puis choisissez celui que vous souhaitez modifier.
+3. Ouvrez la section des couleurs pour trouver les couleurs principale, secondaire et tertiaire.
+
+## Modifier une couleur du thème
+
+1. Changez une couleur, par exemple la couleur principale. Utilisez le sélecteur ou saisissez le code hexadécimal de votre charte graphique.
+2. Ouvrez l’aperçu du thème et vérifiez que les textes, liens et boutons restent lisibles sur plusieurs pages, y compris sur mobile.
+3. Enregistrez lorsque vous souhaitez conserver les changements du thème sélectionné. Ouvrez ensuite quelques pages qui utilisent ce thème dans la boutique.
+
+Dans le sélecteur de couleurs d’un composant, vous pouvez lui attribuer une couleur du thème. Le composant reprend alors les changements apportés à cette couleur. [Mettre en forme un composant](../editor/component-styling.md)
+
+Utilisez l’option de thème par défaut pour choisir le thème que la boutique utilise par défaut.
 
 ## Définir le thème par défaut
 

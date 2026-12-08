@@ -4,7 +4,7 @@
 
 Passen Sie im CMS Einstellungen für mehrere Seiten oder den gesamten Webshop an, etwa Templates, Fußzeilen und Weiterleitungen.
 
-- [Das Theme ansehen](theme-editor.md)
+- [Ein Theme ansehen und bearbeiten](theme-editor.md)
 - [Links und Weiterleitungen verwalten](links-redirects.md)
 - [Templates verwenden und die Fußzeile bearbeiten](templates-footer.md)
 - [Gemeinsame Stile und Farbgruppen](shared-appearance.md)

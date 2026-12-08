@@ -4,7 +4,7 @@
 
 Réglez dans le CMS les paramètres de plusieurs pages ou de toute la boutique, notamment les modèles, les pieds de page et les redirections.
 
-- [Consulter le thème](theme-editor.md)
+- [Consulter et modifier un thème](theme-editor.md)
 - [Gérer les liens et les redirections](links-redirects.md)
 - [Utiliser les modèles et modifier le pied de page](templates-footer.md)
 - [Styles partagés et groupes de couleurs](shared-appearance.md)

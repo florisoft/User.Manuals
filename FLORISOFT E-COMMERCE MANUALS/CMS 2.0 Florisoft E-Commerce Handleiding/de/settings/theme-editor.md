@@ -1,12 +1,24 @@
-# Das Theme ansehen
+# Ein Theme ansehen und bearbeiten
 
 [Übersicht](README.md) · [Nederlands](../../nl/settings/theme-editor.md) · [English](../../en/settings/theme-editor.md) · [Français](../../fr/settings/theme-editor.md) · [Español](../../es/settings/theme-editor.md)
 
-Ein Theme legt gemeinsame Gestaltungseinstellungen für den Webshop fest. Eine Änderung am Theme kann mehrere Seiten gleichzeitig betreffen.
+Ein Theme bestimmt das gemeinsame Erscheinungsbild des Webshops, etwa die Farben Ihres Unternehmens. Eine Änderung an einer Theme-Farbe kann sich auf Schaltflächen und Komponenten auf mehreren Seiten auswirken.
 
-1. Öffnen Sie den Webshop oder die CMS-Vorschau. Öffnen Sie über die entsprechende Schaltfläche den Theme-Editor, sofern verfügbar. Dort finden Sie die Theme-Einstellungen.
-2. Prüfen Sie, welches Theme aktiv ist. Öffnen Sie die Farb- oder Stileinstellungen, die Sie prüfen möchten.
-3. Prüfen Sie nach einer freigegebenen Änderung mehrere Seiten auf Lesbarkeit und einheitliche Darstellung.
+## Den Theme-Editor öffnen
+
+1. Öffnen Sie den Webshop oder die CMS-Vorschau und öffnen Sie den Theme-Editor über das Palettensymbol.
+2. Prüfen Sie, welches Theme ausgewählt ist. Wählen Sie anschließend das Theme aus, das Sie bearbeiten möchten.
+3. Öffnen Sie den Farbbereich. Dort finden Sie die Primärfarbe, die Sekundärfarbe und die dritte Theme-Farbe.
+
+## Eine Theme-Farbe ändern
+
+1. Ändern Sie eine Farbe, etwa die Primärfarbe. Verwenden Sie die Farbauswahl oder geben Sie den Hex-Code Ihrer Hausfarbe ein.
+2. Öffnen Sie die Theme-Vorschau und prüfen Sie auf mehreren Seiten, ob Texte, Links und Schaltflächen auch auf dem Smartphone gut lesbar bleiben.
+3. Speichern Sie, wenn Sie die Änderungen für das ausgewählte Theme übernehmen möchten. Öffnen Sie danach im Webshop einige Seiten, die dieses Theme verwenden.
+
+In der Farbauswahl einer Komponente können Sie ihr eine Theme-Farbe zuweisen. Ändern Sie die Farbe später im Theme, übernimmt die Komponente die Änderung. [Eine Komponente gestalten](../editor/component-styling.md)
+
+Über die Einstellung für das Standard-Theme legen Sie fest, welches Theme der Webshop standardmäßig verwendet.
 
 ## Das Standard-Theme festlegen
 

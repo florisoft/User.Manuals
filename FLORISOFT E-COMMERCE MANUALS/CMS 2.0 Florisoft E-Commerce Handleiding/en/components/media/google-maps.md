@@ -14,9 +14,10 @@ The **Google Maps** tile in the component picker. Click **+** in the lower right
 
 ## How to use it
 
-1. Open the location in Google Maps and copy the link for embedding the map.
-2. Paste the link into the component’s map setting.
-3. Use the page preview to check that the map loads and shows the correct location.
+1. Open the location in Google Maps and choose **Share → Embed a map**.
+2. Copy the full HTML code starting with `<iframe`, or copy just the `src` address starting with `https://www.google.com/maps/embed`.
+3. Select **Google Maps** in Navigator and paste the code or address into **Google Maps embed link**. If you copied the regular share link, use the embed address from step 2.
+4. If Google Maps is directly in a container, choose its width under **Size**. In the CMS preview, check that the map loads, shows the right location, and fits on mobile.
 
 ## Example
 

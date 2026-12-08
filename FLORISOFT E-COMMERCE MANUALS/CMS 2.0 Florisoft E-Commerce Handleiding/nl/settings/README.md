@@ -4,7 +4,7 @@
 
 Pas in het CMS instellingen aan voor meerdere pagina’s of de hele webshop, zoals Templates, voetteksten en doorverwijzingen.
 
-- [Het thema bekijken](theme-editor.md)
+- [Een thema bekijken en aanpassen](theme-editor.md)
 - [Links en doorverwijzingen beheren](links-redirects.md)
 - [Templates en de voettekst gebruiken](templates-footer.md)
 - [Gedeelde opmaak en kleurgroepen](shared-appearance.md)

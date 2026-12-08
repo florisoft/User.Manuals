@@ -12,9 +12,10 @@ Ouvrez la page dans l’éditeur du CMS. Dans le **Navigator**, à droite, cliqu
 
 ## Intégrer la carte
 
-1. Ouvrez le lieu dans Google Maps et copiez le lien d’intégration de la carte.
-2. Collez le lien dans le réglage de carte du composant.
-3. Vérifiez dans l’aperçu que la carte se charge et affiche le bon emplacement.
+1. Ouvrez le lieu dans Google Maps, puis choisissez **Partager → Intégrer une carte**.
+2. Copiez le code HTML complet qui commence par `<iframe`, ou uniquement l’adresse `src` qui commence par `https://www.google.com/maps/embed`.
+3. Sélectionnez **Google Maps** dans le Navigator et collez le code ou l’adresse dans **Lien d'intégration Google Maps**. Si vous avez copié le lien de partage, utilisez plutôt l’adresse d’intégration de l’étape 2.
+4. Lorsque Google Maps se trouve directement dans un conteneur, choisissez sa largeur avec **Format**. Dans l’aperçu du CMS, vérifiez que la carte se charge, montre le bon emplacement et s’affiche correctement sur mobile.
 
 ## Exemple
 

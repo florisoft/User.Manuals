@@ -1,12 +1,24 @@
-# Het thema bekijken
+# Een thema bekijken en aanpassen
 
 [Overzicht](README.md) · [English](../../en/settings/theme-editor.md) · [Deutsch](../../de/settings/theme-editor.md) · [Français](../../fr/settings/theme-editor.md) · [Español](../../es/settings/theme-editor.md)
 
-Een thema bepaalt gedeelde onderdelen van het uiterlijk van de webshop. Een themawijziging kan op meerdere pagina’s tegelijk zichtbaar worden.
+Een thema bepaalt gedeelde onderdelen van de webshop, zoals de huisstijlkleuren. Als een knop of onderdeel een themakleur gebruikt, kan een wijziging op meerdere pagina’s zichtbaar worden.
 
-1. Open de webshop of de CMS-preview. Kies **Thema-editor openen** als die knop beschikbaar is. De thema-instellingen staan in de thema-editor.
-2. Bekijk welk thema actief is. Open de beschikbare kleur- en opmaakinstellingen die je wilt beoordelen.
-3. Controleer na een toegestane aanpassing meerdere pagina’s op leesbaarheid en herkenbaarheid.
+## Het thema openen
+
+1. Open je webshop of de CMS-preview en kies **Thema-editor openen** (het paletpictogram).
+2. Controleer bij **Thema selecteren** welk thema je bekijkt. Kies het thema dat je wilt aanpassen.
+3. Open **Kleuren**. Hier vind je **Primaire Kleur**, **Secundaire Kleur** en **Tertiaire Kleur**.
+
+## Een themakleur aanpassen
+
+1. Verander één kleur, bijvoorbeeld **Primaire Kleur**. Gebruik de kleurkiezer of vul de hexcode uit je huisstijl in.
+2. Kies **Preview bekijken**. Bekijk een paar pagina’s en controleer of tekst, links en knoppen goed leesbaar blijven, ook op mobiel.
+3. Klik op **Opslaan** als je de wijzigingen aan het geselecteerde thema wilt bewaren. Bekijk daarna in de webshop hoe het opgeslagen thema eruitziet op pagina’s die het gebruiken.
+
+Je kunt een onderdeel aan een themakleur koppelen via de kleurkiezer van het onderdeel. Zo volgt het onderdeel deze kleur als je die later in het thema wijzigt. [De opmaak van een onderdeel aanpassen](../editor/component-styling.md)
+
+Met **Instellen als standaard** bepaal je welk thema de webshop standaard gebruikt.
 
 ## Het standaardthema instellen
 

@@ -12,9 +12,10 @@ Abre la página en el editor del CMS. En **Navigator**, a la derecha, pulsa el b
 
 ## Insertar el mapa
 
-1. Abre la ubicación en Google Maps y copia su enlace de inserción.
-2. Pega el enlace en el ajuste del mapa del componente.
-3. Comprueba en la vista previa que el mapa se carga y señala la ubicación correcta.
+1. Abre la ubicación en Google Maps y elige **Compartir → Insertar un mapa**.
+2. Copia el código HTML completo que empieza por `<iframe`, o solo la dirección de `src` que empieza por `https://www.google.com/maps/embed`.
+3. Selecciona **Google Maps** en Navigator y pega el código o la dirección en **Enlace de inserción de Google Maps**. Si has copiado el enlace normal para compartir, usa la dirección de inserción del paso 2.
+4. Si Google Maps está directamente en un contenedor, elige la anchura en **Tamaño**. Comprueba en la vista previa del CMS que el mapa se carga, señala la ubicación correcta y cabe en el móvil.
 
 ## Ejemplo
 

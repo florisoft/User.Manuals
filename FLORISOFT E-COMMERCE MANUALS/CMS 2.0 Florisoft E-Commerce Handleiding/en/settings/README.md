@@ -4,7 +4,7 @@
 
 Use the CMS to adjust settings for several pages or the entire storefront, such as templates, footers, and redirects.
 
-- [View the theme](theme-editor.md)
+- [View and edit a theme](theme-editor.md)
 - [Manage links and redirects](links-redirects.md)
 - [Use templates and edit the footer](templates-footer.md)
 - [Shared styles and color groups](shared-appearance.md)

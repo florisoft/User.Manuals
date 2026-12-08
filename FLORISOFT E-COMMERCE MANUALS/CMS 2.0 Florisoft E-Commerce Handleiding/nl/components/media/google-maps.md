@@ -14,9 +14,10 @@ De tegel **Google Maps** in de Engelse componentkiezer. Klik rechtsonder op de *
 
 ## Zo gebruik je het onderdeel
 
-1. Open de gewenste locatie in Google Maps en kopieer de link voor het insluiten van de kaart.
-2. Plak die link in de kaartinstelling van het component.
-3. Controleer in het paginavoorbeeld of de kaart laadt en de juiste locatie toont.
+1. Open de gewenste locatie in Google Maps en kies **Delen → Kaart insluiten**.
+2. Kopieer de volledige HTML-code die met `<iframe` begint, of kopieer alleen de URL uit `src` die met `https://www.google.com/maps/embed` begint.
+3. Selecteer **Google Maps** in de Navigator en plak de code of URL bij **Google Maps embed-link**. Gebruik de insluitlink uit deze stap als je eerder de gewone deellink hebt gekopieerd.
+4. Staat Google Maps rechtstreeks in een container, dan kun je bij **Formaat** de breedte kiezen. Controleer in de CMS-preview of de kaart laadt, de juiste locatie toont en ook op mobiel past.
 
 ## Voorbeeld
 

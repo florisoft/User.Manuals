@@ -1,12 +1,24 @@
-# Consultar el tema
+# Consultar y editar un tema
 
 [Índice](README.md) · [Nederlands](../../nl/settings/theme-editor.md) · [English](../../en/settings/theme-editor.md) · [Deutsch](../../de/settings/theme-editor.md) · [Français](../../fr/settings/theme-editor.md)
 
-Un tema define aspectos comunes del aspecto de la tienda. Cambiarlo puede afectar a varias páginas a la vez.
+Un tema define el aspecto común de la tienda, incluidos los colores de tu marca. Cambiar un color del tema puede afectar a botones y componentes de varias páginas.
 
-1. Abre la tienda o la vista previa del CMS. Si está disponible, utiliza el botón del editor de temas para acceder a sus ajustes.
-2. Comprueba qué tema está activo. Abre los ajustes de colores o de estilo que quieras revisar.
-3. Después de un cambio autorizado, revisa varias páginas para comprobar que siguen siendo legibles y coherentes.
+## Abrir el editor de temas
+
+1. Abre la tienda o la vista previa del CMS y usa el icono de paleta para abrir el editor de temas.
+2. Comprueba qué tema está seleccionado y elige el que quieres editar.
+3. Abre la sección de colores para localizar los colores principal, secundario y terciario.
+
+## Cambiar un color del tema
+
+1. Cambia un color, por ejemplo el principal. Usa el selector de color o introduce el código hexadecimal de tu paleta de marca.
+2. Abre la vista previa del tema. Revisa varias páginas y comprueba que los textos, enlaces y botones se siguen leyendo bien, también en móvil.
+3. Guarda los cambios cuando quieras aplicarlos al tema seleccionado. Después, abre en la tienda algunas páginas que usen ese tema para ver el resultado guardado.
+
+En el selector de color de un componente puedes asignarle un color del tema. El componente se actualiza cuando cambias ese color en el tema. [Dar estilo a un componente](../editor/component-styling.md)
+
+Usa la opción para establecer el tema predeterminado si quieres cambiar el tema que utiliza la tienda por defecto.
 
 ## Establecer el tema predeterminado
 
