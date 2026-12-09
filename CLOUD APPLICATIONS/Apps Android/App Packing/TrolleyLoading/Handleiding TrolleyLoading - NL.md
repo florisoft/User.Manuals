@@ -249,13 +249,18 @@ De opties staan onder `Apps → Logistics → Packing → TrolleyLoading → Ord
 | Optie | Welke orders worden samen verwerkt? |
 | --- | --- |
 | **Ordernummer** | Orders van dezelfde klant of hub met hetzelfde ordernummer. Dit is de bestaande werkwijze. |
+| **Subklant binnen hoofdklant** | Orderregels per hoofdklant en ordernummer, gegroepeerd per subklant of gezamenlijke subklanthub. |
 | **Volledig op klant en/of hub** | Alle geselecteerde orders van dezelfde klant of hub, ongeacht ordernummer of datum. |
 | **Groepeer op orderdatum** | Orders van dezelfde klant of hub met dezelfde orderdatum. |
 | **Groepeer op vertrekdatum** | Orders van dezelfde klant of hub met dezelfde vertrekdatum. |
 | **Groepeer op leverdatum** | Orders van dezelfde klant of hub met dezelfde leverdatum. |
 | **Groepeer op besteldatum** | Orders van dezelfde klant of hub met dezelfde besteldatum. |
 
-Voor **alle** opties bepaalt `EnableHubGrouping` of de groepering op de klant of de hub is gebaseerd. Staat deze policy uit, dan blijven verschillende klanten gescheiden. Staat deze aan, dan worden orders van klanten binnen dezelfde ingerichte hub volgens de gekozen optie gegroepeerd.
+Voor de overige opties bepaalt `EnableHubGrouping` of de groepering op de klant of de hub is gebaseerd. Staat deze policy uit, dan blijven verschillende klanten gescheiden. Staat deze aan, dan worden orders van klanten binnen dezelfde ingerichte hub volgens de gekozen optie gegroepeerd.
+
+Bij **Subklant binnen hoofdklant** kunnen subklanten met dezelfde geldige hub, hoofdklant en hetzelfde ordernummer samen op een kar worden opgebouwd. Zonder geldige hub krijgt iedere subklant een eigen groep. De oorspronkelijke order blijft op de hoofdklant staan. De hoofdklant staat op de orderkaart en bij een subklanthub tonen de productregels de subklant.
+
+Kies **Subklant binnen hoofdklant** bij `OrdersGroupedBy` en voeg onder `ProductHandling → EnabledOrderLineValidationOptions` de controle **Klant is geldig (SUB / SUB-HUB)** toe. Deze controle voorkomt dat producten buiten de actieve groep op de kar worden geplaatst. Sla de instellingen op en laad de app opnieuw. Controleer ook de ingestelde filters wanneer producten ontbreken.
 
 Bij een datumoptie hoeven de ordernummers niet gelijk te zijn. De groeperingsdatum wordt in het overzicht getoond. Bijvoorbeeld: kies **Groepeer op vertrekdatum** wanneer u alle orders voor een klant die op dezelfde dag vertrekken samen wilt opbouwen. Twee orders met vertrekdatum 5 oktober komen in één groep; een order met vertrekdatum 6 oktober komt in een andere groep. Selecteer de gewenste groep om alleen de bijbehorende producten op de actieve kar te verwerken.
 

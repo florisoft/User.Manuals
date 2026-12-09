@@ -249,13 +249,18 @@ The options are located under `Apps → Logistics → Packing → TrolleyLoading
 | Option | Which orders are processed together? |
 | --- | --- |
 | **Order number** | Orders for the same customer or hub with the same order number. This is the existing workflow. |
+| **Subcustomer within main customer** | Order lines per main customer and order number, grouped by subcustomer or shared subcustomer hub. |
 | **Full customer and/or hub** | All selected orders for the same customer or hub, regardless of order number or date. |
 | **Group by order date** | Orders for the same customer or hub with the same order date. |
 | **Group by departure date** | Orders for the same customer or hub with the same departure date. |
 | **Group by delivery date** | Orders for the same customer or hub with the same delivery date. |
 | **Group by purchase date** | Orders for the same customer or hub with the same purchase date (besteldatum). |
 
-For **all** options, `EnableHubGrouping` determines whether grouping is based on the customer or hub. When disabled, different customers remain separate. When enabled, orders for customers within the same configured hub are grouped according to the selected option.
+For the other options, `EnableHubGrouping` determines whether grouping is based on the customer or hub. When disabled, different customers remain separate. When enabled, orders for customers within the same configured hub are grouped according to the selected option.
+
+With **Subcustomer within main customer**, subcustomers with the same valid hub, main customer, and order number can be loaded on the same trolley. Without a valid hub, each subcustomer has a separate group. The original order remains with the main customer. The order card identifies the main customer, and product lines in a subcustomer hub show the subcustomer.
+
+Select **Subcustomer within main customer** for `OrdersGroupedBy` and add **Customer is valid (SUB / SUB-HUB)** under `ProductHandling → EnabledOrderLineValidationOptions`. This check prevents products outside the active group from being placed on the trolley. Save the settings and reload the app. Check the configured filters if products are missing.
 
 With a date option, the order numbers do not need to match. The grouping date is shown in the overview. For example, choose **Group by departure date** to load all orders for a customer that depart on the same day together. Two orders departing on 5 October form one group; an order departing on 6 October forms another group. Select the required group to process only its products on the active trolley.
 
