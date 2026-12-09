@@ -141,6 +141,8 @@ Bij `Manual` opent eerst het scherm **Werkopdrachten**. De gebruiker kan de lijs
 
 De Backoffice-policy `Backoffice_Logistics_OrderPick_AuthorizeInvoiceHeaderUrgent` maakt in het pickorderscherm de knop **Werkopdracht prioriteit** beschikbaar. Een bevoegde gebruiker kan hiermee de prioriteitsmarkering van de `XORDERKOP` aanpassen. Deze markering wordt in de app als urgente werkopdracht weergegeven en opdrachten met prioriteit worden vóór niet-prioritaire opdrachten gesorteerd. `WorkOrderUrgencyThreshold` bepaalt vervolgens of de resterende vertrektijd de urgentiegrens heeft overschreden en daarmee hoe opvallend de urgentie wordt getoond.
 
+Om de inhoud en voortgang van een werkopdracht te bekijken, opent u in het pickorderscherm onder **PDA Picken** de knop **Werkopdracht prioriteit** en selecteert u de werkopdracht. Onderaan verschijnen de bijbehorende pickorders met onder meer de productomschrijving, het te picken en gepickte aantal en de status **Gedaan** of **Niet gedaan**. Selecteert u een andere werkopdracht, dan verandert het overzicht mee.
+
 ### Handmatige verwerkingsvolgorde
 
 Wilt u automatische werkopdrachten in een zelf bepaalde volgorde laten toewijzen, stel dan `AutomaticWorkOrderAssignmentOrder` in op `Sequence`. De standaardwaarde `UrgencyAndDeparture` behoudt de bestaande volgorde op spoed en vertrektijd.

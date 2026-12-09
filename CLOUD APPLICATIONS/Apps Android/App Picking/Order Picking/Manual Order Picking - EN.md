@@ -141,6 +141,8 @@ With `Manual`, the **Work orders** screen opens first. The user can filter the l
 
 The `Backoffice_Logistics_OrderPick_AuthorizeInvoiceHeaderUrgent` Backoffice policy enables the **Work order priority** button in the pick-orders screen. An authorised user can use it to change the priority marker on the `XORDERKOP`. The app displays this marker as an urgent work order and sorts priority assignments before non-priority assignments. `WorkOrderUrgencyThreshold` then determines whether the remaining departure time has passed the urgency threshold and therefore how prominently the urgency is displayed.
 
+To inspect a work order and its progress, open **Work order priority** under **PDA Picking** in the pick-orders screen and select the work order. Its pick orders appear below, including the product description, quantities to pick and picked, and the **Completed** or **Not completed** status. The overview changes when you select another work order.
+
 ### Manual processing sequence
 
 To assign automatic work orders in a manually defined order, set `AutomaticWorkOrderAssignmentOrder` to `Sequence`. The default value, `UrgencyAndDeparture`, retains the existing urgency and departure-time ordering.
