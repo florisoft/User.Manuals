@@ -22,6 +22,12 @@ De tegel **ProductsDisplay** in de Engelse componentkiezer. Klik rechtsonder op 
 
 ![De knop Aanbod in het paginavoorbeeld onder Kies een aanbod voor deze productweergave.](../../../assets/screenshots/components/products-display/offer-picker.nl.jpg)
 
+Selecteer na het opslaan **ProductsDisplay** opnieuw in de **Navigator**. Onder **QueryParams** zie je de filters en sortering van het gekoppelde aanbod. Controleer daarna in de CMS-preview of het onderdeel de bedoelde producten toont.
+
+![Onder QueryParams staan twee labels voor de categorie PLANT en de sortering op omschrijving.](../../../assets/screenshots/components/products-display/offer-filters.nl.jpg)
+
+Bij **Planten Voorraad** zie je bijvoorbeeld **Categorie: PLANT** en **Sortering: Omschrijving** met een pijl omhoog voor oplopende sortering.
+
 ## Zo gebruik je het onderdeel
 
 1. Geef het onderdeel een titel die bij de selectie past.
@@ -40,3 +46,7 @@ Kies bij **Layout** hoe de producten worden getoond:
 - **Single card** gebruikt een enkele productkaart.
 
 ![Onder Layout staan de pictogramknoppen voor Grid, Carousel en Single card. Grid is geselecteerd.](../../../assets/screenshots/components/products-display/layout.en.jpg)
+
+![Drie productfoto’s in de carrousel van ProductsDisplay. De pijlen staan links en rechts.](../../../assets/screenshots/components/products-display/cards-preview.nl.jpg)
+
+Zo ziet een carrousel met producten eruit in de CMS-preview. Gebruik de pijlen om door het aanbod te bladeren.

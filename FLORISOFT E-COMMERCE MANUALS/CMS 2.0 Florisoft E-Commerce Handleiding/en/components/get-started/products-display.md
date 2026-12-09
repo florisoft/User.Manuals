@@ -22,6 +22,12 @@ The **ProductsDisplay** tile in the component picker. Click **+** in the lower r
 
 ![The Aanbod button for choosing an offer in the Dutch page preview.](../../../assets/screenshots/components/products-display/offer-picker.nl.jpg)
 
+After saving, select **ProductsDisplay** again in **Navigator**. Under **QueryParams**, you can see the filters and sort order for the selected offer. Check the CMS preview to see whether the component displays the intended products.
+
+![QueryParams shows two labels for the PLANT category and sorting by description.](../../../assets/screenshots/components/products-display/offer-filters.nl.jpg)
+
+In the Dutch editor, the plant stock offer shows **Categorie: PLANT** and **Sortering: Omschrijving** with an up arrow for ascending order.
+
 ## How to use it
 
 1. Give the section a title that describes the selection.
@@ -40,3 +46,7 @@ Under **Layout**, choose how to display the products:
 - **Single card** uses a single product card.
 
 ![The Layout buttons show icons for Grid, Carousel, and Single card. Grid is selected.](../../../assets/screenshots/components/products-display/layout.en.jpg)
+
+![Three product photos in the ProductsDisplay carousel, with navigation arrows on the left and right.](../../../assets/screenshots/components/products-display/cards-preview.nl.jpg)
+
+This is how a product carousel appears in the CMS preview. Use the arrows to browse the offer.

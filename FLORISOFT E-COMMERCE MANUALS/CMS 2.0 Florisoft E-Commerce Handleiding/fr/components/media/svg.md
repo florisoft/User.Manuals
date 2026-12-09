@@ -18,6 +18,6 @@ Ouvrez la page dans l’éditeur du CMS. Dans le **Navigator**, à droite, cliqu
 
 ## Régler la couleur
 
-Utilisez **Couleur** pour changer la couleur d’un SVG monochrome, par exemple une icône. Si le SVG contient plusieurs couleurs, **Couleur** n’est pas disponible et le graphique conserve ses couleurs d’origine. Contrôlez le résultat dans l’aperçu du CMS.
+Utilisez **Couleur** pour changer la couleur d’un SVG monochrome, par exemple une icône. Pour utiliser les couleurs d’origine d’un SVG multicolore, laissez **Couleur** inchangé. Vérifiez les couleurs dans l’aperçu du CMS.
 
 ![Une icône monochrome de jeune pousse apparaît sous Afbeelding. L’option Kleur est disponible en dessous.](../../../assets/screenshots/components/svg/svg-color.nl.jpg)

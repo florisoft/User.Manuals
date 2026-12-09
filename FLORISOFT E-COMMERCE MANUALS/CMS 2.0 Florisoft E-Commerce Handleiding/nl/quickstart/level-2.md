@@ -14,7 +14,7 @@ Maak een campagnehomepage met een grote openingsfoto, één knop naar de collect
 
 1. Klik in de **Navigator** op **Component toevoegen** naast de paginanaam. Zoek **Hero**, klik op de **+** bij de tegel en selecteer **Hero**.
 2. Vul bij **Title** **Voorjaar in bloei** in. Gebruik als ondertitel *Ontdek frisse kleuren voor tuin en terras.*
-3. Kies de brede collectiefoto uit de mediabibliotheek of upload haar. Voor beide heb je CMS-beheerrechten nodig. Gebruik een foto waarop het belangrijkste onderwerp ook bij een smallere uitsnede zichtbaar blijft. [Afbeeldingen en bestanden beheren](../media/library.md)
+3. Kies de brede collectiefoto uit de mediabibliotheek of upload haar. Gebruik een foto waarop het belangrijkste onderwerp ook bij een smallere uitsnede zichtbaar blijft. [Afbeeldingen en bestanden beheren](../media/library.md)
 4. Vul als knoptekst **Bekijk de voorjaarscollectie** in. Koppel de knop aan je bestaande collectiepagina. [Hero](../components/get-started/hero.md)
 
 ![In de Hero-instellingen vul je de titel in. In de preview zie je de titel, ondertitel en foto samen.](../../assets/screenshots/components/hero/example.en.png)

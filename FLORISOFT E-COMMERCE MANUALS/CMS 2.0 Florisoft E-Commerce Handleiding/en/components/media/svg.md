@@ -20,7 +20,7 @@ The **SVG** tile in the component picker. Click **+** in the lower right to add 
 
 ## Set the color
 
-Use **Color** to recolor a single-color SVG, such as an icon. If the SVG contains multiple colors, **Color** is unavailable and the graphic keeps its original colors. Check the result in the CMS preview.
+Use **Color** to recolor a single-color SVG, such as an icon. To use the original colors of a multicolor SVG, leave **Color** unchanged. Check the colors in the CMS preview.
 
 ![The Dutch editor shows a single-color seedling icon under Afbeelding. The Kleur option is available below it.](../../../assets/screenshots/components/svg/svg-color.nl.jpg)
 

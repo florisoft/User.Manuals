@@ -4,8 +4,6 @@
 
 En **Medios** encontrarás archivos para tus páginas, como imágenes o vídeos.
 
-Necesitas permisos de administración del CMS para buscar, subir o eliminar archivos en la biblioteca multimedia. Si no ves la biblioteca o sus archivos en la carpeta correcta, pide al administrador del CMS que revise tu acceso.
-
 1. Abre el menú del CMS y elige **Medios**.
 2. Entra en **Biblioteca multimedia** y navega hasta la carpeta que necesitas. Usa **Subir** para añadir un archivo.
 3. Abre la página en el editor del CMS y selecciona un componente que utilice un archivo, por ejemplo [Image](../components/media/image.md).

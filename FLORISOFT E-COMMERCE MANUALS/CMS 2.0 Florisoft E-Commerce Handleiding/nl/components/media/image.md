@@ -16,7 +16,7 @@ De tegel **Image** in de Engelse componentkiezer. Klik rechtsonder op de **+** o
 
 1. Voeg **Image** toe op de plek waar de afbeelding hoort.
 2. Selecteer **Image** in de **Navigator** en klik op **Change image** in de instellingen.
-3. Kies in **Mediabibliotheek** (**Media Library** in de Engelse editor) een bestaand bestand of open **Upload** om een nieuw bestand toe te voegen. Voor beide heb je CMS-beheerrechten nodig. [Afbeeldingen en bestanden beheren](../../media/library.md)
+3. Kies in **Mediabibliotheek** (**Media Library** in de Engelse editor) een bestaand bestand of open **Upload** om een nieuw bestand toe te voegen. [Afbeeldingen en bestanden beheren](../../media/library.md)
 4. Vul een korte beschrijving in als het veld voor alternatieve tekst beschikbaar is en het beeld informatie overbrengt.
 5. Bekijk de pagina op een breed en smal scherm. Controleer of het belangrijkste deel van de afbeelding zichtbaar blijft.
 

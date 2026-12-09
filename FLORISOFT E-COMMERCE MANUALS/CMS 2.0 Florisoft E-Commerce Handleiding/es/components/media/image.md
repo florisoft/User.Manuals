@@ -14,7 +14,7 @@ Abre la página en el editor del CMS. En **Navigator**, a la derecha, pulsa el b
 
 1. Añade **Image** donde quieras colocar la imagen.
 2. Selecciona **Image** en **Navigator** y pulsa **Modificar imagen**.
-3. Elige un archivo de la **Biblioteca multimedia** o pulsa **Subir** para añadir uno. Ambas acciones requieren permisos de administración del CMS. [Gestionar imágenes y archivos](../../media/library.md)
+3. Elige un archivo de la **Biblioteca multimedia** o pulsa **Subir** para añadir uno. [Gestionar imágenes y archivos](../../media/library.md)
 4. Si la imagen aporta información y hay un campo de texto alternativo, añade una descripción breve.
 5. Revisa la vista previa con una pantalla ancha y otra estrecha. Comprueba que se sigue viendo la parte importante de la imagen.
 

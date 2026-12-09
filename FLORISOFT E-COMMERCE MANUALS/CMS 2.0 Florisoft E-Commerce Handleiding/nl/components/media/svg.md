@@ -20,7 +20,7 @@ De tegel **SVG** in de Engelse componentkiezer. Klik rechtsonder op de **+** om 
 
 ## Kleur instellen
 
-Gebruik **Kleur** om een eenkleurige SVG, zoals een pictogram, een andere kleur te geven. Bij een meerkleurige SVG is **Kleur** niet beschikbaar. De SVG behoudt dan de oorspronkelijke kleuren. Controleer het resultaat in de CMS-preview.
+Gebruik **Kleur** om een eenkleurige SVG, zoals een pictogram, een andere kleur te geven. Wil je de oorspronkelijke kleuren van een meerkleurige SVG gebruiken? Laat **Kleur** dan ongewijzigd. Controleer in de CMS-preview of de kleuren eruitzien zoals je verwacht.
 
 ![Bij Afbeelding staat een eenkleurig kiempictogram. Daaronder is de optie Kleur beschikbaar.](../../../assets/screenshots/components/svg/svg-color.nl.jpg)
 

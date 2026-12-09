@@ -14,7 +14,7 @@ Erstellen Sie eine Kampagnen-Startseite mit einem großen Einstiegsbild, einer S
 
 1. Klicken Sie im **Navigator** auf die Schaltfläche zum Hinzufügen einer Komponente neben dem Seitennamen. Suchen Sie **Hero**, klicken Sie auf **+** auf der Kachel und wählen Sie **Hero** aus.
 2. Geben Sie unter **Titel** **Der Frühling blüht** ein. Verwenden Sie *Entdecken Sie frische Farben für Garten und Terrasse* als Untertitel.
-3. Wählen Sie das breite Kollektionsfoto in der Mediathek aus oder laden Sie es hoch. Beides erfordert CMS-Administratorrechte. Wählen Sie ein Foto, dessen Hauptmotiv auch bei einem schmalen Zuschnitt sichtbar bleibt. [Bilder und Dateien verwalten](../media/library.md)
+3. Wählen Sie das breite Kollektionsfoto in der Mediathek aus oder laden Sie es hoch. Wählen Sie ein Foto, dessen Hauptmotiv auch bei einem schmalen Zuschnitt sichtbar bleibt. [Bilder und Dateien verwalten](../media/library.md)
 4. Beschriften Sie die Schaltfläche mit **Frühlingskollektion entdecken**. Verlinken Sie sie mit Ihrer vorhandenen Kollektionsseite. [Hero](../components/get-started/hero.md)
 
 ![In den Hero-Einstellungen geben Sie den Titel ein. Die Vorschau zeigt Titel, Untertitel und Foto.](../../assets/screenshots/components/hero/example.en.png)

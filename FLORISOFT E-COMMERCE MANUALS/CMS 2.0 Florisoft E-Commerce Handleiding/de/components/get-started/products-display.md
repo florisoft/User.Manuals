@@ -20,6 +20,12 @@ Heben Sie eine Auswahl aus dem Sortiment Ihres Webshops hervor. Besucher sehen d
 
 ![Die Schaltfläche Aanbod dient in der niederländischen Vorschau zur Angebotsauswahl.](../../../assets/screenshots/components/products-display/offer-picker.nl.jpg)
 
+Wählen Sie nach dem Speichern **ProductsDisplay** erneut im **Navigator**. Unter **QueryParams** sehen Sie die Filter und die Sortierung des gewählten Angebots. Prüfen Sie in der CMS-Vorschau, ob die Komponente die gewünschten Produkte anzeigt.
+
+![Unter QueryParams stehen zwei Angaben zur Kategorie PLANT und zur Sortierung nach Beschreibung.](../../../assets/screenshots/components/products-display/offer-filters.nl.jpg)
+
+Im niederländischen Editor stehen beim Pflanzenangebot **Categorie: PLANT** und **Sortering: Omschrijving**. Der Pfeil nach oben zeigt eine aufsteigende Sortierung an.
+
 ## Produktauswahl einrichten
 
 1. Geben Sie dem Abschnitt einen Titel, der die Auswahl beschreibt.
@@ -38,3 +44,7 @@ Unter **Layout** wählen Sie die Darstellung der Produkte.
 - **Single card** zeigt eine einzelne Produktkarte.
 
 ![Die Layout-Schaltflächen zeigen Symbole für Grid, Carousel und Single card. Grid ist ausgewählt.](../../../assets/screenshots/components/products-display/layout.en.jpg)
+
+![Drei Produktfotos im Karussell von ProductsDisplay mit Navigationspfeilen links und rechts.](../../../assets/screenshots/components/products-display/cards-preview.nl.jpg)
+
+So sieht ein Produktkarussell in der CMS-Vorschau aus. Mit den Pfeilen blättern Sie durch das Angebot.

@@ -14,7 +14,7 @@ Build a campaign homepage with a large opening photo, one button to the collecti
 
 1. In **Navigator**, click the add-component button beside the page name. Search for **Hero**, click **+** on its tile, and select **Hero**.
 2. Enter **Spring in bloom** under **Title**. Use *Discover fresh colours for your garden or patio* as the subtitle.
-3. Choose the wide collection photo from the media library or upload it. Both actions require CMS administrator access. Pick a photo whose main subject remains visible in a narrow crop. [Manage images and files](../media/library.md)
+3. Choose the wide collection photo from the media library or upload it. Pick a photo whose main subject remains visible in a narrow crop. [Manage images and files](../media/library.md)
 4. Set the button label to **Explore the spring collection**. Link it to your existing collection page. [Hero](../components/get-started/hero.md)
 
 ![Enter the title in the Hero settings. The preview shows the title, subtitle, and photo together.](../../assets/screenshots/components/hero/example.en.png)

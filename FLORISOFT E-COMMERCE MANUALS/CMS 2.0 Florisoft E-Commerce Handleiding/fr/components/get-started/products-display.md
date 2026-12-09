@@ -20,6 +20,12 @@ Ouvrez la page dans l’éditeur du CMS. Dans le **Navigator**, à droite, cliqu
 
 ![Le bouton Aanbod permet de choisir une offre dans l’aperçu néerlandais.](../../../assets/screenshots/components/products-display/offer-picker.nl.jpg)
 
+Après l’enregistrement, sélectionnez à nouveau **ProductsDisplay** dans le **Navigator**. Sous **QueryParams**, vous retrouvez les filtres et l’ordre de tri de l’offre choisie. Dans l’aperçu du CMS, vérifiez que le composant affiche les produits souhaités.
+
+![Sous QueryParams figurent deux libellés pour la catégorie PLANT et le tri par description.](../../../assets/screenshots/components/products-display/offer-filters.nl.jpg)
+
+Dans l’éditeur en néerlandais, l’offre de plantes affiche **Categorie: PLANT** et **Sortering: Omschrijving**. La flèche vers le haut indique un tri croissant.
+
 ## Régler la sélection de produits
 
 1. Donnez à la section un titre qui décrit la sélection.
@@ -38,3 +44,7 @@ Dans les réglages de disposition, choisissez le mode d’affichage.
 - L’option **Single card** dans l’interface anglaise affiche une seule carte produit.
 
 ![Les boutons de disposition représentent une grille, un carrousel et une seule carte. La grille est sélectionnée.](../../../assets/screenshots/components/products-display/layout.en.jpg)
+
+![Trois photos de produits dans le carrousel de ProductsDisplay, avec des flèches à gauche et à droite.](../../../assets/screenshots/components/products-display/cards-preview.nl.jpg)
+
+Voici comment un carrousel de produits apparaît dans l’aperçu du CMS. Utilisez les flèches pour parcourir l’offre.

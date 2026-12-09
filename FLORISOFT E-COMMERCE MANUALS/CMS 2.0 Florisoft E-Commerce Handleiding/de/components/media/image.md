@@ -14,7 +14,7 @@ Fügen Sie ein Bild zur Seite hinzu, etwa ein Produktfoto oder eine Illustration
 
 1. Fügen Sie **Image** an der gewünschten Stelle hinzu.
 2. Wählen Sie **Image** im **Navigator** und klicken Sie in den Einstellungen auf **Bild ändern**.
-3. Wählen Sie eine vorhandene Datei in **Medienbibliothek** oder laden Sie über **Hochladen** eine neue Datei hoch. Beides erfordert CMS-Administratorrechte. [Bilder und Dateien verwalten](../../media/library.md)
+3. Wählen Sie eine vorhandene Datei in **Medienbibliothek** oder laden Sie über **Hochladen** eine neue Datei hoch. [Bilder und Dateien verwalten](../../media/library.md)
 4. Wenn das Bild Informationen vermittelt und ein Feld für Alternativtext verfügbar ist, geben Sie eine kurze Beschreibung ein.
 5. Prüfen Sie die Seite auf einem breiten und einem schmalen Bildschirm. Der wichtige Bildausschnitt sollte sichtbar bleiben.
 

@@ -18,6 +18,6 @@ Fügen Sie ein skalierbares Symbol oder Logo hinzu. Eine **SVG** bleibt bei unte
 
 ## Farbe einstellen
 
-Mit **Farbe** können Sie eine einfarbige SVG ändern, etwa die Farbe eines Symbols. Bei einer mehrfarbigen SVG ist **Farbe** nicht verfügbar. Die Grafik behält ihre ursprünglichen Farben. Prüfen Sie das Ergebnis in der CMS-Vorschau.
+Mit **Farbe** können Sie eine einfarbige SVG umfärben, etwa ein Symbol. Wenn Sie bei einer mehrfarbigen SVG die Originalfarben verwenden möchten, lassen Sie **Farbe** unverändert. Prüfen Sie die Farben in der CMS-Vorschau.
 
 ![Das einfarbige Keimlingssymbol steht unter Afbeelding. Darunter ist die Farboption Kleur verfügbar.](../../../assets/screenshots/components/svg/svg-color.nl.jpg)

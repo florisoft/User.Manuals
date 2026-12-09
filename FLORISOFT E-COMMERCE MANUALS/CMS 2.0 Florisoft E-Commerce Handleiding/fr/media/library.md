@@ -4,8 +4,6 @@
 
 Dans **Médias**, retrouvez les fichiers que vous pouvez utiliser sur vos pages, par exemple des images ou des vidéos.
 
-Pour chercher, importer ou supprimer un fichier dans la médiathèque, vous avez besoin de droits d’administration du CMS. Si la médiathèque ou les fichiers manquent dans le bon dossier, demandez à votre administrateur du CMS de vérifier vos droits.
-
 1. Ouvrez le menu du CMS et choisissez **Médias**.
 2. Ouvrez **Médiathèque** et allez au bon dossier. Pour ajouter un fichier, utilisez la commande d’importation **Télécharger**.
 3. Ouvrez la page dans l’éditeur du CMS et sélectionnez un composant qui utilise un fichier, par exemple [Image](../components/media/image.md).

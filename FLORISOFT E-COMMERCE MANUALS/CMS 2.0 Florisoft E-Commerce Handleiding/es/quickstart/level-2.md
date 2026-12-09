@@ -14,7 +14,7 @@ Crea una página de campaña con una gran foto de portada, un botón hacia una c
 
 1. En **Navigator**, pulsa el botón para añadir un componente junto al nombre de la página. Busca **Hero**, pulsa **+** en su tarjeta y selecciónalo.
 2. Escribe **Primavera en flor** en **Título**. Usa *Descubre nuevos colores para tu jardín o terraza* como subtítulo.
-3. Selecciona la foto horizontal en la biblioteca multimedia o súbela. Ambas acciones requieren permisos de administración del CMS. Elige una foto cuyo motivo principal se siga viendo con un recorte estrecho. [Gestionar imágenes y archivos](../media/library.md)
+3. Selecciona la foto horizontal en la biblioteca multimedia o súbela. Elige una foto cuyo motivo principal se siga viendo con un recorte estrecho. [Gestionar imágenes y archivos](../media/library.md)
 4. Escribe **Descubrir la colección de primavera** en el botón y enlázalo a la página de tu colección. [Hero](../components/get-started/hero.md)
 
 ![El título se introduce en los ajustes de Hero. La vista previa muestra el título, el subtítulo y la foto.](../../assets/screenshots/components/hero/example.en.png)

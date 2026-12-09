@@ -14,7 +14,7 @@ Créez une page d’accueil de campagne avec une grande photo d’ouverture, un 
 
 1. Dans le **Navigator**, cliquez sur le bouton d’ajout de composant à côté du nom de la page. Recherchez **Hero**, cliquez sur **+** sur sa vignette et sélectionnez le composant.
 2. Dans **Titre**, saisissez **Le printemps en fleurs**. Comme sous-titre, utilisez *Des couleurs nouvelles pour votre jardin ou votre terrasse*.
-3. Choisissez la photo large dans la médiathèque ou importez-la. Ces deux actions nécessitent des droits d’administration du CMS. Choisissez une photo dont le sujet principal reste visible avec un cadrage étroit. [Gérer les images et les fichiers](../media/library.md)
+3. Choisissez la photo large dans la médiathèque ou importez-la. Choisissez une photo dont le sujet principal reste visible avec un cadrage étroit. [Gérer les images et les fichiers](../media/library.md)
 4. Nommez le bouton **Découvrir la collection de printemps** et reliez-le à votre page de collection. [Hero](../components/get-started/hero.md)
 
 ![Le titre se règle dans Hero. L’aperçu réunit le titre, le sous-titre et la photo.](../../assets/screenshots/components/hero/example.en.png)

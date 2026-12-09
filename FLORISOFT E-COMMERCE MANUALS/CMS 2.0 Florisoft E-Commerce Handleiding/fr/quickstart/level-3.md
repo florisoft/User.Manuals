@@ -20,7 +20,7 @@ Créez une page de catalogue avec deux accès à l’assortiment et une grille d
 | --- | --- | --- |
 | Premier Layout imbriqué | **Paragraph** | *Votre jardin ou balcon reçoit-il beaucoup de soleil ? Découvrez les plantes adaptées aux endroits ensoleillés ou celles qui poussent bien à l’ombre.* |
 | Premier Layout, sous le texte | **Button** | **Voir les plantes de soleil**, avec un lien vers votre catégorie de plantes de soleil. |
-| Second Layout imbriqué | **Image** | Avec **Changer l'image**, choisissez une photo de plantes à l’ombre. La sélection dans la médiathèque nécessite des droits d’administration du CMS. [Image](../components/media/image.md) |
+| Second Layout imbriqué | **Image** | Avec **Changer l'image**, choisissez une photo de plantes à l’ombre. [Image](../components/media/image.md) |
 | Second Layout, sous la photo | **Button** | **Voir les plantes d’ombre**, avec un lien vers votre catégorie de plantes d’ombre. |
 
 **Astuce :** donnez aux deux Layouts imbriqués des noms faciles à reconnaître, par exemple *Plantes de soleil* et *Plantes d’ombre*. Utilisez **Nom d’identification** dans l’onglet avec l’icône d’engrenage. Vous retrouverez facilement le bon bloc en réglant sa largeur.
@@ -38,7 +38,7 @@ Créez une page de catalogue avec deux accès à l’assortiment et une grille d
 
 1. Dans le **Navigator**, ajoutez **ProductsDisplay** sous le Layout extérieur avec le bouton à côté du nom de la page. Le Layout extérieur et ProductsDisplay doivent être au même niveau.
 2. Sélectionnez **ProductsDisplay** et cliquez sur le bouton de choix de l’offre dans l’aperçu du CMS. Dans l’aperçu néerlandais, ce bouton s’appelle **Aanbod**.
-3. Sélectionnez l’offre voulue et cliquez sur **Enregistrer l'offre dans l'affichage de produits**. [Choisir et enregistrer une offre](../components/get-started/products-display.md#choisir-et-enregistrer-une-offre)
+3. Sélectionnez l’offre voulue et cliquez sur **Enregistrer l'offre dans l'affichage de produits**. Vérifiez sous **QueryParams** que les filtres de votre offre s’affichent. [Choisir et enregistrer une offre](../components/get-started/products-display.md#choisir-et-enregistrer-une-offre)
 4. Donnez à la section le titre **Plantes sélectionnées**. Réglez **AantalPartijen** sur **3**, choisissez **Grille** dans les réglages de disposition et conservez le **Format** par défaut. Un lot est un groupe de produits de l’assortiment de la boutique.
 
 ![Le bouton Aanbod ouvre le choix de l’offre dans l’aperçu néerlandais du CMS.](../../assets/screenshots/components/products-display/offer-picker.nl.jpg)

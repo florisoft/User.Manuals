@@ -4,8 +4,6 @@
 
 In **Media** vind je bestanden voor gebruik op pagina’s, zoals afbeeldingen en video’s.
 
-Je hebt CMS-beheerrechten nodig om bestanden in de mediabibliotheek te zoeken, te uploaden of te verwijderen. Zie je de bibliotheek of bestanden niet terwijl je in de juiste map kijkt, laat je toegangsrechten dan controleren door je CMS-beheerder.
-
 1. Open het CMS-menu en kies **Media**.
 2. Open **Mediabibliotheek** (**Media Library** in de Engelse editor) en ga naar de gewenste map. Open **Upload** als je een nieuw bestand wilt toevoegen.
 3. Open de pagina in de CMS-editor en selecteer een onderdeel dat een bestand gebruikt, bijvoorbeeld [Image](../components/media/image.md).

@@ -20,6 +20,12 @@ Abre la página en el editor del CMS. En **Navigator**, a la derecha, pulsa el b
 
 ![El botón Aanbod permite elegir una oferta en la vista previa en neerlandés.](../../../assets/screenshots/components/products-display/offer-picker.nl.jpg)
 
+Después de guardar, vuelve a seleccionar **ProductsDisplay** en **Navigator**. En **QueryParams** puedes ver los filtros y el orden de la oferta seleccionada. Comprueba en la vista previa del CMS que el componente muestra los productos que quieres destacar.
+
+![En QueryParams aparecen dos etiquetas para la categoría PLANT y la ordenación por descripción.](../../../assets/screenshots/components/products-display/offer-filters.nl.jpg)
+
+En el editor en neerlandés, la oferta de plantas muestra **Categorie: PLANT** y **Sortering: Omschrijving**. La flecha hacia arriba indica orden ascendente.
+
 ## Configurar la selección de productos
 
 1. Ponle a la sección un título que describa la selección.
@@ -38,3 +44,7 @@ En los ajustes de disposición, elige cómo mostrar los productos.
 - La opción **Single card** en inglés muestra una sola tarjeta de producto.
 
 ![Los botones de disposición representan una cuadrícula, un carrusel y una sola tarjeta. Está seleccionada la cuadrícula.](../../../assets/screenshots/components/products-display/layout.en.jpg)
+
+![Tres fotos de productos en el carrusel de ProductsDisplay, con flechas a izquierda y derecha.](../../../assets/screenshots/components/products-display/cards-preview.nl.jpg)
+
+Así se ve un carrusel de productos en la vista previa del CMS. Usa las flechas para recorrer la oferta.

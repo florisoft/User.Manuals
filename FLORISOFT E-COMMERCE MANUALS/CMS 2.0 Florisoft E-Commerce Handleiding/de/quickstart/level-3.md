@@ -20,7 +20,7 @@ Erstellen Sie eine Katalog-Startseite mit zwei Einstiegen ins Sortiment und eine
 | --- | --- | --- |
 | Erstes verschachteltes Layout | **Paragraph** | *Wie viel Sonne bekommen Ihr Garten oder Balkon? Wählen Sie Pflanzen für sonnige Plätze oder entdecken Sie Sorten, die im Schatten gut wachsen.* |
 | Erstes Layout, unter dem Text | **Button** | **Pflanzen für sonnige Plätze entdecken**, verlinkt auf die passende Kategorieseite. |
-| Zweites verschachteltes Layout | **Image** | Wählen Sie über **Bild ändern** ein Foto mit Pflanzen an einem schattigen Standort. Für die Auswahl aus der Mediathek sind CMS-Administratorrechte erforderlich. [Image](../components/media/image.md) |
+| Zweites verschachteltes Layout | **Image** | Wählen Sie über **Bild ändern** ein Foto mit Pflanzen an einem schattigen Standort. [Image](../components/media/image.md) |
 | Zweites Layout, unter dem Foto | **Button** | **Schattenpflanzen entdecken**, verlinkt auf die passende Kategorieseite. |
 
 **Tipp:** Geben Sie den beiden verschachtelten Layouts aussagekräftige Namen, etwa *Pflanzen für sonnige Plätze* und *Schattenpflanzen*. Nutzen Sie **Identifikationsname** auf der Registerkarte mit dem Zahnradsymbol. So finden Sie beim Einstellen der Breite den richtigen Block.
@@ -38,7 +38,7 @@ Erstellen Sie eine Katalog-Startseite mit zwei Einstiegen ins Sortiment und eine
 
 1. Klicken Sie im **Navigator** neben dem Seitennamen auf die Schaltfläche zum Hinzufügen einer Komponente. Fügen Sie **ProductsDisplay** unter dem äußeren Layout auf derselben Ebene hinzu.
 2. Wählen Sie **ProductsDisplay** aus. Klicken Sie in der Seitenvorschau auf die Schaltfläche zur Angebotsauswahl. In der niederländischen Vorschau heißt sie **Aanbod**.
-3. Wählen Sie das gewünschte Angebot und klicken Sie auf **Angebot in Produktanzeige speichern**. [Angebot auswählen und speichern](../components/get-started/products-display.md#angebot-auswählen-und-speichern)
+3. Wählen Sie das gewünschte Angebot und klicken Sie auf **Angebot in Produktanzeige speichern**. Prüfen Sie unter **QueryParams**, ob die Filter Ihres Angebots angezeigt werden. [Angebot auswählen und speichern](../components/get-started/products-display.md#angebot-auswählen-und-speichern)
 4. Geben Sie **Ausgewählte Pflanzen** als Titel ein. Stellen Sie **AantalPartijen** auf **3** und wählen Sie unter **Layout** **Raster**. Behalten Sie den Standardwert für **Größe** bei. Eine Partie ist eine Gruppe von Produkten im Sortiment des Webshops.
 
 ![In der niederländischen Seitenvorschau öffnet Aanbod die Angebotsauswahl.](../../assets/screenshots/components/products-display/offer-picker.nl.jpg)

@@ -20,7 +20,7 @@ Build a catalogue homepage with two ways into the range and a grid of featured p
 | --- | --- | --- |
 | First nested Layout | **Paragraph** | *How much sun does your garden or balcony get? Choose plants for a sunny spot or explore varieties that grow well in shade.* |
 | First nested Layout, below the text | **Button** | **Browse plants for sun**, linked to your category page for sun-loving plants. |
-| Second nested Layout | **Image** | Use **Change image** to choose a photo of plants in a shady spot. Selecting a file from the media library requires CMS administrator access. [Image](../components/media/image.md) |
+| Second nested Layout | **Image** | Use **Change image** to choose a photo of plants in a shady spot. [Image](../components/media/image.md) |
 | Second nested Layout, below the photo | **Button** | **Browse plants for shade**, linked to your category page for shade plants. |
 
 **Tip:** give the two nested Layouts descriptive names, such as *Plants for sun* and *Plants for shade*. Use **Identification name** on the tab with the gear icon. This makes it easier to select the right block when setting its width.
@@ -38,7 +38,7 @@ Build a catalogue homepage with two ways into the range and a grid of featured p
 
 1. In **Navigator**, click the add-component button beside the page name. Add **ProductsDisplay** below the outer Layout at the same level.
 2. Select **ProductsDisplay**. In the page preview, click the offer button. In the Dutch preview, it is labeled **Aanbod**.
-3. Choose the offer you want to feature and click **Save offer to products display**. [Choose and save an offer](../components/get-started/products-display.md#choose-and-save-an-offer)
+3. Choose the offer you want to feature and click **Save offer to products display**. Check **QueryParams** to see whether it shows the filters for your offer. [Choose and save an offer](../components/get-started/products-display.md#choose-and-save-an-offer)
 4. Give the section the title **Featured plants**. Set **AantalPartijen** to **3** and choose **Grid** under **Layout**. Keep **Size** at its default. A lot is a group of products in the shop’s range.
 
 ![The Aanbod button opens the offer picker in the Dutch page preview.](../../assets/screenshots/components/products-display/offer-picker.nl.jpg)

@@ -20,7 +20,7 @@ Maak een assortimenthomepage met twee ingangen en een raster met uitgelichte pro
 | --- | --- | --- |
 | Eerste sub-Layout | **Paragraph** | *Hoeveel zon krijgt je tuin of balkon? Kies planten voor een zonnige plek of ontdek soorten die goed groeien in de schaduw.* |
 | Eerste sub-Layout, onder de tekst | **Button** | **Bekijk zonplanten**, met je categoriepagina voor zonplanten als bestemming. |
-| Tweede sub-Layout | **Image** | Kies via **Change image** een foto van planten op een schaduwrijke plek. Voor het kiezen uit de mediabibliotheek heb je CMS-beheerrechten nodig. [Image](../components/media/image.md) |
+| Tweede sub-Layout | **Image** | Kies via **Change image** een foto van planten op een schaduwrijke plek. [Image](../components/media/image.md) |
 | Tweede sub-Layout, onder de foto | **Button** | **Bekijk schaduwplanten**, met je categoriepagina voor schaduwplanten als bestemming. |
 
 **Tip:** geef de twee sub-Layouts een herkenbare naam, bijvoorbeeld *Planten voor zon* en *Planten voor schaduw*. Gebruik **Identificatie naam** op het tabblad met het tandwiel. Zo kies je straks bij het instellen van de kolombreedte makkelijk het juiste blok.
@@ -38,7 +38,7 @@ Maak een assortimenthomepage met twee ingangen en een raster met uitgelichte pro
 
 1. Klik in de **Navigator** op **Component toevoegen** naast de paginanaam. Voeg **ProductsDisplay** toe en zet het onder de buitenste Layout, op hetzelfde niveau als die Layout.
 2. Selecteer **ProductsDisplay**. Klik in het paginavoorbeeld op **Aanbod**, onder **Kies een aanbod voor deze productweergave**.
-3. Kies het aanbod dat je wilt uitlichten en klik op **Aanbod opslaan als productweergave**. [Een aanbod kiezen en opslaan](../components/get-started/products-display.md#een-aanbod-kiezen-en-opslaan)
+3. Kies het aanbod dat je wilt uitlichten en klik op **Aanbod opslaan als productweergave**. Controleer daarna bij **QueryParams** of de filters van je aanbod worden getoond. [Een aanbod kiezen en opslaan](../components/get-started/products-display.md#een-aanbod-kiezen-en-opslaan)
 4. Geef het onderdeel de titel **Uitgelichte planten**. Zet **AantalPartijen** op **3** en kies bij **Layout** voor **Grid**. Laat **Size** op de standaardwaarde staan. Een partij is een groep producten in het aanbod.
 
 ![De knop Aanbod staat in het paginavoorbeeld onder Kies een aanbod voor deze productweergave.](../../assets/screenshots/components/products-display/offer-picker.nl.jpg)

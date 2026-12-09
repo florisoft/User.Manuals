@@ -14,7 +14,7 @@ Ouvrez la page dans l’éditeur du CMS. Dans le **Navigator**, à droite, cliqu
 
 1. Ajoutez **Image** à l’endroit voulu.
 2. Sélectionnez **Image** dans le **Navigator** et cliquez sur **Changer l'image**.
-3. Choisissez un fichier dans **Médiathèque** ou ouvrez la commande d’importation **Télécharger**. Ces deux actions nécessitent des droits d’administration du CMS. [Gérer les images et les fichiers](../../media/library.md)
+3. Choisissez un fichier dans **Médiathèque** ou ouvrez la commande d’importation **Télécharger**. [Gérer les images et les fichiers](../../media/library.md)
 4. Si l’image apporte une information et qu’un champ de texte alternatif est disponible, saisissez une courte description.
 5. Contrôlez l’aperçu sur un écran large puis étroit. Vérifiez que la partie importante de l’image reste visible.
 

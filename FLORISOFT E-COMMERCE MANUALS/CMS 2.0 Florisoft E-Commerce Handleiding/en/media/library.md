@@ -4,8 +4,6 @@
 
 **Media** is where you find files to use on pages, such as images and videos.
 
-You need CMS administrator access to look up, upload, or delete files in the media library. If the library or its files are missing when you are looking in the correct folder, ask your CMS administrator to check your access.
-
 1. Open the CMS menu and choose **Media**.
 2. Open **Media Library** and browse to the folder you need. Open **Upload** to add a new file.
 3. Open the page in the CMS editor and select a component that uses a file, such as [Image](../components/media/image.md).

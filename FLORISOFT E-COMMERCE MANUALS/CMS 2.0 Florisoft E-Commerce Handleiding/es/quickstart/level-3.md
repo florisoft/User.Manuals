@@ -20,7 +20,7 @@ Crea la página de inicio de un catálogo con dos accesos al surtido y una cuadr
 | --- | --- | --- |
 | Primer Layout anidado | **Paragraph** | *¿Cuánto sol recibe tu jardín o balcón? Elige plantas para lugares soleados o descubre variedades que crecen bien en la sombra.* |
 | Primer Layout, debajo del texto | **Button** | **Ver plantas de sol**, con un enlace a tu categoría de plantas de sol. |
-| Segundo Layout anidado | **Image** | Con **Modificar imagen**, elige una foto de plantas en la sombra. Para seleccionar una foto de la biblioteca multimedia hacen falta permisos de administración del CMS. [Image](../components/media/image.md) |
+| Segundo Layout anidado | **Image** | Con **Modificar imagen**, elige una foto de plantas en la sombra. [Image](../components/media/image.md) |
 | Segundo Layout, debajo de la foto | **Button** | **Ver plantas de sombra**, con un enlace a tu categoría de plantas de sombra. |
 
 **Consejo:** pon nombres reconocibles a los dos Layouts anidados, por ejemplo *Plantas de sol* y *Plantas de sombra*. Usa **Nombre de identificación** en la pestaña con el icono de engranaje. Así encontrarás el bloque correcto al ajustar su anchura.
@@ -38,7 +38,7 @@ Crea la página de inicio de un catálogo con dos accesos al surtido y una cuadr
 
 1. En **Navigator**, añade **ProductsDisplay** debajo del Layout exterior con el botón junto al nombre de la página. El Layout exterior y ProductsDisplay deben quedar al mismo nivel.
 2. Selecciona **ProductsDisplay**. Pulsa el botón de selección de oferta en la vista previa del CMS. En la vista en neerlandés se llama **Aanbod**.
-3. Elige la oferta y pulsa **Guardar la oferta en la vista de productos**. [Elegir y guardar una oferta](../components/get-started/products-display.md#elegir-y-guardar-una-oferta)
+3. Elige la oferta y pulsa **Guardar la oferta en la vista de productos**. Comprueba en **QueryParams** que aparecen los filtros de tu oferta. [Elegir y guardar una oferta](../components/get-started/products-display.md#elegir-y-guardar-una-oferta)
 4. Escribe **Plantas destacadas** como título. Pon **AantalPartijen** en **3**, elige **Cuadrícula** en las opciones de disposición y deja **Tamaño** en su valor predeterminado. Un lote es un grupo de productos del surtido de la tienda.
 
 ![El botón Aanbod abre el selector de ofertas en la vista previa del CMS en neerlandés.](../../assets/screenshots/components/products-display/offer-picker.nl.jpg)

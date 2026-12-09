@@ -4,8 +4,6 @@
 
 Unter **Media** finden Sie Dateien, die Sie auf Seiten verwenden können, etwa Bilder und Videos.
 
-Für die Suche, den Upload oder das Löschen von Dateien in der Mediathek benötigen Sie CMS-Administratorrechte. Wenn die Mediathek oder Dateien im richtigen Ordner fehlen, bitten Sie Ihren CMS-Administrator, Ihre Zugriffsrechte zu prüfen.
-
 1. Öffnen Sie das CMS-Menü und wählen Sie **Media**.
 2. Öffnen Sie **Medienbibliothek** und wechseln Sie in den gewünschten Ordner. Wählen Sie **Hochladen**, um eine neue Datei hinzuzufügen.
 3. Öffnen Sie die Seite im CMS-Editor und wählen Sie eine Komponente, die eine Datei verwendet, etwa [Image](../components/media/image.md).

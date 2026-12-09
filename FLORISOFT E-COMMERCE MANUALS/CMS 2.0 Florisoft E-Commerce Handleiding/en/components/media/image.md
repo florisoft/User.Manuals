@@ -16,7 +16,7 @@ The **Image** tile in the component picker. Click **+** in the lower right to ad
 
 1. Add **Image** where the picture belongs.
 2. Select **Image** in **Navigator** and click **Change image** in the settings.
-3. Choose an existing file in **Media Library** or open **Upload** to add a new file. Both actions require CMS administrator access. [Manage images and files](../../media/library.md)
+3. Choose an existing file in **Media Library** or open **Upload** to add a new file. [Manage images and files](../../media/library.md)
 4. Enter a short description if an alternative text field is available and the image conveys information.
 5. Preview the page on a wide and narrow screen. Check that the important part of the image remains visible.
 
