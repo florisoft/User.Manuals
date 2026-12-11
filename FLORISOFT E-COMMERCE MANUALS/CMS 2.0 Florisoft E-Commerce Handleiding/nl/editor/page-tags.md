@@ -17,11 +17,10 @@ Met een **Tag** laat je een component een waarde uit de pagina-instellingen gebr
 
 ![In de instellingen van Header is bij Tag de waarde Title geselecteerd.](../../assets/screenshots/components/header/tag-title.en.jpg)
 
-## Een klikbare blogafbeelding op de homepage maken
+## Een klikbare afbeelding in een kaart gebruiken
 
-1. Stel bij je [blogpagina](../pages/blog.md) de afbeelding in en controleer het webadres van het artikel.
-2. Open **Templates** in het CMS-menu en zoek de Template die aan het [Blog-onderdeel](../components/advanced/blog.md) op je homepage is gekoppeld. Open die Template en selecteer de **Layout** die als klikbare afbeelding moet dienen.
-3. Open het tabblad met het tandwielpictogram en selecteer bij **Tag** zowel **Image** als **Link**.
-4. Bekijk het blogoverzicht van je homepage in de CMS-preview. **Image** toont de afbeelding van het betreffende artikel. **Link** maakt de hele Layout klikbaar en leidt naar het webadres van datzelfde artikel. Klik op de afbeelding om dit te controleren.
-
-Als het Blog-onderdeel meerdere artikelen toont, gebruikt dezelfde Template voor elke kaart de afbeelding en bestemming van het eigen artikel.
+1. Open de instellingen van de onderliggende pagina. Stel de afbeelding in en controleer het webadres.
+2. Open bij **Templates** de kaart-Template die je hebt gekozen in [Overview](../components/advanced/overview.md). Selecteer de **Layout** die je klikbaar wilt maken.
+3. Koppel bij **Tag** zowel **Image** als **Link** aan die Layout.
+4. Controleer in de CMS-preview of de kaart de afbeelding van de juiste subpagina toont. In de bewerkmodus kun je de link van de kaart niet volgen.
+5. Open het overzicht in de webshop zodra de overzichtspagina en de subpagina’s gepubliceerd zijn. Klik op de kaart om de bestemming te controleren.

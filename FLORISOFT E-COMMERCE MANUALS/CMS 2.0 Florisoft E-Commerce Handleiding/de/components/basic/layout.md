@@ -62,7 +62,9 @@ Die Abbildungen zeigen **Kolombreedte**, die niederländische Bezeichnung für *
 
 Verwenden Sie für dieses Beispiel eine **Flexbox**-Zeile. Geben Sie dem verschachtelten Layout mit **Paragraph** den Wert **8** und dem Layout mit **Image** den Wert **4**. Die Erklärung erhält so mehr Platz als das Bild. Für drei gleich breite Karten können Sie ein **Raster** mit drei verschachtelten Layouts einrichten und jedem den Wert **4** geben. Prüfen Sie in der Vorschau, wie sich die Karten auf die Zeilen verteilen.
 
-**Größe** steuert die Breite eines Layouts, das direkt in einem Container steht, etwa unmittelbar unter der Seite. Mit **Spaltenbreite** teilen Sie den Platz *innerhalb* eines Abschnitts unter den verschachtelten Layouts auf.
+Wenn ein Layout direkt in einem Container steht, etwa direkt unter der Seite, stellen Sie seine Breite über **Größe** ein. Die **Spaltenbreite** ist auf dieser Ebene deaktiviert. Wählen Sie ein verschachteltes Layout, um die Breite innerhalb des Abschnitts aufzuteilen.
+
+![Bei einem direkt unter der Seite platzierten Layout ist die Größe aktiv und die Spaltenbreite ausgegraut.](../../../assets/screenshots/components/layout/direct-width.nl.jpg)
 
 ## Ein anderes Layout für Smartphones einstellen
 

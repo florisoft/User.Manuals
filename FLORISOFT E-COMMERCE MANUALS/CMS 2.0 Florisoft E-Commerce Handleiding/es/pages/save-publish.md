@@ -9,4 +9,4 @@ Al guardar, conservas tu trabajo en el CMS. Al publicar en la tienda, los visita
 3. Cuando estén listos los cambios correctos, pulsa el botón de publicación (nube con flecha hacia arriba). Lee lo que incluye el cuadro y elige la opción de borrador o publicación que corresponda.
 4. Después de publicar, abre la página en la tienda para comprobar qué ven los visitantes. Si tienes dudas sobre su estado, consulta la lista de cambios del CMS.
 
-![Los cambios pendientes aparecen en Content management (CMS) (2).](../../assets/screenshots/guides/menu.nl.png)
+![Los cambios pendientes aparecen en Content management (CMS).](../../assets/screenshots/guides/menu-current.nl.jpg)

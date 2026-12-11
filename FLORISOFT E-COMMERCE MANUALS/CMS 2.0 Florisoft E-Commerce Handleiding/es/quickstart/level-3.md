@@ -28,7 +28,7 @@ Crea la página de inicio de un catálogo con dos accesos al surtido y una cuadr
 ## 3. Ajustar la disposición a cada pantalla
 
 1. Elige la vista de escritorio arriba en el editor y selecciona el Layout exterior. Abre **Disposición**, elige **Flexbox** en **Tipo de disposición** y selecciona la dirección de fila en **Dirección flex**.
-2. Selecciona el primer Layout anidado, abre **Disposición** y pon **Ancho de columna** en **8**. Pon el segundo en **4**.
+2. Selecciona el primer Layout anidado, abre **Disposición** y pon **Ancho de columna** en **8**. Pon el segundo en **4**. Ajusta el ancho de columna en los dos Layouts anidados. Usa el ajuste de tamaño si quieres cambiar el ancho del Layout exterior.
 3. Configura los dos Layouts anidados como **Flexbox** en columna para que cada botón quede debajo de su texto o foto. En la vista de escritorio, comprueba que el texto ocupa más espacio que la foto.
 4. Elige **Móvil**, selecciona de nuevo el Layout exterior y usa la flecha hacia abajo en **Dirección flex**. Revisa que el texto aparezca encima de la foto y que ambos bloques tengan espacio también en la vista de tableta. [Adaptar la disposición a móviles](../components/basic/layout.md#adaptar-la-disposición-a-móviles)
 

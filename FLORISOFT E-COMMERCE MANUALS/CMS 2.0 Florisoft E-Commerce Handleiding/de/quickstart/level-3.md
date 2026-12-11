@@ -28,7 +28,7 @@ Erstellen Sie eine Katalog-Startseite mit zwei Einstiegen ins Sortiment und eine
 ## 3. Layout für die Bildschirmgrößen einstellen
 
 1. Wählen Sie oben im Editor **Desktop** und dann das äußere Layout. Öffnen Sie **Layout**, stellen Sie **Layouttyp** auf **Flexbox** und wählen Sie unter **Flex-Richtung** die Zeilenrichtung.
-2. Wählen Sie das erste verschachtelte Layout, öffnen Sie **Layout** und setzen Sie **Spaltenbreite** auf **8**. Geben Sie dem zweiten Layout den Wert **4**.
+2. Wählen Sie das erste verschachtelte Layout, öffnen Sie **Layout** und setzen Sie **Spaltenbreite** auf **8**. Geben Sie dem zweiten Layout den Wert **4**. Stellen Sie die Breite bei den beiden verschachtelten Layouts ein. Verwenden Sie **Größe**, wenn Sie die Breite des äußeren Layouts ändern möchten.
 3. Stellen Sie beide verschachtelten Layouts auf **Flexbox** und wählen Sie die Spaltenrichtung. So steht jede Schaltfläche unter dem zugehörigen Text oder Foto. Prüfen Sie in der Desktopvorschau, ob der Textbereich mehr Platz erhält als das Foto.
 4. Wählen Sie **Mobilgerät** und erneut das äußere Layout. Stellen Sie unter **Flex-Richtung** mit dem Abwärtspfeil die Spaltenrichtung ein. Prüfen Sie, ob der Textbereich über dem Fotobereich erscheint. Prüfen Sie auch unter **Tablet**, ob beide genug Platz haben. [Ein anderes Layout für Smartphones einstellen](../components/basic/layout.md#ein-anderes-layout-für-smartphones-einstellen)
 

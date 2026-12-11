@@ -8,6 +8,6 @@ A backup is a copy that an administrator can use to determine what content is av
 2. Check the date and associated page or content in the list.
 3. Have the intended version reviewed before restoring it. Check the affected pages first after a restore.
 
-![Backups is at the top of the CMS section (2).](../../assets/screenshots/guides/menu.nl.png)
+![Backups is at the top of the CMS section.](../../assets/screenshots/guides/menu-current.nl.jpg)
 
-**Backups** is at the top of the CMS section (2).
+**Backups** is at the top of the CMS section.

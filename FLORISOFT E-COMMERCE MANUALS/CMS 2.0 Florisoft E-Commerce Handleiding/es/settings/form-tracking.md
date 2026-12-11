@@ -8,4 +8,4 @@ El seguimiento muestra qué eventos de formulario ha recibido el CMS.
 2. Busca el formulario o el evento en la lista.
 3. Abre los detalles del envío para comprobar a qué formulario corresponde.
 
-![El seguimiento de formularios está en la sección del CMS (2).](../../assets/screenshots/guides/menu.nl.png)
+![El seguimiento de formularios está en la sección del CMS.](../../assets/screenshots/guides/menu-current.nl.jpg)

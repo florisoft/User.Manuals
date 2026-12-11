@@ -8,4 +8,4 @@ Une sauvegarde permet à un administrateur de vérifier le contenu disponible po
 2. Vérifiez la date ainsi que la page ou le contenu associé.
 3. Faites vérifier la version voulue avant de la restaurer. Après la restauration, contrôlez d’abord les pages concernées.
 
-![Les sauvegardes figurent en haut de la rubrique CMS (2).](../../assets/screenshots/guides/menu.nl.png)
+![Les sauvegardes figurent en haut de la rubrique CMS.](../../assets/screenshots/guides/menu-current.nl.jpg)

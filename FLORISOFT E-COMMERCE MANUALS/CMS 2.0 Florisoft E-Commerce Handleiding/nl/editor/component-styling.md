@@ -17,3 +17,12 @@ Geef een onderdeel een passende kleur, afmeting of tussenruimte. De beschikbare 
 4. Controleer de kleur en leesbaarheid in de preview.
 
 ![Onder Theme colors staan drie kleurvlakken. De derde themakleur is het witte vlak rechts.](../../assets/screenshots/guides/theme-colors.en.png)
+
+## Marge, padding en hoeken per apparaat instellen
+
+1. Selecteer het onderdeel in de **Navigator** en open het opmaaktabblad met het paletpictogram.
+2. Kies **Desktop** en stel de basisopmaak in. Kies daarna **Tablet** of **Mobile** om de opmaak voor dat schermformaat aan te passen.
+3. Open **Margin** voor ruimte buiten het onderdeel, **Padding** voor ruimte binnen het onderdeel of **Hoekafronding** voor rondere hoeken. Gebruik het prullenbakpictogram bij een apparaatwaarde om de instelling van het grotere scherm weer over te nemen.
+4. Controleer elk schermformaat in de CMS-preview voordat je publiceert.
+
+![In het mobiele opmaaktabblad staan Margin, Padding en Hoekafronding.](../../assets/screenshots/guides/device-styling.nl.jpg)

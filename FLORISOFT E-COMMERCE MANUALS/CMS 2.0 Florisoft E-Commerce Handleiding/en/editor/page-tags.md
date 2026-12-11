@@ -17,11 +17,10 @@ Use **Tag** to fill a component setting with a value from the page settings. A h
 
 ![In the Header settings, Title is selected under Tag.](../../assets/screenshots/components/header/tag-title.en.jpg)
 
-## Add a clickable blog image to the homepage
+## Make a card image clickable
 
-1. Set the image in your [blog page](../pages/blog.md) settings and check the article’s URL.
-2. Open the article card template used by the [Blog component](../components/advanced/blog.md) on your homepage. Select the **Layout** that should serve as the clickable image.
-3. Open the tab with the gear icon and choose both **Image** and **Link** under **Tag**.
-4. Check the blog overview on your homepage in the CMS preview. **Image** shows the image for that article. **Link** makes the entire Layout clickable and opens the URL for the same article. Click the image to check it.
-
-When the Blog component shows several articles, the same template uses each article’s own image and destination.
+1. Open the child page settings. Set its image and check its web address.
+2. Under **Templates**, open the card template selected in [Overview](../components/advanced/overview.md). Select the **Layout** you want to make clickable.
+3. Under **Tag**, assign both **Image** and **Link** to that Layout.
+4. In the CMS preview, check that the card shows the image from the correct child page. In edit mode, you cannot follow the card link.
+5. Once the overview page and its child pages are published, open the overview in the storefront. Click the card to check its destination.

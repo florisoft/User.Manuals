@@ -28,7 +28,7 @@ Build a catalogue homepage with two ways into the range and a grid of featured p
 ## 3. Set the layout for each screen size
 
 1. Choose **Desktop** at the top of the editor and select the outer Layout. Open **Layout**, set **Layout type** to **Flexbox**, and choose the row direction under **Flex direction**.
-2. Select the first nested Layout, open **Layout**, and set **Column width** to **8**. Set the second nested Layout to **4**.
+2. Select the first nested Layout, open **Layout**, and set **Column width** to **8**. Set the second nested Layout to **4**. Set the column widths on the two nested Layouts. Use **Size** if you need to change the width of the outer Layout itself.
 3. Set both nested Layouts to **Flexbox** and choose the column direction so each button sits below its text or photo. Check in the desktop preview that the text section has more space than the photo section.
 4. Choose **Mobile**, select the outer Layout again, and choose the column direction under **Flex direction** using the down arrow. Check that the text section appears above the photo section. Check that both sections also have enough room on **Tablet**. [Use a different layout on mobile](../components/basic/layout.md#use-a-different-layout-on-mobile)
 

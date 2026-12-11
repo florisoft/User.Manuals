@@ -17,3 +17,12 @@ Ajusta el color, el tamaño o los espacios. Las opciones dependen del componente
 4. Comprueba el color y la legibilidad en la vista previa.
 
 ![Hay tres muestras en Theme colors. El tercer color es la muestra blanca de la derecha.](../../assets/screenshots/guides/theme-colors.en.png)
+
+## Ajustar los márgenes, el relleno y las esquinas por dispositivo
+
+1. Selecciona el componente en **Navigator** y abre la pestaña de estilo con el icono de paleta.
+2. Elige **Desktop** y ajusta el estilo base. Después selecciona **Tablet** o **Mobile** para adaptarlo a ese tamaño de pantalla.
+3. Usa el margen para el espacio alrededor del componente, el relleno para el espacio interior o el ajuste de esquinas para redondearlas. Usa el icono de papelera junto al ajuste del dispositivo para volver a usar el valor de la pantalla más grande.
+4. Comprueba cada tamaño de pantalla en la vista previa del CMS antes de publicar.
+
+![La pestaña de estilo para móviles muestra el margen, el relleno y el redondeo de esquinas.](../../assets/screenshots/guides/device-styling.nl.jpg)

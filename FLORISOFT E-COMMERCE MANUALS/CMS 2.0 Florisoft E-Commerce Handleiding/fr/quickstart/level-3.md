@@ -28,7 +28,7 @@ Créez une page de catalogue avec deux accès à l’assortiment et une grille d
 ## 3. Adapter la disposition à chaque écran
 
 1. En haut de l’éditeur, choisissez l’affichage sur ordinateur et sélectionnez le Layout extérieur. Ouvrez **Disposition**, choisissez **Flexbox** dans **Type de disposition** et une disposition en ligne dans **Direction flex**.
-2. Dans le premier Layout imbriqué, ouvrez **Disposition** et réglez **Largeur de colonne** sur **8**. Pour le second, choisissez **4**.
+2. Dans le premier Layout imbriqué, ouvrez **Disposition** et réglez **Largeur de colonne** sur **8**. Pour le second, choisissez **4**. Réglez la largeur des colonnes sur les deux Layouts imbriqués. Utilisez le réglage de taille pour modifier la largeur du Layout extérieur lui-même.
 3. Réglez chaque Layout imbriqué sur **Flexbox** en colonne pour placer chaque bouton sous le texte ou la photo. Vérifiez dans l’aperçu sur ordinateur que le texte occupe plus de place que la photo.
 4. Choisissez **Mobile**, sélectionnez le Layout extérieur et cliquez sur la flèche vers le bas dans **Direction flex**. Vérifiez que le texte précède la photo. Vérifiez aussi l’espace disponible sur tablette. [Adapter la disposition aux mobiles](../components/basic/layout.md#adapter-la-disposition-aux-mobiles)
 

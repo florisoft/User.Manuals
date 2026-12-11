@@ -60,7 +60,9 @@ Les images montrent **Kolombreedte**, le libellé néerlandais de **Largeur de c
 
 Dans cet exemple, choisissez une ligne **Flexbox**. Réglez le Layout imbriqué avec **Paragraph** sur **8** et celui avec **Image** sur **4**. Le texte occupe ainsi plus de place que l’image. Pour trois cartes de même largeur, essayez une **Grille** avec trois Layouts réglés de la même façon, par exemple sur **4** chacun. Vérifiez leur répartition dans l’aperçu.
 
-**Format** règle la largeur d’un Layout placé directement dans un conteneur, par exemple juste sous la page. Utilisez **Largeur de colonne** sur les Layouts imbriqués pour répartir l’espace *à l’intérieur* de la section.
+Pour un Layout placé directement dans un conteneur, par exemple sous la page, utilisez le réglage de taille. Le réglage de largeur de colonne est désactivé à ce niveau. Sélectionnez un Layout imbriqué pour répartir la largeur dans la section.
+
+![Pour un Layout directement sous la page, la taille est disponible et la largeur de colonne apparaît en grisé.](../../../assets/screenshots/components/layout/direct-width.nl.jpg)
 
 ## Adapter la disposition aux mobiles
 

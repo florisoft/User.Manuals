@@ -62,7 +62,9 @@ Bij **Flexbox** kies je met **Flexrichting** of de onderdelen naast of onder elk
 
 Kies voor dit voorbeeld **Flexbox** in rijrichting. Stel de breedte van de sub-Layout met **Paragraph** in op **8** en die met **Image** op **4**. Zo krijgt de uitleg meer ruimte dan de afbeelding. Probeer voor drie gelijkwaardige kaarten een **Grid** met drie sub-Layouts met dezelfde waarde, bijvoorbeeld **4** per blok. Controleer in de preview hoe de kaarten over de rijen worden verdeeld.
 
-**Formaat** regelt de breedte van een Layout die rechtstreeks in een container staat, bijvoorbeeld direct onder de pagina. Gebruik **Kolombreedte** op de sub-Layouts om de ruimte *binnen* die sectie te verdelen.
+Staat de Layout rechtstreeks in een container, bijvoorbeeld direct onder de pagina? Gebruik **Formaat** voor de breedte van die Layout. **Kolombreedte** is daar uitgeschakeld. Selecteer een sub-Layout om de breedte binnen de sectie te verdelen.
+
+![Bij een Layout direct onder de pagina is Formaat actief en Kolombreedte grijs.](../../../assets/screenshots/components/layout/direct-width.nl.jpg)
 
 ## Een andere indeling op mobiel gebruiken
 

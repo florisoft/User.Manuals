@@ -17,11 +17,10 @@ Usa **Tag** para rellenar un ajuste del componente con un valor de la página. P
 
 ![En los ajustes de Header, Title aparece seleccionado en Tag.](../../assets/screenshots/components/header/tag-title.en.jpg)
 
-## Añadir una imagen de blog con enlace en la página de inicio
+## Añadir un enlace a la imagen de una tarjeta
 
-1. Elige la imagen en los ajustes de la [página del blog](../pages/blog.md) y comprueba la URL de la entrada.
-2. Abre la plantilla de tarjeta que utiliza el [componente Blog](../components/advanced/blog.md) en la página de inicio. Selecciona el **Layout** que hará de imagen con enlace.
-3. Abre la pestaña con el icono de engranaje y elige en **Tag** tanto la etiqueta de imagen como la de enlace.
-4. Revisa la lista del blog en la página de inicio en la vista previa del CMS. La etiqueta de imagen muestra la imagen de la entrada. La de enlace hace que puedas pulsar todo el Layout para abrir la URL de esa misma entrada. Pulsa la imagen para comprobarlo.
-
-Si el componente Blog muestra varias entradas, la misma plantilla utiliza la imagen y el destino de cada una.
+1. Abre los ajustes de la subpágina. Elige su imagen y comprueba su dirección web.
+2. Abre la plantilla de tarjeta que elegiste en [Overview](../components/advanced/overview.md). Selecciona el **Layout** al que quieras añadir el enlace.
+3. En **Tag**, asigna al Layout la etiqueta de imagen y la de enlace.
+4. En la vista previa del CMS, comprueba que la tarjeta muestra la imagen de la subpágina correcta. En el modo de edición, no puedes abrir el enlace de la tarjeta.
+5. Una vez publicadas la página de resumen y sus subpáginas, abre el resumen en la tienda. Pulsa la tarjeta para comprobar su destino.

@@ -8,6 +8,6 @@ Use form tracking to check which form events the CMS has received.
 2. Find the relevant form or event in the list.
 3. Open the submission details to check which form it belongs to.
 
-![Open form tracking from the CMS section (2).](../../assets/screenshots/guides/menu.nl.png)
+![Open form tracking from the CMS section.](../../assets/screenshots/guides/menu-current.nl.jpg)
 
-Open form tracking from the CMS section (2).
+Open form tracking from the CMS section.

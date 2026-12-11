@@ -9,4 +9,4 @@ Beim Speichern sichern Sie Ihre Arbeit im CMS. Mit der Live-Veröffentlichung we
 3. Klicken Sie zur Veröffentlichung auf die Wolke mit dem Aufwärtspfeil, sobald die gewünschten Änderungen bereit sind. Lesen Sie, welche Änderungen der Dialog enthält, und wählen Sie die passende Option für Entwurf oder Veröffentlichung.
 4. Öffnen Sie nach der Live-Veröffentlichung die Seite im Webshop und prüfen Sie, was Besucher sehen. In der Änderungsliste des CMS können Sie nachsehen, was noch aussteht oder bereits verarbeitet wurde.
 
-![Der Eintrag für ausstehende Änderungen steht unter Content management (CMS) (2).](../../assets/screenshots/guides/menu.nl.png)
+![Der Eintrag für ausstehende Änderungen steht unter Content management (CMS).](../../assets/screenshots/guides/menu-current.nl.jpg)

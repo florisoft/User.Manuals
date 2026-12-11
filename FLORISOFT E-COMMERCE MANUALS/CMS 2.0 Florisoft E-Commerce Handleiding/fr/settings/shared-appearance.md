@@ -8,4 +8,4 @@ Les styles partagés donnent une apparence cohérente aux composants. Une modifi
 2. Si vous gérez des tableaux de bord, ouvrez leurs groupes de couleurs (**Dashboard kleurgroepen** en néerlandais) pour consulter les palettes.
 3. Vérifiez quels éléments utilisent le style ou le groupe avant de le modifier. Après la modification, contrôlez les utilisations importantes dans l’aperçu du CMS.
 
-![Les styles de composants et les groupes de couleurs de tableaux de bord figurent dans la rubrique CMS (2).](../../assets/screenshots/guides/menu.nl.png)
+![Les styles de composants et les groupes de couleurs de tableaux de bord figurent dans la rubrique CMS.](../../assets/screenshots/guides/menu-current.nl.jpg)

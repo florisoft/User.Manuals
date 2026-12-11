@@ -9,6 +9,6 @@ Met opslaan bewaar je je werk in het CMS. Met live publiceren maak je de gekozen
 3. Kies **Publiceren**, het wolkpictogram met een pijl omhoog, als de juiste wijzigingen gereed zijn. Lees in het venster wat er wordt meegenomen en kies alleen een concept- of publicatieoptie die je bedoelt.
 4. Open na live publiceren de pagina in de webshop en controleer wat een bezoeker ziet. Kijk bij twijfel in het wijzigingenoverzicht van het CMS welke versie klaarstaat of is verwerkt.
 
-![Bij Niet-opgeslagen wijzigingen zie je het wijzigingsoverzicht. De menu-ingang staat onder Content management (CMS) (2).](../../assets/screenshots/guides/menu.nl.png)
+![Bij Niet-opgeslagen wijzigingen zie je het wijzigingsoverzicht. De menu-ingang staat onder Content management (CMS).](../../assets/screenshots/guides/menu-current.nl.jpg)
 
-Bij **Niet-opgeslagen wijzigingen** zie je het wijzigingsoverzicht. De menu-ingang staat onder **Content management (CMS)** (2).
+Bij **Niet-opgeslagen wijzigingen** zie je het wijzigingsoverzicht. De menu-ingang staat onder **Content management (CMS)**.

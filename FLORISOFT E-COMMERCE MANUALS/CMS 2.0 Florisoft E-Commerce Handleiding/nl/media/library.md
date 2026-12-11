@@ -9,9 +9,9 @@ In **Media** vind je bestanden voor gebruik op pagina’s, zoals afbeeldingen en
 3. Open de pagina in de CMS-editor en selecteer een onderdeel dat een bestand gebruikt, bijvoorbeeld [Image](../components/media/image.md).
 4. Kies het bestand in de editor. Bekijk in de preview of het beeld scherp is en goed in de pagina past.
 
-![Open het menu (1) en kies Media in het CMS-gedeelte (2).](../../assets/screenshots/guides/menu.nl.png)
+![Media staat in het Nederlandstalige CMS-menu.](../../assets/screenshots/guides/menu-current.nl.jpg)
 
-Open het menu (1) en kies **Media** in het CMS-gedeelte (2).
+Open het menu en kies **Media** in het CMS-gedeelte.
 
 ## Een afbeelding bewerken
 

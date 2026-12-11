@@ -9,7 +9,7 @@ Dans **Médias**, retrouvez les fichiers que vous pouvez utiliser sur vos pages,
 3. Ouvrez la page dans l’éditeur du CMS et sélectionnez un composant qui utilise un fichier, par exemple [Image](../components/media/image.md).
 4. Sélectionnez le fichier dans l’éditeur. Vérifiez dans l’aperçu que l’image est nette et convient à la page.
 
-![Ouvrez le menu (1), puis choisissez les médias dans la rubrique CMS (2).](../../assets/screenshots/guides/menu.nl.png)
+![Media figure dans le menu du CMS en néerlandais.](../../assets/screenshots/guides/menu-current.nl.jpg)
 
 ## Modifier une image
 

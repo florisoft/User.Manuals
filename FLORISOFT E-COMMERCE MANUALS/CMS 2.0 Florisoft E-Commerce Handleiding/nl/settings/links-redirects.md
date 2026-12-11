@@ -9,6 +9,6 @@ Een link brengt een bezoeker naar een bestemming. Een doorverwijzing stuurt iema
 3. Controleer bij een redirect het oude én het nieuwe adres. Laat wijzigingen beoordelen als ze veel pagina’s of bezoekers kunnen raken.
 4. Open de link of het oude adres buiten de CMS-editor in een browservenster. Controleer waar de bezoeker uitkomt.
 
-![De ingangen Links en Redirects staan in het CMS-gedeelte (2).](../../assets/screenshots/guides/menu.nl.png)
+![De ingangen Links en Redirects staan in het CMS-gedeelte.](../../assets/screenshots/guides/menu-current.nl.jpg)
 
-De ingangen **Links** en **Redirects** staan in het CMS-gedeelte (2).
+De ingangen **Links** en **Redirects** staan in het CMS-gedeelte.

@@ -9,4 +9,4 @@ Un lien mène le visiteur à une destination. Une redirection renvoie automatiqu
 3. Pour une redirection, vérifiez l’ancienne et la nouvelle adresse. Faites vérifier les modifications si elles touchent beaucoup de pages ou de visiteurs.
 4. Ouvrez le lien ou l’ancienne adresse dans un navigateur, en dehors de l’éditeur du CMS. Vérifiez la destination du visiteur.
 
-![Links et Redirects apparaissent dans la rubrique CMS (2).](../../assets/screenshots/guides/menu.nl.png)
+![Links et Redirects apparaissent dans la rubrique CMS.](../../assets/screenshots/guides/menu-current.nl.jpg)

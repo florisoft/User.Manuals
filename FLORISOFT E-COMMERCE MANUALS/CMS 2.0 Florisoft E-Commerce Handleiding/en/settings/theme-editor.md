@@ -20,6 +20,15 @@ Link a component to a theme color in the component’s color picker. The compone
 
 Use **Set as default** to choose which theme the storefront uses by default.
 
+## Download and upload theme settings
+
+From the palette panel, open the advanced theme options to go to the full theme editor. Use the full editor for both downloads and uploads.
+
+1. Select the theme whose settings you want to keep.
+2. Choose **Download theme configuration**. Keep the downloaded `.json` file.
+3. To apply the file, select the theme you want to update. Choose **Upload theme configuration** and select the `.json` file.
+4. The upload updates the selected theme’s settings. Open a storefront page that uses the theme and check its appearance, including the brand colors.
+
 ## Set the default theme
 
 1. Open the theme editor and go to the advanced theme options.

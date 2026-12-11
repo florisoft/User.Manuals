@@ -9,4 +9,4 @@ Un enlace lleva al visitante a un destino. Una redirección envía automáticame
 3. Si es una redirección, comprueba tanto la dirección anterior como la nueva. Pide que revisen el cambio si puede afectar a muchas páginas o visitantes.
 4. Abre el enlace o la dirección antigua en el navegador, fuera del editor del CMS, y comprueba a dónde lleva.
 
-![Links y Redirects están en la sección del CMS (2).](../../assets/screenshots/guides/menu.nl.png)
+![Links y Redirects están en la sección del CMS.](../../assets/screenshots/guides/menu-current.nl.jpg)

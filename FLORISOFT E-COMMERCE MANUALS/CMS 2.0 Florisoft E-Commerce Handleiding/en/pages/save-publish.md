@@ -9,6 +9,6 @@ Saving keeps your work in the CMS. Publishing live makes the selected changes vi
 3. Use the publish button, shown as a cloud with an upward arrow, when the right changes are ready. Read what the dialog includes and choose the intended draft or publish option.
 4. After publishing live, open the storefront page and check what a visitor sees. If you are unsure about its status, check the changes list in the CMS.
 
-![The pending changes entry is under Content management (CMS) (2).](../../assets/screenshots/guides/menu.nl.png)
+![The pending changes entry is under Content management (CMS).](../../assets/screenshots/guides/menu-current.nl.jpg)
 
-The pending changes entry is under **Content management (CMS)** (2).
+The pending changes entry is under **Content management (CMS)**.

@@ -20,6 +20,15 @@ Je kunt een onderdeel aan een themakleur koppelen via de kleurkiezer van het ond
 
 Met **Instellen als standaard** bepaal je welk thema de webshop standaard gebruikt.
 
+## Thema-instellingen downloaden en uploaden
+
+Open vanuit het paletvenster **Geavanceerde thema opties**. Daarmee open je de volledige thema-editor. Gebruik die voor zowel downloaden als uploaden.
+
+1. Kies bij **Thema selecteren** het thema waarvan je de instellingen wilt bewaren.
+2. Kies **Thema-configuratie downloaden**. Bewaar het gedownloade `.json`-bestand.
+3. Wil je het bestand toepassen? Selecteer het thema dat je wilt bijwerken. Kies **Thema-configuratie uploaden** en selecteer het `.json`-bestand.
+4. Met de upload werk je de instellingen van het geselecteerde thema bij. Bekijk daarna in de webshop een pagina die dat thema gebruikt en controleer de huisstijl, bijvoorbeeld de kleuren.
+
 ## Het standaardthema instellen
 
 1. Open de thema-editor en klik op **Geavanceerde thema opties**.

@@ -9,6 +9,6 @@ A link takes a visitor to a destination. A redirect automatically sends someone 
 3. For a redirect, check both the old and the new address. Have changes reviewed if they could affect many pages or visitors.
 4. Open the link or old address in a browser outside the CMS editor. Check where it takes the visitor.
 
-![Links and Redirects are in the CMS section (2).](../../assets/screenshots/guides/menu.nl.png)
+![Links and Redirects are in the CMS section.](../../assets/screenshots/guides/menu-current.nl.jpg)
 
-**Links** and **Redirects** are in the CMS section (2).
+**Links** and **Redirects** are in the CMS section.

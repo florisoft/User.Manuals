@@ -20,6 +20,15 @@ In der Farbauswahl einer Komponente können Sie ihr eine Theme-Farbe zuweisen. �
 
 Über die Einstellung für das Standard-Theme legen Sie fest, welches Theme der Webshop standardmäßig verwendet.
 
+## Theme-Einstellungen herunterladen und hochladen
+
+Öffnen Sie im Palettenfenster die erweiterten Theme-Optionen. Damit gelangen Sie zum vollständigen Theme-Editor. Verwenden Sie ihn zum Herunter- und Hochladen.
+
+1. Wählen Sie das Theme aus, dessen Einstellungen Sie sichern möchten.
+2. Wählen Sie **Theme-Konfiguration herunterladen**. Bewahren Sie die heruntergeladene `.json`-Datei auf.
+3. Um die Datei anzuwenden, wählen Sie das Theme aus, das Sie aktualisieren möchten. Klicken Sie auf **Theme-Konfiguration hochladen** und wählen Sie die `.json`-Datei aus.
+4. Der Upload aktualisiert die Einstellungen des ausgewählten Themes. Öffnen Sie anschließend eine Webshop-Seite, die das Theme verwendet, und prüfen Sie das Erscheinungsbild, etwa die Farben.
+
 ## Das Standard-Theme festlegen
 
 1. Öffnen Sie den Theme-Editor und wechseln Sie zu den erweiterten Theme-Einstellungen.

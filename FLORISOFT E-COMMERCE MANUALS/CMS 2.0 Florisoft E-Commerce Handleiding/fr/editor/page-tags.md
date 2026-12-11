@@ -17,11 +17,10 @@ Utilisez **Tag** pour renseigner un réglage de composant avec une valeur de la 
 
 ![Dans les réglages de Header, Title est sélectionné sous Tag.](../../assets/screenshots/components/header/tag-title.en.jpg)
 
-## Ajouter une image de blog cliquable sur la page d’accueil
+## Rendre cliquable l’image d’une carte
 
-1. Choisissez l’image dans les paramètres de la [page de blog](../pages/blog.md) et vérifiez l’URL de l’article.
-2. Ouvrez le modèle de la carte d’article utilisé par le [composant Blog](../components/advanced/blog.md) sur votre page d’accueil. Sélectionnez le **Layout** qui doit servir d’image cliquable.
-3. Ouvrez l’onglet avec l’icône d’engrenage. Sous **Tag**, choisissez à la fois le tag d’image et le tag de lien.
-4. Consultez la liste de blog sur la page d’accueil dans l’aperçu du CMS. Le tag d’image reprend la photo de l’article. Le tag de lien rend tout le Layout cliquable et ouvre l’URL du même article. Cliquez sur l’image pour vérifier.
-
-Si le composant Blog affiche plusieurs articles, le même modèle utilise l’image et la destination propres à chacun.
+1. Ouvrez les paramètres de la sous-page. Choisissez son image et vérifiez son adresse web.
+2. Dans les modèles, ouvrez le modèle de carte choisi dans [Overview](../components/advanced/overview.md). Sélectionnez le **Layout** à rendre cliquable.
+3. Sous **Tag**, attribuez à ce Layout le tag d’image et le tag de lien.
+4. Dans l’aperçu du CMS, vérifiez que la carte affiche l’image de la bonne sous-page. En mode édition, vous ne pouvez pas suivre le lien de la carte.
+5. Une fois la page de récapitulatif et les sous-pages publiées, ouvrez le récapitulatif dans la boutique. Cliquez sur la carte pour vérifier sa destination.

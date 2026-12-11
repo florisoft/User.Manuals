@@ -17,3 +17,12 @@ Adjust a component’s color, size, or spacing. The available settings depend on
 4. Check the color and readability in the preview.
 
 ![Three swatches under Theme colors. The third theme color is the white swatch on the right.](../../assets/screenshots/guides/theme-colors.en.png)
+
+## Set margins, padding, and corner rounding by device
+
+1. Select the component in **Navigator** and open the styling tab with the palette icon.
+2. Choose **Desktop** and set the base styles. Then select **Tablet** or **Mobile** to adjust styles for that screen size.
+3. Open **Margin** for space outside the component, **Padding** for space inside it, or the corner rounding setting for rounded corners. Use the trash icon next to a device value to inherit the setting from the larger screen again.
+4. Check each screen size in the CMS preview before publishing.
+
+![The Dutch mobile styling tab shows Margin, Padding, and corner rounding.](../../assets/screenshots/guides/device-styling.nl.jpg)

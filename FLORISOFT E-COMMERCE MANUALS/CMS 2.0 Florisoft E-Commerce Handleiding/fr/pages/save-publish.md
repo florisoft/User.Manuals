@@ -9,4 +9,4 @@ Enregistrer conserve votre travail dans le CMS. Publier dans la boutique rend le
 3. Lorsque les bons changements sont prêts, utilisez le bouton de publication (nuage avec une flèche vers le haut). Lisez ce que la fenêtre inclut et choisissez l’option de brouillon ou de publication voulue.
 4. Après la mise en ligne, ouvrez la page dans la boutique pour vérifier ce que voient les visiteurs. En cas de doute sur l’état de publication, consultez la liste des changements dans le CMS.
 
-![Dans le menu, les changements en attente se trouvent sous Content management (CMS) (2).](../../assets/screenshots/guides/menu.nl.png)
+![Dans le menu, les changements en attente se trouvent sous Content management (CMS).](../../assets/screenshots/guides/menu-current.nl.jpg)

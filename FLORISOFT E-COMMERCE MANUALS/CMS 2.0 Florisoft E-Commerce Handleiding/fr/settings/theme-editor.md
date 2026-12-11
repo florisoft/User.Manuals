@@ -20,6 +20,15 @@ Dans le sélecteur de couleurs d’un composant, vous pouvez lui attribuer une c
 
 Utilisez l’option de thème par défaut pour choisir le thème que la boutique utilise par défaut.
 
+## Télécharger et importer les réglages d’un thème
+
+Dans le panneau de la palette, ouvrez les options avancées du thème pour accéder à l’éditeur de thème complet. Utilisez cet éditeur pour le téléchargement et l’importation.
+
+1. Sélectionnez le thème dont vous souhaitez conserver les réglages.
+2. Cliquez sur le bouton de téléchargement de la configuration du thème. Conservez le fichier `.json` téléchargé.
+3. Pour appliquer le fichier, sélectionnez le thème à mettre à jour. Cliquez sur le bouton d’importation de la configuration du thème et sélectionnez le fichier `.json`.
+4. L’importation met à jour les réglages du thème sélectionné. Ouvrez ensuite une page de la boutique qui utilise ce thème et vérifiez son apparence, notamment les couleurs.
+
 ## Définir le thème par défaut
 
 1. Ouvrez l’éditeur de thème et accédez aux options avancées.

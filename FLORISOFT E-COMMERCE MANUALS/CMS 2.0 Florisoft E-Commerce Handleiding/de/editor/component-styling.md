@@ -17,3 +17,12 @@
 4. Prüfen Sie die Farbe und Lesbarkeit in der Vorschau.
 
 ![Unter Theme colors stehen drei Farbfelder. Das weiße Feld ganz rechts ist die dritte Theme-Farbe.](../../assets/screenshots/guides/theme-colors.en.png)
+
+## Außenabstand, Innenabstand und abgerundete Ecken pro Gerät einstellen
+
+1. Wählen Sie die Komponente im **Navigator** und öffnen Sie die Gestaltung mit dem Palettensymbol.
+2. Wählen Sie **Desktop** und stellen Sie die Grundgestaltung ein. Wählen Sie danach **Tablet** oder **Mobile**, um sie für diese Bildschirmgröße anzupassen.
+3. Öffnen Sie den Außenabstand für Platz außerhalb und den Innenabstand für Platz innerhalb der Komponente. Mit der Eckenrundung ändern Sie die Form der Ecken. Über das Papierkorbsymbol beim Gerätewert übernehmen Sie wieder die Einstellung des größeren Bildschirms.
+4. Prüfen Sie vor der Veröffentlichung jede Bildschirmgröße in der CMS-Vorschau.
+
+![Die mobile Gestaltung im niederländischen Editor zeigt Außenabstand, Innenabstand und Eckenrundung.](../../assets/screenshots/guides/device-styling.nl.jpg)

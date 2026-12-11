@@ -8,6 +8,6 @@ Gebruik **Formulierregistratie** om te controleren welke formuliergebeurtenissen
 2. Zoek in het overzicht naar het betreffende formulier of de gebeurtenis.
 3. Open de details van de inzending om te controleren bij welk formulier die hoort.
 
-![Open Formulierregistratie via het CMS-gedeelte (2).](../../assets/screenshots/guides/menu.nl.png)
+![Open Formulierregistratie via het CMS-gedeelte.](../../assets/screenshots/guides/menu-current.nl.jpg)
 
-Open **Formulierregistratie** via het CMS-gedeelte (2).
+Open **Formulierregistratie** via het CMS-gedeelte.

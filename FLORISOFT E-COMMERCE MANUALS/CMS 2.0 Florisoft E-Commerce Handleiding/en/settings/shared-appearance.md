@@ -8,6 +8,6 @@ Shared styles help keep components consistent. A change can appear in more than 
 2. Choose dashboard color groups (**Dashboard kleurgroepen**) to review the available palettes if you manage dashboards.
 3. Check which items use the style or color group before changing it. After a change, preview each important use.
 
-![Component styles and dashboard color groups are in the CMS section (2).](../../assets/screenshots/guides/menu.nl.png)
+![Component styles and dashboard color groups are in the CMS section.](../../assets/screenshots/guides/menu-current.nl.jpg)
 
-Component styles and dashboard color groups are in the CMS section (2).
+Component styles and dashboard color groups are in the CMS section.

@@ -8,4 +8,4 @@ Los estilos compartidos mantienen la coherencia entre componentes. Un cambio se 
 2. Si gestionas paneles, abre sus grupos de colores (**Dashboard kleurgroepen** en neerlandés) para consultar las paletas disponibles.
 3. Antes de cambiar un estilo o grupo, revisa qué elementos lo usan. Después, comprueba en la vista previa del CMS los usos más importantes.
 
-![Los estilos de componentes y grupos de colores de paneles están en la sección del CMS (2).](../../assets/screenshots/guides/menu.nl.png)
+![Los estilos de componentes y grupos de colores de paneles están en la sección del CMS.](../../assets/screenshots/guides/menu-current.nl.jpg)

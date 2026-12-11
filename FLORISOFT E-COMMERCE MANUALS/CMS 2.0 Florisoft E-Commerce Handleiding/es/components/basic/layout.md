@@ -60,7 +60,9 @@ Las imágenes muestran **Kolombreedte**, el nombre de **Ancho de columna** en ne
 
 Para este ejemplo, usa **Flexbox** en fila. Pon **8** en el Layout anidado que contiene **Paragraph** y **4** en el que contiene **Image**. Así la explicación tiene más espacio. Para tres tarjetas iguales, prueba una **Cuadrícula** con tres Layouts anidados del mismo valor, por ejemplo **4** cada uno. Revisa en la vista previa cómo se reparten por filas.
 
-**Tamaño** controla la anchura de un Layout que está directamente en un contenedor, por ejemplo justo debajo de la página. Usa **Ancho de columna** en los Layouts anidados para repartir el espacio *dentro* de la sección.
+Para un Layout que está directamente en un contenedor, por ejemplo debajo de la página, usa el ajuste de tamaño. El ancho de columna está desactivado en ese nivel. Selecciona un Layout anidado para repartir el ancho dentro de la sección.
+
+![Para un Layout directamente debajo de la página, el tamaño está disponible y el ancho de columna aparece atenuado.](../../../assets/screenshots/components/layout/direct-width.nl.jpg)
 
 ## Adaptar la disposición a móviles
 

@@ -8,4 +8,4 @@ In der Formularverfolgung sehen Sie, welche Formularereignisse das CMS empfangen
 2. Suchen Sie das betreffende Formular oder Ereignis in der Liste.
 3. Öffnen Sie die Details zur Übermittlung und prüfen Sie, zu welchem Formular sie gehört.
 
-![Öffnen Sie die Formularverfolgung im CMS-Bereich (2).](../../assets/screenshots/guides/menu.nl.png)
+![Öffnen Sie die Formularverfolgung im CMS-Bereich.](../../assets/screenshots/guides/menu-current.nl.jpg)

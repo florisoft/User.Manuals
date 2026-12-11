@@ -28,7 +28,7 @@ Maak een assortimenthomepage met twee ingangen en een raster met uitgelichte pro
 ## 3. Stel de indeling in per schermformaat
 
 1. Kies **Desktop** bovenaan de editor en selecteer de buitenste Layout. Open **Indeling**, stel **Indelingstype** in op **Flexbox** en kies bij **Flexrichting** de rijrichting.
-2. Selecteer de eerste sub-Layout en open **Indeling**. Zet **Kolombreedte** op **8**. Zet die van de tweede sub-Layout op **4**.
+2. Selecteer de eerste sub-Layout en open **Indeling**. Zet **Kolombreedte** op **8**. Zet die van de tweede sub-Layout op **4**. Stel de breedte in op de twee sub-Layouts. Gebruik **Formaat** als je de breedte van de buitenste Layout zelf wilt aanpassen.
 3. Stel voor beide sub-Layouts **Flexbox** en de kolomrichting in, zodat elke knop onder zijn eigen tekst of foto staat. Controleer in de desktoppreview of het tekstblok meer ruimte krijgt dan het fotoblok.
 4. Kies **Mobile**, selecteer opnieuw de buitenste Layout en kies bij **Flexrichting** de kolomrichting met het pijltje omlaag. Controleer of het tekstblok boven het fotoblok komt te staan. Kijk ook bij **Tablet** of beide blokken genoeg ruimte hebben. [Een andere indeling op mobiel gebruiken](../components/basic/layout.md#een-andere-indeling-op-mobiel-gebruiken)
 

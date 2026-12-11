@@ -8,4 +8,4 @@ Gemeinsame Stile sorgen für ein einheitliches Erscheinungsbild. Änderungen kö
 2. Wenn Sie Dashboards verwalten, öffnen Sie die Farbgruppen dafür (**Dashboard kleurgroepen**) und prüfen Sie die verfügbaren Farbpaletten.
 3. Prüfen Sie vor einer Änderung, welche Elemente den Stil oder die Farbgruppe verwenden. Sehen Sie sich danach die wichtigsten betroffenen Elemente in der Vorschau an.
 
-![Komponentenstile und Dashboard-Farbgruppen stehen im CMS-Bereich (2).](../../assets/screenshots/guides/menu.nl.png)
+![Komponentenstile und Dashboard-Farbgruppen stehen im CMS-Bereich.](../../assets/screenshots/guides/menu-current.nl.jpg)

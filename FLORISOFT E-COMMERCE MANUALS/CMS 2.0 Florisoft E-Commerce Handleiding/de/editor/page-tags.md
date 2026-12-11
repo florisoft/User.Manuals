@@ -17,11 +17,10 @@ Mit **Tag** übernehmen Sie Werte aus den Seiteneinstellungen in eine Komponente
 
 ![In den Header-Einstellungen ist unter Tag der Wert Title ausgewählt.](../../assets/screenshots/components/header/tag-title.en.jpg)
 
-## Ein anklickbares Blogbild zur Startseite hinzufügen
+## Ein Kartenbild anklickbar machen
 
-1. Legen Sie in den Einstellungen Ihrer [Blogseite](../pages/blog.md) das Bild fest und prüfen Sie die URL des Beitrags.
-2. Öffnen Sie das Template für die Beitragskarte, das die [Blog-Komponente](../components/advanced/blog.md) auf der Startseite verwendet. Wählen Sie das **Layout** aus, das das anklickbare Bild enthalten soll.
-3. Öffnen Sie die Registerkarte mit dem Zahnradsymbol und wählen Sie unter **Tag** sowohl **Image** als auch **Link**.
-4. Prüfen Sie die Blogübersicht Ihrer Startseite in der CMS-Vorschau. **Image** zeigt das Bild des Beitrags. **Link** macht das gesamte Layout anklickbar und führt zur URL desselben Beitrags. Klicken Sie zur Kontrolle auf das Bild.
-
-Zeigt die Blog-Komponente mehrere Beiträge, verwendet dasselbe Template Bild und Link des jeweiligen Beitrags.
+1. Öffnen Sie die Einstellungen der Unterseite. Legen Sie ihr Bild fest und prüfen Sie die Webadresse.
+2. Öffnen Sie unter **Templates** das in [Overview](../components/advanced/overview.md) ausgewählte Karten-Template. Wählen Sie das **Layout**, das anklickbar sein soll.
+3. Weisen Sie dem Layout unter **Tag** sowohl **Image** als auch **Link** zu.
+4. Prüfen Sie in der CMS-Vorschau, ob die Karte das Bild der richtigen Unterseite zeigt. Im Bearbeitungsmodus können Sie dem Link der Karte nicht folgen.
+5. Öffnen Sie die Übersicht im Webshop, sobald die Übersichtsseite und ihre Unterseiten veröffentlicht sind. Klicken Sie auf die Karte und prüfen Sie das Linkziel.

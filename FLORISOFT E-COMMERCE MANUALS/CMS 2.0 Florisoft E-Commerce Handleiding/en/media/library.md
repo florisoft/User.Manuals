@@ -9,9 +9,9 @@
 3. Open the page in the CMS editor and select a component that uses a file, such as [Image](../components/media/image.md).
 4. Select the file in the editor. In the preview, check that the image is clear and fits the page.
 
-![Open the menu (1) and choose Media in the CMS section (2).](../../assets/screenshots/guides/menu.nl.png)
+![Media is visible in the Dutch CMS menu.](../../assets/screenshots/guides/menu-current.nl.jpg)
 
-Open the menu (1) and choose **Media** in the CMS section (2).
+Open the menu and choose **Media** in the CMS section.
 
 ## Edit an image
 

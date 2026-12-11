@@ -8,4 +8,4 @@ Le suivi permet de vérifier les événements de formulaire que le CMS a reçus.
 2. Retrouvez le formulaire ou l’événement dans la liste.
 3. Ouvrez les détails de l’envoi pour vérifier à quel formulaire il correspond.
 
-![Le suivi des formulaires se trouve dans la rubrique CMS (2).](../../assets/screenshots/guides/menu.nl.png)
+![Le suivi des formulaires se trouve dans la rubrique CMS.](../../assets/screenshots/guides/menu-current.nl.jpg)

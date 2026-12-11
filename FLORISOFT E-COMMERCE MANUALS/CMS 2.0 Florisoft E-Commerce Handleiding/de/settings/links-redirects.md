@@ -9,4 +9,4 @@ Ein Link führt Besucher zu einem Ziel. Eine Weiterleitung leitet Aufrufe einer 
 3. Prüfen Sie bei einer Weiterleitung die alte und die neue Adresse. Lassen Sie Änderungen prüfen, wenn sie viele Seiten oder Besucher betreffen könnten.
 4. Öffnen Sie den Link oder die alte Adresse außerhalb des CMS-Editors im Browser. Prüfen Sie, wohin Besucher gelangen.
 
-![Links und Redirects befinden sich im CMS-Bereich (2).](../../assets/screenshots/guides/menu.nl.png)
+![Links und Redirects befinden sich im CMS-Bereich.](../../assets/screenshots/guides/menu-current.nl.jpg)

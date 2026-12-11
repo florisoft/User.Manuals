@@ -20,6 +20,15 @@ En el selector de color de un componente puedes asignarle un color del tema. El 
 
 Usa la opción para establecer el tema predeterminado si quieres cambiar el tema que utiliza la tienda por defecto.
 
+## Descargar y subir los ajustes de un tema
+
+En el panel de la paleta, abre las opciones avanzadas del tema para acceder al editor de temas completo. Usa ese editor para descargar y subir archivos.
+
+1. Selecciona el tema cuyos ajustes quieres conservar.
+2. Pulsa el botón para descargar la configuración del tema. Guarda el archivo `.json` descargado.
+3. Para aplicar el archivo, selecciona el tema que quieres actualizar. Pulsa el botón para subir la configuración del tema y selecciona el archivo `.json`.
+4. Al subir el archivo se actualizan los ajustes del tema seleccionado. Abre después una página de la tienda que use ese tema y comprueba su aspecto, incluidos los colores.
+
 ## Establecer el tema predeterminado
 
 1. Abre el editor de temas y entra en las opciones avanzadas.

@@ -64,7 +64,9 @@ The screenshots show **Kolombreedte**, the Dutch label for **Column width**.
 
 For this example, use a **Flexbox** row. Set the nested Layout with **Paragraph** to **8** and the one with **Image** to **4**. This gives the explanation more room than the image. For three equal cards, try a **Grid** with three nested Layouts set to the same value, such as **4** each. Check in the preview how the cards are distributed across rows.
 
-**Size** controls the width of a Layout placed directly in a container, such as immediately under the page. Use **Column width** on nested Layouts to divide the space *inside* the section.
+For a Layout directly inside a container, such as directly under the page, use **Size** to set its width. **Column width** is disabled at that level. Select a nested Layout to distribute the width within the section.
+
+![In the Dutch editor, Size is enabled and Column width is dimmed for a Layout directly under the page.](../../../assets/screenshots/components/layout/direct-width.nl.jpg)
 
 ## Use a different layout on mobile
 

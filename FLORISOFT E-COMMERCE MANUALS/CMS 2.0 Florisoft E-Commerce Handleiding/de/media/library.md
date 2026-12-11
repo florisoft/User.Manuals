@@ -9,7 +9,7 @@ Unter **Media** finden Sie Dateien, die Sie auf Seiten verwenden können, etwa B
 3. Öffnen Sie die Seite im CMS-Editor und wählen Sie eine Komponente, die eine Datei verwendet, etwa [Image](../components/media/image.md).
 4. Wählen Sie die Datei im Editor. Prüfen Sie in der Vorschau, ob das Bild scharf ist und zur Seite passt.
 
-![Öffnen Sie das Menü (1) und wählen Sie Media im CMS-Bereich (2).](../../assets/screenshots/guides/menu.nl.png)
+![Media steht im niederländischen CMS-Menü.](../../assets/screenshots/guides/menu-current.nl.jpg)
 
 ## Ein Bild bearbeiten
 
