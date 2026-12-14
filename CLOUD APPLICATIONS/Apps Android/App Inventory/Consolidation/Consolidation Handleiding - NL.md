@@ -136,13 +136,13 @@ Kiest u een andere verkoopeenheid, dan gebruikt Consolidation de bijbehorende in
 
 ## Stap 5 — Kwaliteitsissues registreren (optioneel)
 
-Vindt u bij controle beschadigingen of afwijkingen, registreer dit als kwaliteitsissue:
+Ziet u bij de controle beschadigingen of andere afwijkingen? U kunt deze vanuit Consolidation registreren als uw gebruiker toegang heeft tot **Quality Issue Registration** en `QualityIssue_Authorization` is ingeschakeld.
 
 - `QualityIssue_Authorization`: stel wie issues mag registreren.
 - `QualityIssue_CustomerCode`: koppel issues aan een klantcode indien nodig.
 - `QualityIssue_Reasons`: gebruik de vooringestelde redenlijst.
 
-Open het quality-issue dialoog, kies een reden, voer een hoeveelheid in en bewaar de melding.
+Open de kwaliteitsregistratie voor de betreffende partij. Kies een reden, vul het afwijkende aantal in en bevestig de registratie. U keert terug naar Consolidation. Controleer daar de bijgewerkte voorraad.
 
 
 Zorg dat alleen bevoegde medewerkers de autorisatie hebben om issues te registreren; als de autorisatie uit staat kunnen gebruikers geen kwaliteitsissues registreren via de app. Als er geen speciale klantcode voor quality-issues is ingesteld, wordt de standaard klantcode voor voorraadmutaties gebruikt — vul aparte codes in wanneer u kwaliteitsproblemen apart wilt boeken (bijv. 'WASTE'). De lijst met beschikbare redenen wordt centraal beheerd en is verplicht bij registratie.

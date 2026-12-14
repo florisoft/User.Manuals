@@ -135,13 +135,13 @@ When you choose another sales unit, Consolidation uses the corresponding parcel 
 
 ## Step 5 - Record quality issues (optional)
 
-If you find damage or discrepancies during the check, record them as a quality issue:
+If you find damage or other discrepancies during the check, you can record them in Consolidation when your account has access to **Quality Issue Registration** and `QualityIssue_Authorization` is enabled.
 
 - `QualityIssue_Authorization`: defines who may record issues.
 - `QualityIssue_CustomerCode`: links issues to a customer code if needed.
 - `QualityIssue_Reasons`: uses the predefined reason list.
 
-Open the quality issue dialog, choose a reason, enter a quantity, and save the issue.
+Open the quality issue form for the affected stock item. Select a reason, enter the affected quantity and confirm the registration. When you return to Consolidation, check the updated stock quantity.
 
 Make sure only authorized employees have permission to record issues. If authorization is disabled, users cannot record quality issues through the app. If no special customer code for quality issues is configured, the default customer code for stock mutations is used. Enter separate codes when you want to post quality problems separately, for example 'WASTE'. The list of available reasons is managed centrally and is mandatory when registering an issue.
 
