@@ -115,7 +115,11 @@ Met `StockMutationSettings_ReducePickItemsOnStockDecrease` bepaalt u of Consolid
 
 Als deze policy aan staat, wordt eerst de vrije voorraad verwerkt. Een resterend tekort wordt vervolgens verdeeld over geschikte open pickorders van dezelfde V-partij, van nieuw naar oud. Alleen pickorders met een voorraadcode uit `Backoffice_Logistics_Stock_Counting_OrderPickStockCodes` komen in aanmerking. Pickorders van debiteuren waarvoor **Pickorders niet meetellen in voorraad opname** aan staat, worden overgeslagen.
 
-Voor iedere pickorder die hierdoor wordt verlaagd, maakt de app een verdeelcontrole aan. Stel daarom een geldige `Apps_Inventory_StockCorrectionExceptionReasonId` in. Controleer na de correctie het nieuwe totaal, de nog te picken hoeveelheid en de aangemaakte verdeelcontroles.
+Stel voor de verdeelcontrole een geldige `Apps_Inventory_StockCorrectionExceptionReasonId` in. Bij een verlaging registreert de app het verschil op de gekoppelde verkoopregel. Is de verdeling nog niet doorgeboekt? Dan gebruikt de app de verdeling met dezelfde barcode als de pickregel.
+
+Ontbreken beide koppelingen, dan blijft de pickregel aangepast en maakt de app geen verdeelcontrole aan. Gebruik de barcode uit de melding om de pickregel in de Backoffice te controleren voordat u opnieuw telt.
+
+Controleer na de correctie het nieuwe totaal, de nog te picken hoeveelheid en de aangemaakte verdeelcontroles.
 
 
 Praktisch: voer de nieuwe hoeveelheid in, vul indien nodig een reden in en bevestig. Als de mutatie-instellingen geactiveerd zijn, worden afwijkingen die tijdens Consolidation worden ingevoerd direct als mutaties verwerkt (in plaats van als tijdelijke tellingen). Dit kan leiden tot directe boekingen; de ingestelde klantcode bepaalt op welke debiteur afwijkingen worden geboekt, tenzij een voorraad-specifieke klantcode is ingesteld. Optioneel kunnen automatische interne xorders (pickorders) aangemaakt worden voor verdere verwerking. Als uw omgeving werkt met opgeslagen partijen, worden ook die gesynchroniseerd wanneer de optie actief is. Let op: deze instellingen kunnen financiële gevolgen hebben — test daarom altijd eerst in een testomgeving en overleg met uw finance/implementatie-team.

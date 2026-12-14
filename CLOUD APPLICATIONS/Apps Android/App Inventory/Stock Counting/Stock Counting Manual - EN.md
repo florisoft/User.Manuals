@@ -243,6 +243,10 @@ Settings outside the Stock Counting policy group also apply:
 
 `StockMutationAsCounting` and `StockCountingXorder` control counting bookkeeping and creation of a new pick order. `ReducePickItemsOnStockDecrease` separately controls changes to existing pick orders.
 
+When the app reduces a pick quantity, it records the difference against the linked sales order line. If the distribution has not yet been posted, the app uses the distribution item with the same barcode as the pick line.
+
+If neither link exists, the pick line remains adjusted and the app creates no distribution control. Use the barcode in the message to check the pick line in Backoffice before counting again.
+
 > **Important for stock corrections:** after processing, reopen and check the stock total, changed pick orders and distribution controls. In individual-parcel counting, negative free stock combined with pick-order reductions can produce an unexpected reopened total. Combining corrections with newly created counting pick orders also requires checking. Distribution-control registration can fail after stock or pick orders have already changed. Review the Backoffice before repeating the same correction. Coordinate configuration of this process with Florisoft.
 
 ---

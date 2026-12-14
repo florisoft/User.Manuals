@@ -243,6 +243,10 @@ Daarbij gelden ook instellingen buiten de Stock Counting-policygroep:
 
 `StockMutationAsCounting` en `StockCountingXorder` regelen de voorraadopnameboeking en het aanmaken van een nieuwe pickorder. `ReducePickItemsOnStockDecrease` regelt afzonderlijk het aanpassen van bestaande pickorders.
 
+Bij een verlaging registreert de app het verschil op de gekoppelde verkoopregel. Is de verdeling nog niet doorgeboekt? Dan gebruikt de app de verdeling met dezelfde barcode als de pickregel.
+
+Ontbreken beide koppelingen, dan blijft de pickregel aangepast en maakt de app geen verdeelcontrole aan. Gebruik de barcode uit de melding om de pickregel in de Backoffice te controleren voordat u opnieuw telt.
+
 > **Let op bij voorraadcorrecties:** controleer na verwerking het opnieuw geopende voorraadtotaal, de aangepaste pickorders en de verdeelcontroles. Bij telling op partijbasis kunnen negatieve vrije voorraad en het verlagen van pickorders een afwijkend heropend totaal opleveren. Ook de combinatie met nieuw aangemaakte voorraadopname-pickorders vraagt controle. Een fout bij het registreren van een verdeelcontrole kan optreden nadat voorraad of pickorders al zijn aangepast. Controleer daarom eerst de Backoffice voordat u dezelfde correctie opnieuw uitvoert. Laat de inrichting voor dit proces met Florisoft afstemmen.
 
 ---
