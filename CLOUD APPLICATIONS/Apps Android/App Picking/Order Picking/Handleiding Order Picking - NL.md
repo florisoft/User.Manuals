@@ -201,6 +201,8 @@ Met `Customer` worden de regels per debiteur gegroepeerd. Dit is de standaard. M
 
 De Job Agent moet bereikbaar zijn om de printopdracht naar de printer te sturen. Ontbreekt een printer of lay-out of mislukt de printopdracht, dan toont Florisoft een melding. Controleer deze melding voordat het fysieke pickproces begint.
 
+We raden de [FSQR-configuratie voor de paklijst](../../../../BASIS/FSQR/Handleiding%20FSQR%20-%20NL.md#paklijst-van-order-picking) aan. Zo bepaalt u per orderregel welke gegevens Final Outbound Check kan uitlezen.
+
 ### Printen bij Uitleveren via PDA
 
 Bij **Uitleveren en printen via PDA** print Florisoft standaard de paklijst en pickorderstickers als de printer- en lay-outinstellingen correct zijn ingericht. Deze Backoffice-policies bepalen per documenttype of printen in deze flow is toegestaan:

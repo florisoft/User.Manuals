@@ -2,7 +2,7 @@
 
 # Using and configuring FSQR
 
-FSQR is information in a QR code on a label. Scanning the code can help Florisoft identify a trolley, box or order item, for example. What happens after scanning depends on the screen and workflow for which the code is configured.
+FSQR is information in a QR code on a label or packing list. Scanning the code can help Florisoft identify a trolley, box or order item, for example. What happens after scanning depends on the screen and workflow for which the code is configured.
 
 ## Contents
 
@@ -10,6 +10,7 @@ FSQR is information in a QR code on a label. Scanning the code can help Florisof
 - [Preparation for administrators](#preparation-for-administrators)
 - [Create an FSQR configuration](#create-an-fsqr-configuration)
 - [Link an FSQR configuration to a policy](#link-an-fsqr-configuration-to-a-policy)
+- [Order Picking packing list](#order-picking-packing-list)
 - [Technical settings by application](#technical-settings-by-application)
 - [Example: opening a trolley with a label](#example-opening-a-trolley-with-a-label)
 - [Checking and troubleshooting](#checking-and-troubleshooting)
@@ -65,6 +66,7 @@ The configuration selects the values and their order in the QR code. The policy 
 | Print process | Full policy setting | Layout variable |
 |---|---|---|
 | Box/distribution label and pick-order label | `Backoffice_Logistics_OrderPick_FSQRCConfiguration` | `FSQRC` |
+| [Order Picking packing list](#order-picking-packing-list) | `Apps_Logistics_Picking_PackingList_FSQRCode` | `Paklijst.FSQR` |
 | New trolley: TrolleyLoading, Transport Planning and Returnables Outbound | `Apps_Logistics_Packing_TrolleyLoading_TrolleyHandling_NewTrolley_TrolleyLabel_Printer_FSQRCode` | `FSQR` |
 | Completed trolley: TrolleyLoading | `Apps_Logistics_Packing_TrolleyHandling_CompleteTrolley_CompleteTrolleyLabel_Printer_FSQRCode` | `FSQR` |
 | Paused box: BoxPacking | `Apps_Logistics_Packing_BoxPacking_PauseBox_BoxLabel_FSQRCode` | `FsqrPayload` |
@@ -73,7 +75,20 @@ The configuration selects the values and their order in the QR code. The policy 
 
 **Example for Box and pick orders:** create a configuration containing, for example, `KaropbouwBarcode` if the receiving scanning workflow needs it. Select it at `Backoffice_Logistics_OrderPick_FSQRCConfiguration` and place `FSQRC` as a QR code on the label layout. Test the Box and pick-order labels separately and check that the barcode contains a value and is recognized.
 
-The existing label variable `FSQR` uses a different setting: `Backoffice_Logistics_OrderPick_QRCodePayloadFields`. Test existing scanning workflows before replacing the variable. The pick-order packing list has an existing `FSQR` field; a link to the general configuration has not been confirmed for this list. Setting availability can vary by Florisoft version.
+The existing label variable `FSQR` uses a different setting: `Backoffice_Logistics_OrderPick_QRCodePayloadFields`. Test existing scanning workflows before replacing the variable.
+
+## Order Picking packing list
+
+We recommend using an **FSQR configuration** for the Order Picking packing list. You can choose which values Final Outbound Check receives when scanning and add fields later without changing the layout.
+
+1. [Create an FSQR configuration](#create-an-fsqr-configuration) with `OrderItemBarcode` (OI) to identify the order item. Include `Quantity` (QTY) to count stems using the quantity in the QR code.
+2. Select the configuration under `Apps_Logistics_Picking_PackingList_FSQRCode`. Add a QR code to the detail row of the packing list layout and set `Text := Paklijst.FSQR`.
+3. In **Final Outbound Check**, allow `FsqrCode` in `BarcodeDecodeOptions`. Set `CountingStrategy` to `Barcode` to use QTY. Enable `StoreScannedBarcodes` to block duplicate scans.
+4. Print the packing list from the **Order Picking app**. Open the correct order in Final Outbound Check and scan a line. Verify the order item and quantity. Reprinting with the same data and configuration produces the same QR code.
+
+**Check partial picks carefully.** If you pick 30 of 80 stems, QTY still contains 80. With `Barcode` counting, Final Outbound Check counts up to the remaining quantity to check. Verify the physical quantity first.
+
+The backoffice packing list also uses the `FSQR` field. It contains the client code and trolley building barcode. The app policy above applies only to the Order Picking packing list.
 
 ## Technical settings by application
 
@@ -107,6 +122,9 @@ The configuration includes the following field types, among others. Their exact 
 | `ClientCode` | Client code. |
 | `CustomerId` | Customer identifier. |
 | `ExterneBarcode` | Barcode value from an external system. |
+| `OrderItemBarcode` | Identifies the order item. |
+| `Quantity` | Total stem count for the order item. |
+| `SequenceNumber` | Sequence number, always 1 per order item on the packing list. |
 | `KaropbouwBarcode` | Barcode for an order item during trolley building. |
 | `PolicySituation` | Code for a policy situation. |
 | `BakBarcode` | Barcode of a container. |

@@ -111,6 +111,8 @@ A barcode without a result within the active selection is rejected unless a supp
 
 To find the most recently checked product or box quickly, you can change the order of **Checked**. Under `OrderOverview`, set the `ProcessedItemsSortOrder` policy to **Processing date and time**. The most recently processed item then appears first. The default is **Alphabetical**; the order of **To check** remains unchanged.
 
+If you scan order items from the Order Picking packing list, we recommend using the [FSQR configuration for the packing list](../../../../BASIS/FSQR/Manual%20FSQR%20-%20EN.md#order-picking-packing-list). The guide also explains how to check partial picks and prevent duplicate scans.
+
 ### Actions on an order line
 
 Tap an order line to open product details. Swipe a line sideways to show available actions: **manual check**, **print product label**, **reset** or **register exception**. Available actions depend on check status, policies and access to integrated features. A fully checked line retains printing and, when permitted, resetting; manual counting and exception registration are intended for lines with quantities still to check.

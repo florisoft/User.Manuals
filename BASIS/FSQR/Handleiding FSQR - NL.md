@@ -2,7 +2,7 @@
 
 # FSQR gebruiken en inrichten
 
-FSQR is informatie in een QR-code op een sticker. Door de code te scannen kan Florisoft bijvoorbeeld een kar, doos of orderregel herkennen. Wat er na het scannen gebeurt, hangt af van het scherm en de werkwijze waarvoor de code is ingericht.
+FSQR is informatie in een QR-code op een sticker of paklijst. Door de code te scannen kan Florisoft bijvoorbeeld een kar, doos of orderregel herkennen. Wat er na het scannen gebeurt, hangt af van het scherm en de werkwijze waarvoor de code is ingericht.
 
 ## Inhoud
 
@@ -10,6 +10,7 @@ FSQR is informatie in een QR-code op een sticker. Door de code te scannen kan Fl
 - [Voorbereiding voor beheerders](#voorbereiding-voor-beheerders)
 - [Een FSQR-configuratie maken](#een-fsqr-configuratie-maken)
 - [FSQR-configuratie koppelen aan een policy](#fsqr-configuratie-koppelen-aan-een-policy)
+- [Paklijst van Order Picking](#paklijst-van-order-picking)
 - [Technische instellingen per toepassing](#technische-instellingen-per-toepassing)
 - [Voorbeeld: een kar openen met een sticker](#voorbeeld-een-kar-openen-met-een-sticker)
 - [Controleren en problemen oplossen](#controleren-en-problemen-oplossen)
@@ -65,6 +66,7 @@ De configuratie bepaalt welke gegevens en volgorde de QR-code krijgt. De policy 
 | Printproces | Volledige policy-instelling | Layoutvariabele |
 |---|---|---|
 | Box-/verdeelsticker en pickordersticker | `Backoffice_Logistics_OrderPick_FSQRCConfiguration` | `FSQRC` |
+| [Paklijst van Order Picking](#paklijst-van-order-picking) | `Apps_Logistics_Picking_PackingList_FSQRCode` | `Paklijst.FSQR` |
 | Nieuwe kar: TrolleyLoading, Transportplanning en Returnables Outbound | `Apps_Logistics_Packing_TrolleyLoading_TrolleyHandling_NewTrolley_TrolleyLabel_Printer_FSQRCode` | `FSQR` |
 | Afgeronde kar: TrolleyLoading | `Apps_Logistics_Packing_TrolleyHandling_CompleteTrolley_CompleteTrolleyLabel_Printer_FSQRCode` | `FSQR` |
 | Gepauzeerde doos: BoxPacking | `Apps_Logistics_Packing_BoxPacking_PauseBox_BoxLabel_FSQRCode` | `FsqrPayload` |
@@ -73,7 +75,20 @@ De configuratie bepaalt welke gegevens en volgorde de QR-code krijgt. De policy 
 
 **Voorbeeld Box en pickorders:** maak een configuratie met bijvoorbeeld `KaropbouwBarcode` als het ontvangende scanproces die nodig heeft. Selecteer deze bij `Backoffice_Logistics_OrderPick_FSQRCConfiguration` en plaats `FSQRC` als QR-code op de stickerlayout. Test de Box- en pickordersticker afzonderlijk en controleer of de barcode gevuld en herkenbaar is.
 
-De bestaande stickervariabele `FSQR` gebruikt een andere instelling: `Backoffice_Logistics_OrderPick_QRCodePayloadFields`. Test bestaande scanprocessen voordat u de variabele vervangt. De pickorderpaklijst heeft een bestaand `FSQR`-veld; een koppeling aan de algemene configuratie is voor deze paklijst niet bevestigd. Beschikbaarheid van instellingen kan per Florisoft-versie verschillen.
+De bestaande stickervariabele `FSQR` gebruikt een andere instelling: `Backoffice_Logistics_OrderPick_QRCodePayloadFields`. Test bestaande scanprocessen voordat u de variabele vervangt.
+
+## Paklijst van Order Picking
+
+We raden aan om voor de paklijst van Order Picking een **FSQR-configuratie** te gebruiken. Zo kiest u welke gegevens Final Outbound Check bij een scan ontvangt. U kunt later velden toevoegen zonder de paklijstlay-out te wijzigen.
+
+1. [Maak een FSQR-configuratie](#een-fsqr-configuratie-maken) met `OrderItemBarcode` (OI) om de orderregel te herkennen. Voeg `Quantity` (QTY) toe als u het aantal uit de QR-code wilt tellen.
+2. Selecteer de configuratie bij `Apps_Logistics_Picking_PackingList_FSQRCode`. Plaats in de detailregel van de paklijst een QR-code met `Text := Paklijst.FSQR`.
+3. Sta in **Final Outbound Check** bij `BarcodeDecodeOptions` de optie `FsqrCode` toe. Kies bij `CountingStrategy` de optie `Barcode` als u QTY wilt gebruiken. Schakel `StoreScannedBarcodes` in om dubbele scans te blokkeren.
+4. Print de paklijst vanuit de **Order Picking-app**. Open de juiste order in Final Outbound Check en scan een regel. Controleer of de juiste regel en het verwachte aantal worden geteld. Bij een herdruk met dezelfde gegevens en configuratie blijft de QR-code gelijk.
+
+**Let op bij deelpicks.** Als u 30 van de 80 stelen hebt gepickt, bevat QTY nog steeds 80. Final Outbound Check telt bij `Barcode` maximaal het aantal dat nog gecontroleerd moet worden. Controleer daarom eerst hoeveel stelen daadwerkelijk klaarstaan.
+
+De paklijst uit de backoffice gebruikt ook het veld `FSQR`, maar vult dit met de clientcode en de karopbouwbarcode. De bovenstaande app-policy geldt alleen voor de paklijst uit Order Picking.
 
 ## Technische instellingen per toepassing
 
@@ -107,6 +122,9 @@ De configuratie biedt onder meer de volgende veldtypen. De precieze betekenis en
 | `ClientCode` | Clientcode. |
 | `CustomerId` | Identificatie van een klant. |
 | `ExterneBarcode` | Barcodewaarde uit een extern systeem. |
+| `OrderItemBarcode` | Identificeert de orderregel. |
+| `Quantity` | Totaal aantal stelen van de orderregel. |
+| `SequenceNumber` | Volgnummer, op de paklijst altijd 1 per orderregel. |
 | `KaropbouwBarcode` | Barcode voor een orderregel bij karopbouw. |
 | `PolicySituation` | Code voor een policy-situatie. |
 | `BakBarcode` | Barcode van een bak. |

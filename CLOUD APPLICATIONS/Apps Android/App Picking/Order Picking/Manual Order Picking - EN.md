@@ -201,6 +201,8 @@ For automatic printing, the policies under **Packing List** must be configured c
 
 The Job Agent must be reachable to send the print job to the printer. Florisoft shows a message when a printer or layout is missing or printing fails. Check this message before starting the physical picking process.
 
+We recommend using the [FSQR configuration for the packing list](../../../../BASIS/FSQR/Manual%20FSQR%20-%20EN.md#order-picking-packing-list) to choose which values Final Outbound Check can read from each order item’s QR code.
+
 ### Printing during Deliver via PDA
 
 During **Deliver and print via PDA**, Florisoft normally prints the packing list and pick-order labels when the printer and layout settings are configured correctly. These Backoffice policies determine whether printing is allowed for each document type:

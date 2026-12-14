@@ -112,6 +112,8 @@ Een barcode zonder resultaat binnen de actieve selectie wordt afgekeurd, tenzij 
 
 Om het laatst gecontroleerde product of de laatst gecontroleerde doos snel terug te vinden, kunt u de volgorde van **Checked** aanpassen. Kies onder `OrderOverview` bij de policy `ProcessedItemsSortOrder` voor **Verwerkingsdatum en -tijd**. Het laatst verwerkte item staat dan bovenaan. De standaardinstelling is **Alfabetisch**; de volgorde van **To check** blijft ongewijzigd.
 
+Scant u orderregels vanaf de paklijst van Order Picking? We raden de [FSQR-configuratie voor de paklijst](../../../../BASIS/FSQR/Handleiding%20FSQR%20-%20NL.md#paklijst-van-order-picking) aan. Daar leest u ook hoe u bij deelpicks het aantal controleert en dubbele scans voorkomt.
+
 ### Acties bij een orderregel
 
 Tik op een orderregel om de productdetails te openen. Veeg een regel opzij om de beschikbare acties te tonen: **handmatig controleren**, **productsticker printen**, **resetten** of **afwijking registreren**. De beschikbare acties hangen af van de controlestatus, policies en toegang tot de geïntegreerde functies. Bij een volledig gecontroleerde regel blijven printen en, indien toegestaan, resetten beschikbaar; handmatige telling en afwijkingsregistratie zijn bedoeld voor regels met nog te controleren aantallen.
