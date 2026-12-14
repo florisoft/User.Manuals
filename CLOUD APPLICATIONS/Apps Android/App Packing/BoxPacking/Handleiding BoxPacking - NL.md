@@ -161,7 +161,7 @@ Wanneer overname is toegestaan, toont de app de huidige en nieuwe tafel en vraag
 
 1. Selecteer het product in de actieve groep.
 2. Selecteer de juiste bestaande doos of een nieuwe fustcode.
-3. Controleer de inpaknotitie en productdetails.
+3. Controleer de productdetails en lees onder **Inpakinstructies** de inpaknotitie van de debiteur en de eventuele instructie van de transporteur.
 4. Controleer het voorgestelde aantal op het numerieke toetsenblok.
 5. Pas het aantal zo nodig aan.
 6. Tik op **Bevestig**.
@@ -176,6 +176,10 @@ BoxPacking voorkomt dat u meer dan de resterende orderhoeveelheid inpakt. Na een
 De policy `LinkBox.DepartmentId` bevat de ID van de doos-inpakafdeling die bij het aanmaken van een nieuwe doos wordt vastgelegd. Wanneer deze policy leeg is, kan Florisoft terugvallen op de bestaande Backoffice-instelling `DoosvullenVerpakkingAfdeling`. Controleer deze afdeling wanneer nieuwe dozen administratief in een verkeerde afdeling terechtkomen.
 
 ---
+
+### Als de transporteur wijzigt
+
+BoxPacking werkt de instructie van de transporteur automatisch bij, ook als de order al openstaat. Controleer de instructies opnieuw voordat u verder inpakt. Heeft de nieuwe transporteur geen instructie, dan verdwijnt de vorige transporteursinstructie. De inpaknotitie van de debiteur blijft staan.
 
 ### Eindcontrole tijdens of na het inpakken
 
@@ -316,6 +320,7 @@ Controleer of `AllowRemovingPackingStationItems = true`. Gebruik de actie alleen
 
 ## Belangrijk voor een correcte inrichting
 
+- Open in de backoffice **Constanten → Transporteurs**, kies de transporteur en ga naar **Inpakken**. Vul bij **Inpakinstructie** bijvoorbeeld ‘Extra inrollen’ in en sla de wijziging op.
 - Vul voor de Sorting-flow een geldig `PackingStationId` in.
 - Stem `BoxVisibilityStrategy` en `BoxAdditionalInfo` op elkaar af.
 - Geef verwijderen alleen vrij met `AllowRemovingPackingStationItems` voor medewerkers die foutieve inpaktafelregels mogen opschonen.
