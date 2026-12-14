@@ -161,7 +161,7 @@ When a transfer is allowed, the app shows the current and new table and requests
 
 1. Select the product from the active group.
 2. Select the correct existing box or a new packaging code.
-3. Check the packing note and product details.
+3. Check the product details. Under **Packing instructions**, read the customer's packing note and any instructions from the transporter.
 4. Check the suggested quantity on the numeric keypad.
 5. Adjust the quantity if necessary.
 6. Tap **Confirm**.
@@ -176,6 +176,10 @@ BoxPacking prevents you from packing more than the remaining order quantity. Aft
 The `LinkBox.DepartmentId` policy contains the ID of the box-packing department recorded when a new box is created. When this policy is empty, Florisoft can fall back to the existing `DoosvullenVerpakkingAfdeling` Backoffice setting. Check this department when new boxes are administratively assigned to the wrong department.
 
 ---
+
+### If the transporter changes
+
+BoxPacking automatically updates the transporter's instructions even while the order is open. Check the instructions again before you continue packing. If the new transporter has no instructions, the previous transporter's instructions disappear. The customer's packing note remains visible.
 
 ### Final checking during or after packing
 
@@ -316,6 +320,7 @@ Check that `AllowRemovingPackingStationItems = true`. Only use this action for a
 
 ## Important for a correct configuration
 
+- In the back office, open **Constants → Transporters**, select the transporter and go to **Packing**. Enter an instruction such as “Add an extra layer of wrapping” in **Packing instruction** and save the change.
 - Configure a valid `PackingStationId` for the Sorting workflow.
 - Align `BoxVisibilityStrategy` and `BoxAdditionalInfo`.
 - Only enable `AllowRemovingPackingStationItems` for employees who may clean up incorrect packing-table lines.
