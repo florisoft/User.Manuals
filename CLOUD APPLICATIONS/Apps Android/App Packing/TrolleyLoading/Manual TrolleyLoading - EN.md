@@ -200,6 +200,8 @@ Add `PrintCMR` to `AvailableTrolleyActions` to make the **Print CMR** action ava
 
 For a hub, `Apps_Logistics_Labeling_CMRPrintHubQueueMode` determines how the queue is populated: `PerCustomerOrder` creates one record per customer order, while `HubOrder` creates one record for the unprinted customer orders in the same hub with the same order number. Always check the actual CMR print after scheduling. Orders that are already queued or printed show the existing feedback; for a hub, part of the orders may already have been processed.
 
+See [Set up the CMR printer and queue](../../Additional%20actions/CMR/Manual%20printing%20a%20CMR%20-%20EN.md) for Backoffice settings, a test print and troubleshooting.
+
 ## Reverse trolley loading
 
 When `AllowReverseLoading` is active, the employee starts with the product instead of the trolley:

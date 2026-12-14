@@ -262,6 +262,8 @@ Wanneer regels of dozen nog niet volledig gecontroleerd zijn, vraagt de huidige 
 
 De policy `RequireSignature` is bedoeld voor een handtekening bij het printen/mailen van de CMR. In de huidige Final Outbound Check-flow wordt deze policy niet gebruikt om een digitale handtekening te vragen of af te dwingen. Gebruik deze instelling daarom niet als garantie dat een handtekening vereist is.
 
+Zie [CMR-printer en wachtrij instellen](../../Additional%20actions/CMR/Handleiding%20CMR%20afdrukken%20-%20NL.md) voor de inrichting in de Backoffice, een testafdruk en hulp als de CMR uitblijft.
+
 ### Klant klaar melden
 
 Kies **Klant klaar** bij de aanvullende acties om alle orders binnen de actieve selectie klantklaar te melden. Schakel hiervoor `MarkCustomerReady` in bij `Addons_EnableAddons` en sta klantklaar melden toe bij de betrokken klanten.

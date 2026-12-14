@@ -200,6 +200,8 @@ Voeg `PrintCMR` toe aan `AvailableTrolleyActions` om de actie **CMR afdrukken** 
 
 Bij een hub bepaalt `Apps_Logistics_Labeling_CMRPrintHubQueueMode` hoe de wachtrij wordt gevuld: `PerCustomerOrder` maakt een regel per klantorder en `HubOrder` maakt één regel voor de nog niet geprinte klantorders van dezelfde hub met hetzelfde ordernummer. Controleer na het inplannen altijd de daadwerkelijke CMR-afdruk. Is een order al ingepland of geprint, dan toont de app de bestaande terugmelding; bij een hub kan een deel van de orders al verwerkt zijn.
 
+Zie [CMR-printer en wachtrij instellen](../../Additional%20actions/CMR/Handleiding%20CMR%20afdrukken%20-%20NL.md) voor de inrichting in de Backoffice, een testafdruk en hulp als de CMR uitblijft.
+
 ## Omgekeerd karren opbouwen
 
 Als `AllowReverseLoading` actief is, begint de medewerker met het product in plaats van met de kar:

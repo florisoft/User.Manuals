@@ -262,6 +262,8 @@ If lines or boxes have not been fully checked, the current app asks whether to p
 
 The `RequireSignature` policy is intended for a signature when printing/emailing the CMR. The current Final Outbound Check flow does not use this policy to request or enforce a digital signature. Do not rely on this setting as a guarantee that a signature is required.
 
+See [Set up the CMR printer and queue](../../Additional%20actions/CMR/Manual%20printing%20a%20CMR%20-%20EN.md) for Backoffice settings, a test print and troubleshooting.
+
 ### Mark a customer ready
 
 Choose **Customer ready** under additional actions to mark all orders in the active selection as ready. Enable `MarkCustomerReady` in `Addons_EnableAddons` and allow customer-ready registration for the customers involved.
