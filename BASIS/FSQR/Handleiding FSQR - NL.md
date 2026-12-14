@@ -73,6 +73,10 @@ De configuratie bepaalt welke gegevens en volgorde de QR-code krijgt. De policy 
 | Afgeronde doos: BoxPacking | `Apps_Logistics_Packing_BoxPacking_FinalizeBox_BoxLabel_FSQRCode` | `FsqrPayload` |
 | Doosvullen in de backoffice | `Backoffice_Logistics_BoxPacking_FSQRCode` | Controleer de gebruikte layout |
 
+**Box-stickers voor Slotting**
+
+Voeg `PartijBarcode` (`P`) toe aan de configuratie die is geselecteerd bij `Backoffice_Logistics_OrderPick_FSQRCConfiguration`. Gebruik `FSQRC` als bron voor de QR-code op de Box-verdeelsticker en de CEL-sticker. Print van beide een proefsticker en controleer in Slotting of de scan de juiste partij toont.
+
 **Voorbeeld Box en pickorders:** maak een configuratie met bijvoorbeeld `KaropbouwBarcode` als het ontvangende scanproces die nodig heeft. Selecteer deze bij `Backoffice_Logistics_OrderPick_FSQRCConfiguration` en plaats `FSQRC` als QR-code op de stickerlayout. Test de Box- en pickordersticker afzonderlijk en controleer of de barcode gevuld en herkenbaar is.
 
 De bestaande stickervariabele `FSQR` gebruikt een andere instelling: `Backoffice_Logistics_OrderPick_QRCodePayloadFields`. Test bestaande scanprocessen voordat u de variabele vervangt.

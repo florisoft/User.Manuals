@@ -101,7 +101,9 @@ This action is available only after a location has been scanned. The button is n
 
 ## Step 3B – Workflow: stock item first
 
-Scan a stock item barcode or select a stock item from the search screen. Check the stock item details and then scan the location barcode to create the link. Repeat this process for all stock items that require a location.
+Scan a stock item barcode or select a stock item from the search screen. You can also scan the QR code on a Box distribution label or CEL label before the pick order is printed. Check the stock item shown and scan the location barcode to create the link.
+
+The QR code on the Box labels must contain the stock item barcode. See [Configure FSQR for Slotting](../../../../BASIS/FSQR/Manual%20FSQR%20-%20EN.md#link-an-fsqr-configuration-to-a-policy).
 
 ---
 

@@ -73,6 +73,10 @@ The configuration selects the values and their order in the QR code. The policy 
 | Completed box: BoxPacking | `Apps_Logistics_Packing_BoxPacking_FinalizeBox_BoxLabel_FSQRCode` | `FsqrPayload` |
 | Backoffice box packing | `Backoffice_Logistics_BoxPacking_FSQRCode` | Check the layout used |
 
+**Box labels for Slotting**
+
+Add `PartijBarcode` (`P`) to the configuration selected for `Backoffice_Logistics_OrderPick_FSQRCConfiguration`. Use `FSQRC` as the QR code source on both the Box distribution label and the CEL label. Print a sample of each label and scan it in Slotting to verify that the correct stock item appears.
+
 **Example for Box and pick orders:** create a configuration containing, for example, `KaropbouwBarcode` if the receiving scanning workflow needs it. Select it at `Backoffice_Logistics_OrderPick_FSQRCConfiguration` and place `FSQRC` as a QR code on the label layout. Test the Box and pick-order labels separately and check that the barcode contains a value and is recognized.
 
 The existing label variable `FSQR` uses a different setting: `Backoffice_Logistics_OrderPick_QRCodePayloadFields`. Test existing scanning workflows before replacing the variable.

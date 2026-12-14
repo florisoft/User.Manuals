@@ -101,7 +101,9 @@ Deze actie is alleen beschikbaar nadat een locatie is gescand. Wanneer u met een
 
 ## Stap 3B – Workflow: partij eerst
 
-Scan een partijbarcode of selecteer een partij via het zoekscherm. Controleer het partij-detail en scan daarna de locatiebarcode om de koppeling te maken. Herhaal dit voor alle partijen die een locatie moeten krijgen.
+Scan een partijbarcode of selecteer een partij via het zoekscherm. U kunt ook de QR-code op een Box-verdeelsticker of CEL-sticker scannen voordat de pickorder is geprint. Controleer de getoonde partij en scan de locatiebarcode om de koppeling te maken.
+
+Voor de Box-stickers moet de QR-code de partijbarcode bevatten. Zie [FSQR inrichten voor Slotting](../../../../BASIS/FSQR/Handleiding%20FSQR%20-%20NL.md#fsqr-configuratie-koppelen-aan-een-policy).
 
 ---
 
