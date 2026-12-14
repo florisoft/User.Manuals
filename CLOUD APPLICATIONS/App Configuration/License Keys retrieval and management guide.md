@@ -86,11 +86,19 @@ Use **Refresh license keys** when new or changed licenses are not yet visible in
 
 ## 3. Automatically Retrieving License Keys
 
+### Daily retrieval through the Backoffice navigator
+
+Florisoft can refresh license keys automatically even without a timer. Under **Backoffice → System → Navigator**, check that `FetchLicenseKeysOnFirstDailyStartup` is enabled. Make sure the customer number for modules is filled in.
+
+When the first user of the day opens the navigator, Florisoft retrieves the keys in the background. You can continue working immediately. Even if retrieval fails, opening the navigator again that day does not trigger another automatic attempt. If you need the keys immediately, use the manual license key refresh described in section 2.
+
+### Weekly retrieval using the timer
+
 The **_Renew License Keys_ (GETLICENSEKEYS)** timer function is enabled automatically for eligible timer users. The automatic setup looks for a user whose name contains `TIMER`, `EDI`, `FLORINET`, or `EKT` and who appears in the timer log from the past seven days.
 
 The timer is scheduled for one random moment in the week between **06:00 and 21:00** and runs once on that day. This renews and synchronizes the license data.
 
-### Check
+#### Timer check
 
 Check the timer interface to make sure that **Renew License Keys (GETLICENSEKEYS)** is active and has a scheduled execution time. Restart the timer environment if necessary before carrying out this check.
 

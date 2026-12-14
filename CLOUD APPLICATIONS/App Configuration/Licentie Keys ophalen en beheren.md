@@ -71,11 +71,19 @@ Gebruik **Licentiesleutels vernieuwen** wanneer nieuwe of gewijzigde licenties n
 
 ## 3. Automatisch ophalen van licentiekeys
 
+### Dagelijks via de Backoffice-navigator
+
+Ook zonder timer kan Florisoft de licentiekeys automatisch vernieuwen. Controleer onder **Backoffice → System → Navigator** of de policy `FetchLicenseKeysOnFirstDailyStartup` aanstaat. Zorg dat het debiteurnummer voor de modules is ingevuld.
+
+Wanneer de eerste gebruiker van de dag de navigator opent, haalt Florisoft de licentiekeys op de achtergrond op. Je kunt direct doorwerken. Ook als de poging mislukt, start er bij een volgende login op dezelfde dag geen nieuwe automatische poging via de navigator. Gebruik **Licentiesleutels vernieuwen** als je de keys direct nodig hebt.
+
+### Wekelijks via de timer
+
 De timerfunctie **_Licentie keys vernieuwen_ (GETLICENSEKEYS)** wordt automatisch ingeschakeld voor geschikte timergebruikers. De automatische inrichting zoekt naar een gebruiker met `TIMER`, `EDI`, `FLORINET` of `EKT` in de naam die in de afgelopen zeven dagen in het timerlog is opgenomen.
 
 De timer wordt voor één willekeurig moment in de week tussen **06:00 en 21:00 uur** ingepland en wordt op die dag één keer uitgevoerd. Hiermee worden de licentiegegevens vernieuwd en gesynchroniseerd.
 
-### Controle
+#### Controle van de timer
 
 Controleer in de timerinterface of **Licentie keys vernieuwen (GETLICENSEKEYS)** actief is en een uitvoermoment heeft. Herstart zo nodig de timeromgeving voordat je deze controle uitvoert.
 
