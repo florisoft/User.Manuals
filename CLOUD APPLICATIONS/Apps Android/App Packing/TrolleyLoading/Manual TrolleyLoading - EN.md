@@ -132,6 +132,12 @@ When **Packaging code** and **Packaging quantity** are shown through `AvailableP
 
 Use **Processed** to verify that all products and boxes are on the correct trolley. After confirmation, an individual product or package can be removed from the trolley. The order progress is restored so that the item can be processed again.
 
+When you select a product on an internal carrier for removal in **Processed**, the app asks whether you want to remove all items from that carrier. Check the carrier ID and choose an option.
+
+- **Yes** removes all items on this carrier from the trolley. The products remain linked to the carrier.
+- **No** removes only the selected product from both the trolley and the internal carrier. The other products stay on the carrier and on the trolley.
+- **Cancel** leaves the trolley and the internal carrier unchanged.
+
 For several corrections, use **Actions → Start correction mode**:
 
 1. start correction mode;

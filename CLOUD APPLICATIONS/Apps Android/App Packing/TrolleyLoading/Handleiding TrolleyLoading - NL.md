@@ -132,6 +132,12 @@ Als **Fustcode** en **Fustaantal** via `AvailableProductDetails` worden getoond,
 
 Controleer in **Opgebouwd** of alle producten en dozen op de juiste kar staan. Een afzonderlijk product of een verpakking kan na bevestiging van de kar worden verwijderd. De ordervoortgang wordt daarna hersteld zodat het item opnieuw kan worden opgebouwd.
 
+Als u in **Opgebouwd** een product van een interne drager selecteert om te verwijderen, vraagt de app of u alle items van die drager wilt verwijderen. Controleer het dragernummer en kies een optie.
+
+- **Ja** haalt alle items van deze drager van de kar. De producten blijven aan de drager gekoppeld.
+- **Nee** haalt alleen het geselecteerde product van de kar én uit de interne drager. De overige producten blijven op de drager en op de kar.
+- **Annuleren** laat de kar en de interne drager ongewijzigd.
+
 Voor meerdere correcties kunt u via **Acties → Correctiemodus starten** werken:
 
 1. start de correctiemodus;
