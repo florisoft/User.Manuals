@@ -240,6 +240,14 @@ Wilt u de medewerker vóór het opbouwen wijzen op bijzondere inpakafspraken? Ze
 
 Bij het openen van TrolleyLoading stelt Florisoft eerst het orderoverzicht samen. `DateFilterType` bepaalt of daarvoor bijvoorbeeld de orderdatum, besteldatum, vertrekdatum of leverdatum wordt gebruikt. Met `FilterDateFromDays` en `FilterDateToDays` stelt u de standaardperiode rond vandaag in. Orders waarbij het gekozen datumveld leeg is, worden alleen meegenomen als `AllowOrdersWithEmptyDates` actief is. Wanneer een medewerker zelf een datum in de kalender kiest, zorgt `EnableFilterOnSelectedDate` ervoor dat uitsluitend orders van die ene datum worden getoond.
 
+Niet iedere order binnen die periode hoeft geschikt te zijn voor karopbouw. In `FilterOptions` kiest u daarom de controles waarmee Florisoft bepaalt welke orders worden ingeladen. Met `SortingOption` bepaalt u de volgorde van de orders.
+
+#### Orders per bandafgang tonen
+
+Vul bij `OrderOverview` → `FilterByDefaultTrolleyLocations` per situatie één of meer toegestane karopbouwlocaties in. Laat de lijst leeg om alle locaties toe te staan. De app controleert per order eerst de karlocatie op de orderkop (`ORDERKOPA.KARLOCATIE`). Alleen als die leeg is, geldt de standaard karopbouwlocatie van de debiteur (`DEBITEUR.DEFKARLOC`).
+
+Voorbeeld: de debiteur staat standaard op `BAND1`. Gaat één order vandaag via `BAND2`? Vul dan `BAND2` in op die order en trek de orderlijst omlaag om te verversen. In een situatie met alleen `BAND1` verdwijnt die order en kunt u de producten van die order ook via een scan niet opbouwen. De debiteur blijft zichtbaar zolang er andere passende orders zijn.
+
 Met `OrdersGroupedBy` bepaalt u welke orders van dezelfde klant of hub samen worden verwerkt. U kunt apart blijven werken per ordernummer, groeperen op een datum of alle geselecteerde orders van de klant of hub samen verwerken. Dit geldt voor het orderoverzicht én voor de verdere verwerking van producten op de kar. De ingestelde order- en productfilters blijven van toepassing.
 
 #### Groeperingsoptie kiezen
@@ -287,8 +295,6 @@ Gebruik na het omschakelen een nieuwe kar met de bijbehorende barcode. Een besta
 
 Voor de bestaande werkwijze per ordernummer kiest u **Ordernummer**. `EnableHubGrouping` bepaalt ook daarbij of de klant of de hub als uitgangspunt wordt gebruikt.
 
-Niet iedere order binnen die periode hoeft geschikt te zijn voor karopbouw. In `FilterOptions` kiest u daarom de controles waarmee Florisoft bepaalt welke orders worden ingeladen. Met `FilterByDefaultTrolleyLocations` bepaalt u welke klanten in het overzicht mogen voorkomen. Voeg hiervoor één of meer standaard karopbouwlocaties toe aan de policy. Florisoft vergelijkt deze waarden met de standaard karopbouwlocatie (`DEFKARLOC`) van de debiteur die aan de order is gekoppeld. Alleen orders van debiteuren waarvan deze locatie in de policylijst voorkomt, worden getoond. Daardoor bevat het klantenoverzicht alleen klanten met bijpassende orders. Als de policy leeg is, wordt hierop niet gefilterd. De karlocatie op de orderkop wordt voor deze filter niet gebruikt. Nadat de selectie is gemaakt, bepaalt `SortingOption` in welke volgorde de orders verschijnen.
-
 Ook het gedrag van zoeken en scannen wordt in dit onderdeel ingesteld. Met `FilterOrdersByScanAction` wordt een gescande waarde als zoekopdracht gebruikt. `ValidBarcodeDecodeOptions` bepaalt welke order-, product- of karbarcodes vanuit het orderoverzicht worden herkend. Als medewerkers naast colli en karren ook de volumeverdeling moeten zien, schakelt u `EnableVolumeIndication` in. Afgeronde karren blijven ten slotte nog het aantal dagen zichtbaar dat in `CompletedTrolleyVisibleFromDays` is vastgelegd.
 
 ### TrolleyHandling en NewTrolley
@@ -327,7 +333,7 @@ Meer informatie over het instellen en toewijzen van policies vindt u in de [hand
 
 **Waarom zie ik een order niet?**
 
-Controleer de gekozen datum en zoekfilters. Controleer daarna `FilterOptions`, `ExcludedOrderNumbers`, `ExcludedCustomerCodes`, de voorraad- en afdelingsfilters en `FilterByDefaultTrolleyLocations`. Controleer bij deze laatste policy of de standaard karopbouwlocatie (`DEBITEUR.DEFKARLOC`) van de debiteur in de policylijst voorkomt. Controleer ook bij de gebruikte fustcode via **Tabellen → Artikelen → Fustgegevens → Fustsoorten → Logistiek** of **Toon in Karopbouw** is aangevinkt. Staat deze optie uit, dan worden orderregels met dit fust niet onder **Op te bouwen** getoond, ook wanneer er geen appfilters actief zijn. Een order zonder zichtbare op te bouwen regels wordt niet getoond.
+Controleer de gekozen datum en zoekfilters. Controleer daarna `FilterOptions`, `ExcludedOrderNumbers`, `ExcludedCustomerCodes`, de voorraad- en afdelingsfilters en `FilterByDefaultTrolleyLocations`. Controleer als het locatiefilter actief is eerst de karlocatie op de orderkop (`ORDERKOPA.KARLOCATIE`). Is die leeg, controleer dan de standaard karopbouwlocatie van de debiteur (`DEBITEUR.DEFKARLOC`). De geldende locatie moet in de lijst van de actieve situatie staan. Controleer ook bij de gebruikte fustcode via **Tabellen → Artikelen → Fustgegevens → Fustsoorten → Logistiek** of **Toon in Karopbouw** is aangevinkt. Staat deze optie uit, dan worden orderregels met dit fust niet onder **Op te bouwen** getoond, ook wanneer er geen appfilters actief zijn. Een order zonder zichtbare op te bouwen regels wordt niet getoond.
 
 **Waarom kan ik geen nieuwe kar aanmaken?**
 

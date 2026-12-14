@@ -240,6 +240,14 @@ To draw the employee's attention to special packing arrangements before loading,
 
 When TrolleyLoading starts, Florisoft first builds the order overview. `DateFilterType` determines whether this uses the order date, requested date, departure date, or delivery date, for example. `FilterDateFromDays` and `FilterDateToDays` define the default period around today. Orders whose selected date field is empty are only included when `AllowOrdersWithEmptyDates` is active. When an employee selects a date in the calendar, `EnableFilterOnSelectedDate` ensures that only orders for that date are shown.
 
+Not every order in that period is necessarily suitable for trolley building. `FilterOptions` therefore contains the validations Florisoft uses to decide which orders are loaded. Use `SortingOption` to set the order in which the results appear.
+
+#### Show orders by conveyor exit
+
+For each situation, enter one or more allowed trolley-building locations under `OrderOverview` → `FilterByDefaultTrolleyLocations`. Leave the list empty to allow all locations. The app checks the trolley location on each order header (`ORDERKOPA.KARLOCATIE`) first. It uses the customer's default trolley-building location (`DEBITEUR.DEFKARLOC`) only if the order location is empty.
+
+For example, a customer normally uses `BAND1`. If one order needs to go to `BAND2` today, enter `BAND2` on that order and pull down to refresh the order list. In a situation that allows only `BAND1`, the order disappears and scanning its products cannot load them onto a trolley. The customer remains visible if other orders still match.
+
 `OrdersGroupedBy` determines which orders for the same customer or hub are processed together. You can continue to work separately per order number, group by a date, or process all selected orders for the customer or hub together. This applies to both the order overview and subsequent product processing on the trolley. The configured order and product filters still apply.
 
 #### Choose a grouping option
@@ -287,8 +295,6 @@ After changing the grouping, use a new trolley with its corresponding barcode. A
 
 For the existing workflow per order number, select **Order number**. `EnableHubGrouping` also determines whether the customer or hub is used as the starting point for that workflow.
 
-Not every order in that period is necessarily suitable for trolley building. `FilterOptions` therefore contains the validations Florisoft uses to decide which orders are loaded. `FilterByDefaultTrolleyLocations` determines which customers may appear in the overview. Add one or more default trolley-building locations to the policy. Florisoft compares these values with the default trolley-building location (`DEFKARLOC`) of the customer linked to the order. Only orders belonging to customers whose location occurs in the policy list are shown. As a result, the customer overview contains only customers with matching orders. When the policy is empty, this filter is not applied. The trolley location on the order header is not used by this filter. After the selection is complete, `SortingOption` determines the order in which the results appear.
-
 Search and scan behaviour are also configured here. With `FilterOrdersByScanAction`, a scanned value is used as a search query. `ValidBarcodeDecodeOptions` determines which order, product, or trolley barcodes are recognised from the order overview. Enable `EnableVolumeIndication` when employees should see the volume distribution in addition to colli and trolley progress. Finally, `CompletedTrolleyVisibleFromDays` defines how long completed trolleys remain visible.
 
 ### TrolleyHandling and NewTrolley
@@ -327,7 +333,7 @@ For more information about configuring and assigning policies, see the [Policy M
 
 **Why is an order not visible?**
 
-Check the selected date and search filters. Then check `FilterOptions`, `ExcludedOrderNumbers`, `ExcludedCustomerCodes`, the stock and department filters, and `FilterByDefaultTrolleyLocations`. For the latter policy, verify that the customer's default trolley-building location (`DEBITEUR.DEFKARLOC`) occurs in the policy list. Also check the packaging code through **Tables → Articles → Packaging data → Packaging types → Logistics** and make sure **Show in Trolley Loading** is enabled. When this option is disabled, order lines with that packaging code are not shown under **To process**, even when no app filters are active. An order without visible items to process is not shown.
+Check the selected date and search filters. Then check `FilterOptions`, `ExcludedOrderNumbers`, `ExcludedCustomerCodes`, the stock and department filters, and `FilterByDefaultTrolleyLocations`. If the location filter is active, check the order header (`ORDERKOPA.KARLOCATIE`) first. If it is empty, check the default location of the customer (`DEBITEUR.DEFKARLOC`). The applicable location must be listed in the active situation. Also check the packaging code through **Tables → Articles → Packaging data → Packaging types → Logistics** and make sure **Show in Trolley Loading** is enabled. When this option is disabled, order lines with that packaging code are not shown under **To process**, even when no app filters are active. An order without visible items to process is not shown.
 
 **Why can I not create a new trolley?**
 
