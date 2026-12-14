@@ -19,9 +19,15 @@ Erstellen Sie ein Formular mit Feldern für Ihren Anwendungsfall. Für eine allg
 3. Geben Sie jedem Feld eine eindeutige Beschriftung und prüfen Sie, welche Felder Pflichtfelder sind.
 4. Prüfen Sie in einer Testumgebung, ob sich das Formular absenden lässt und der Besucher eine Bestätigung erhält.
 
+Wenn das Formular direkt in einem Container steht, zum Beispiel direkt unter der Seite, wählen Sie unter **Größe** zwischen **S**, **M** und **L**.
+
 ## Google reCAPTCHA erstellen und aktivieren
 
+Wenn bei **Form** im **Navigator** ein Warnsymbol erscheint, bewegen Sie den Mauszeiger darauf, um die Meldung zu lesen. Prüfen Sie, ob reCAPTCHA im Formular aktiviert und für den Webshop konfiguriert ist. Folgen Sie dazu den Schritten unten.
+
 Mit reCAPTCHA v3 schützen Sie das Formular vor automatisiertem Spam. Google bewertet die Übermittlung im Hintergrund und weist ihr einen Punktwert zu.
+
+![Im niederländischen Navigator steht ein Warndreieck neben Formulier.](../../../assets/screenshots/components/form/recaptcha-warning.nl.jpg)
 
 ### 1. Schlüssel bei Google erstellen
 

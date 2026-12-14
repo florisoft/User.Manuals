@@ -27,4 +27,4 @@ Open het menu en zoek onder **Content management (CMS)** naar **Pagina’s**.
 
 1. Zoek de pagina op titel of **Url** in het paginaoverzicht.
 2. Open de pagina in de editor met de pijlknop bij de rij.
-3. Controleer de naam, navigatiezichtbaarheid, volgorde en zo nodig de publicatiedatum. Bekijk de wijzigingen in het paginavoorbeeld.
+3. Selecteer de pagina zelf in de **Navigator** om de pagina-instellingen te openen. Controleer de paginatitel, samenvatting en afbeelding. Bekijk de inhoud in de CMS-preview.

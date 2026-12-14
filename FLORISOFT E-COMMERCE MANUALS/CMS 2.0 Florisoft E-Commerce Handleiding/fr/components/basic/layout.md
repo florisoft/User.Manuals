@@ -49,16 +49,20 @@ Avec **Flexbox**, utilisez **Direction flex** pour placer les éléments côte �
 ## Répartir la largeur entre Layouts imbriqués
 
 1. Sélectionnez le premier Layout imbriqué dans le **Navigator**.
-2. Ouvrez **Disposition** et réglez **Largeur de colonne** pour l’écran sélectionné. Avec **Flexbox**, utilisez le curseur de **1** à **12**. Avec **Grille**, cliquez sur le bloc correspondant au nombre de colonnes voulues, par exemple le huitième pour **8 / 12**.
+2. Ouvrez **Disposition** et réglez **Largeur de colonne** avec le curseur de **1** à **12** pour l’écran sélectionné.
 3. Sélectionnez le Layout imbriqué suivant et choisissez sa propre valeur. Donnez des valeurs égales aux blocs qui doivent occuper le même espace. Augmentez la valeur du bloc qui doit occuper une plus grande part de la même ligne.
 4. Vérifiez les proportions dans l’aperçu. Les espacements et la largeur d’écran disponible influencent la place de chaque bloc.
 
 Les images montrent **Kolombreedte**, le libellé néerlandais de **Largeur de colonne**.
 
 ![En Flexbox, la largeur de colonne du premier Layout imbriqué est réglée sur 8.](../../../assets/screenshots/components/layout/column-width-flex.nl.jpg)
-![Huit colonnes de la grille sont sélectionnées. La valeur 8 / 12 figure en dessous.](../../../assets/screenshots/components/layout/column-width-grid.nl.jpg)
+Dans cet exemple, choisissez une ligne **Flexbox**. Réglez le Layout imbriqué avec **Paragraph** sur **8** et celui avec **Image** sur **4**. Le texte occupe ainsi plus de place que l’image. Pour trois cartes de même largeur dans la **Grille**, utilisez les colonnes **1–4**, **5–8** et **9–12**.
 
-Dans cet exemple, choisissez une ligne **Flexbox**. Réglez le Layout imbriqué avec **Paragraph** sur **8** et celui avec **Image** sur **4**. Le texte occupe ainsi plus de place que l’image. Pour trois cartes de même largeur, essayez une **Grille** avec trois Layouts réglés de la même façon, par exemple sur **4** chacun. Vérifiez leur répartition dans l’aperçu.
+### Placer un bloc dans la grille
+
+Sélectionnez un Layout imbriqué dans un Layout extérieur de type **Grille**. Ouvrez **Disposition**, puis choisissez la première et la dernière colonne dans le réglage de largeur. Par exemple, sélectionnez les colonnes **3** à **10** pour centrer un bloc de huit colonnes. Passez sur **Tablette** ou **Mobile** pour définir une position différente. Vérifiez le résultat dans l’aperçu du CMS.
+
+![Les colonnes 3 à 10 sont sélectionnées dans le réglage de largeur de colonne en néerlandais.](../../../assets/screenshots/components/layout/grid-column-range.nl.jpg)
 
 Pour un Layout placé directement dans un conteneur, par exemple sous la page, utilisez le réglage de taille. Le réglage de largeur de colonne est désactivé à ce niveau. Sélectionnez un Layout imbriqué pour répartir la largeur dans la section.
 
@@ -73,6 +77,8 @@ Pour un Layout placé directement dans un conteneur, par exemple sous la page, u
 5. Contrôlez aussi la tablette. Pour chaque taille, vérifiez l’ordre, la largeur du texte et les espacements. Ajustez la largeur de colonne pour la taille sélectionnée si nécessaire.
 
 ![Dans les réglages mobiles, la flèche vers le bas sélectionne la disposition en colonne.](../../../assets/screenshots/components/layout/mobile-direction.en.jpg)
+
+Si vous avez défini une valeur sur **Tablette** ou **Mobile**, utilisez le bouton de réinitialisation à côté du réglage pour rétablir la valeur héritée. **Tablette** reprend la valeur d’**Ordinateur**. **Mobile** reprend celle de **Tablette** si elle est définie, puis celle d’**Ordinateur** à défaut. Cela s’applique aussi aux marges intérieures et extérieures.
 
 Voir aussi [Tailles d’écran et visibilité](../../editor/device-visibility.md) et [Mettre en forme un composant](../../editor/component-styling.md).
 

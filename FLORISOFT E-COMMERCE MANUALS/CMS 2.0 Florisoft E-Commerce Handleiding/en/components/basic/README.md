@@ -4,4 +4,4 @@
 
 - [Collapsible](collapsible.md)
 - [Layout](layout.md)
-- [Text](text.md)
+- [Text Editor](text.md)

@@ -17,6 +17,10 @@ Utilisez **Tag** pour renseigner un réglage de composant avec une valeur de la 
 
 ![Dans les réglages de Header, Title est sélectionné sous Tag.](../../assets/screenshots/components/header/tag-title.en.jpg)
 
+### Afficher le titre de la page parente
+
+Sélectionnez **Header**, **Text Editor** ou **Paragraph**. Ouvrez l’onglet avec l’engrenage et choisissez le titre de la page parente dans **Tag**. Vérifiez dans l’aperçu d’une sous-page du CMS que le titre de sa page parente apparaît. Sur une carte Overview, vous pouvez ainsi afficher la rubrique à côté du titre de la sous-page.
+
 ## Rendre cliquable l’image d’une carte
 
 1. Ouvrez les paramètres de la sous-page. Choisissez son image et vérifiez son adresse web.

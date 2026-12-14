@@ -2,7 +2,7 @@
 
 [Premiers pas](README.md) · [Nederlands](../../../nl/components/get-started/paragraph.md) · [English](../../../en/components/get-started/paragraph.md) · [Deutsch](../../../de/components/get-started/paragraph.md) · [Español](../../../es/components/get-started/paragraph.md)
 
-Utilisez **Paragraph** pour une courte introduction ou un texte simple, sur une ou plusieurs colonnes. Pour la mise en forme avancée ou les variables, utilisez [Text](../basic/text.md).
+Utilisez **Paragraph** pour une courte introduction ou un texte simple, sur une ou plusieurs colonnes. Pour la mise en forme avancée ou les variables, utilisez [Text Editor](../basic/text.md).
 
 ## Trouver le composant
 

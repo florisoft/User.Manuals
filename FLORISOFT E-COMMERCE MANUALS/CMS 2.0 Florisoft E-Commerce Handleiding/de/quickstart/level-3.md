@@ -34,6 +34,8 @@ Erstellen Sie eine Katalog-Startseite mit zwei Einstiegen ins Sortiment und eine
 
 ![Der Abwärtspfeil in den mobilen Einstellungen des äußeren Layouts wählt die Spaltenrichtung.](../../assets/screenshots/components/layout/mobile-direction.en.jpg)
 
+Um eine Einstellung für Mobilgeräte zurückzusetzen, verwenden Sie die Schaltfläche neben der Einstellung. Das Mobilgerät übernimmt dann den Tablet-Wert, falls vorhanden, sonst den Desktop-Wert.
+
 ## 4. Produkte mit ProductsDisplay hervorheben
 
 1. Klicken Sie im **Navigator** neben dem Seitennamen auf die Schaltfläche zum Hinzufügen einer Komponente. Fügen Sie **ProductsDisplay** unter dem äußeren Layout auf derselben Ebene hinzu.

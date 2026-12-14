@@ -17,6 +17,10 @@ Use **Tag** to fill a component setting with a value from the page settings. A h
 
 ![In the Header settings, Title is selected under Tag.](../../assets/screenshots/components/header/tag-title.en.jpg)
 
+### Show the parent page title
+
+Select **Header**, **Text Editor**, or **Paragraph**. Open the gear tab and select the parent page title under **Tag**. Preview a child page in the CMS to check that the title of its parent appears. In an Overview card, you can use this to show the section name alongside the child page title.
+
 ## Make a card image clickable
 
 1. Open the child page settings. Set its image and check its web address.

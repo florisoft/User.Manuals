@@ -34,6 +34,8 @@ Maak een assortimenthomepage met twee ingangen en een raster met uitgelichte pro
 
 ![In de mobiele instellingen van de buitenste Layout kies je de kolomrichting met het pijltje omlaag.](../../assets/screenshots/components/layout/mobile-direction.en.jpg)
 
+Wil je een eigen instelling op **Mobile** terugzetten? Gebruik de terugzetknop naast die instelling. Mobile volgt daarna Tablet als je daar een eigen waarde hebt ingesteld, en anders Desktop.
+
 ## 4. Licht producten uit met ProductsDisplay
 
 1. Klik in de **Navigator** op **Component toevoegen** naast de paginanaam. Voeg **ProductsDisplay** toe en zet het onder de buitenste Layout, op hetzelfde niveau als die Layout.

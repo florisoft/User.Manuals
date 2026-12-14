@@ -19,7 +19,13 @@ The **Form** tile in the component picker. Click **+** in the lower right to add
 3. Give each field a clear label and check which fields are required.
 4. In a test environment, check that the submit button works and that the visitor receives confirmation.
 
+If the form sits directly in a container, for example directly under the page, choose **S**, **M**, or **L** under **Size**.
+
 ## Create and enable Google reCAPTCHA
+
+If **Form** shows a warning icon in **Navigator**, hover over it to read the message. Check whether **Use Recaptcha** is enabled on the form and whether reCAPTCHA is configured for the storefront. Follow the steps below.
+
+![The Dutch Navigator shows a warning triangle next to Formulier.](../../../assets/screenshots/components/form/recaptcha-warning.nl.jpg)
 
 Use reCAPTCHA v3 to protect the form from automated spam. Google assesses the submission in the background and assigns it a score.
 

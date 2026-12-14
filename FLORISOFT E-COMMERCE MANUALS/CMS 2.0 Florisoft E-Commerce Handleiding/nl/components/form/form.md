@@ -19,7 +19,13 @@ De tegel **Form** (Formulier) in de Engelse componentkiezer. Klik rechtsonder op
 3. Geef elk veld een begrijpelijke naam en controleer welke velden verplicht zijn.
 4. Controleer in een testomgeving of de verzendknop werkt en of de bezoeker een bevestiging krijgt.
 
+Staat het formulier rechtstreeks in een container, bijvoorbeeld direct onder de pagina? Kies dan bij **Formaat** uit **S**, **M** en **L**.
+
 ## Google reCAPTCHA aanmaken en inschakelen
+
+Zie je bij **Formulier** een waarschuwingspictogram in de **Navigator**? Wijs het pictogram aan om de melding te lezen. Controleer of **Gebruik Recaptcha** aanstaat voor het formulier en of reCAPTCHA in de webshopconfiguratie is ingesteld. Volg daarvoor de stappen hieronder.
+
+![In de Navigator staat een waarschuwingsdriehoek naast Formulier.](../../../assets/screenshots/components/form/recaptcha-warning.nl.jpg)
 
 Gebruik reCAPTCHA v3 om het formulier tegen automatische spam te beschermen. Google beoordeelt de verzending op de achtergrond met een score.
 

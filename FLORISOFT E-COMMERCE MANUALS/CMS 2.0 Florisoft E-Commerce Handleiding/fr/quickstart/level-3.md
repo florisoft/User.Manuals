@@ -34,6 +34,8 @@ Créez une page de catalogue avec deux accès à l’assortiment et une grille d
 
 ![Dans les réglages mobiles du Layout extérieur, la flèche vers le bas sélectionne la disposition en colonne.](../../assets/screenshots/components/layout/mobile-direction.en.jpg)
 
+Pour réinitialiser un réglage sur Mobile, utilisez le bouton à côté du réglage. Mobile reprend alors la valeur de Tablette si elle existe, ou celle d’Ordinateur.
+
 ## 4. Mettre des produits en avant avec ProductsDisplay
 
 1. Dans le **Navigator**, ajoutez **ProductsDisplay** sous le Layout extérieur avec le bouton à côté du nom de la page. Le Layout extérieur et ProductsDisplay doivent être au même niveau.

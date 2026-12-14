@@ -27,4 +27,4 @@ Open the menu and find the pages entry under **Content management (CMS)**.
 
 1. Find the page in the list by title or **Url**.
 2. Use the arrow button in the page’s row to open it in the editor.
-3. Check its name, navigation visibility, order, and publication date if applicable. Review the changes in the page preview.
+3. Select the page itself in **Navigator** to open its settings. Review the page title, summary, and image. Check the content in the CMS preview.

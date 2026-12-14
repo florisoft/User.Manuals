@@ -14,7 +14,7 @@ En **Navigator**, pulsa el botón para añadir un componente junto a la página.
 
 1. Selecciona **Login** en **Navigator**.
 2. Escribe un encabezado breve en **Texto del encabezado**, por ejemplo *Iniciar sesión en nuestra tienda*.
-3. Ajusta el **Tamaño** si está disponible.
+3. En **Tamaño**, elige **S**, **M** o **L** si el ajuste está disponible.
 4. En **ReturnUrl**, escribe la ruta que se abrirá tras iniciar sesión, por ejemplo `/es` si esa es la página de inicio de tu tienda.
 5. Comprueba en la vista previa que el encabezado está encima de los campos de identificación y que el botón de acceso es fácil de alcanzar en una pantalla estrecha.
 6. En un entorno de práctica, inicia sesión con una cuenta de prueba y comprueba que se abre la página esperada. [Guardar y publicar](../../pages/save-publish.md)

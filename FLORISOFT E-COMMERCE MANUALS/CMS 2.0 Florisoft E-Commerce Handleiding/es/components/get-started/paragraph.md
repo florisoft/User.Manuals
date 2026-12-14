@@ -2,7 +2,7 @@
 
 [Primeros pasos](README.md) · [Nederlands](../../../nl/components/get-started/paragraph.md) · [English](../../../en/components/get-started/paragraph.md) · [Deutsch](../../../de/components/get-started/paragraph.md) · [Français](../../../fr/components/get-started/paragraph.md)
 
-Usa **Paragraph** para una introducción breve o un texto sencillo en una o varias columnas. Si necesitas más formato o marcadores de posición, usa [Text](../basic/text.md).
+Usa **Paragraph** para una introducción breve o un texto sencillo en una o varias columnas. Si necesitas más formato o marcadores de posición, usa [Text Editor](../basic/text.md).
 
 ## Buscar el componente
 

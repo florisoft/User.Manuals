@@ -17,6 +17,10 @@ Usa **Tag** para rellenar un ajuste del componente con un valor de la página. P
 
 ![En los ajustes de Header, Title aparece seleccionado en Tag.](../../assets/screenshots/components/header/tag-title.en.jpg)
 
+### Mostrar el título de la página principal
+
+Selecciona **Header**, **Text Editor** o **Paragraph**. Abre la pestaña del engranaje y elige el título de la página principal en **Tag**. Abre la vista previa de una subpágina en el CMS y comprueba que aparezca el título de la página de la que depende. En una tarjeta de Overview, puedes mostrar así la sección junto al título de la subpágina.
+
 ## Añadir un enlace a la imagen de una tarjeta
 
 1. Abre los ajustes de la subpágina. Elige su imagen y comprueba su dirección web.

@@ -52,15 +52,19 @@ Bij **Flexbox** kies je met **Flexrichting** of de onderdelen naast of onder elk
 ## De breedte van sub-Layouts verdelen
 
 1. Selecteer de eerste sub-Layout in de **Navigator**.
-2. Open **Indeling** en stel **Kolombreedte** (**Column width**) in voor het gekozen schermformaat. Bij **Flexbox** gebruik je de schuifregelaar van **1** tot **12**. Bij **Grid** klik je op het vakje dat overeenkomt met het gewenste aantal kolommen. Klik bijvoorbeeld op het achtste vakje voor **8 / 12**.
+2. Open **Indeling** en stel **Kolombreedte** in voor het gekozen schermformaat. Gebruik de schuifregelaar van **1** tot **12**.
 3. Selecteer de volgende sub-Layout en stel daar de eigen waarde in. Gebruik gelijke waarden voor blokken die gelijk verdeeld moeten worden. Geef een blok een hogere waarde als het meer ruimte mag krijgen in dezelfde rij.
 4. Bekijk de verhouding in de preview. De ruimte tussen de blokken en het beschikbare schermformaat beïnvloeden hoeveel ruimte elk blok werkelijk krijgt.
 
 ![De Kolombreedte-regelaar van de eerste sub-Layout staat in Flexbox op 8.](../../../assets/screenshots/components/layout/column-width-flex.nl.jpg)
 
-![In Raster zijn acht kolomvakjes geselecteerd. Onder de vakjes staat 8 / 12.](../../../assets/screenshots/components/layout/column-width-grid.nl.jpg)
+Kies voor dit voorbeeld **Flexbox** in rijrichting. Stel de breedte van de sub-Layout met **Paragraph** in op **8** en die met **Image** op **4**. Zo krijgt de uitleg meer ruimte dan de afbeelding. Voor drie gelijke kaarten in **Grid** kun je kolommen **1–4**, **5–8** en **9–12** gebruiken.
 
-Kies voor dit voorbeeld **Flexbox** in rijrichting. Stel de breedte van de sub-Layout met **Paragraph** in op **8** en die met **Image** op **4**. Zo krijgt de uitleg meer ruimte dan de afbeelding. Probeer voor drie gelijkwaardige kaarten een **Grid** met drie sub-Layouts met dezelfde waarde, bijvoorbeeld **4** per blok. Controleer in de preview hoe de kaarten over de rijen worden verdeeld.
+### Een plek kiezen in Grid
+
+Selecteer een sub-Layout onder een buitenste Layout van het type **Grid**. Open **Indeling** en klik bij **Kolombreedte** eerst op de beginkolom en daarna op de eindkolom. Kies bijvoorbeeld kolom **3** tot en met **10** om een blok van acht kolommen te centreren. Kies bovenaan **Tablet** of **Mobile** om de plek apart in te stellen. Controleer het resultaat in de CMS-preview.
+
+![Bij Kolombreedte zijn de vakjes voor kolom 3 tot en met 10 geselecteerd.](../../../assets/screenshots/components/layout/grid-column-range.nl.jpg)
 
 Staat de Layout rechtstreeks in een container, bijvoorbeeld direct onder de pagina? Gebruik **Formaat** voor de breedte van die Layout. **Kolombreedte** is daar uitgeschakeld. Selecteer een sub-Layout om de breedte binnen de sectie te verdelen.
 
@@ -76,9 +80,11 @@ Staat de Layout rechtstreeks in een container, bijvoorbeeld direct onder de pagi
 
 ![In de mobiele instellingen is bij Flex direction de kolomrichting met het pijltje omlaag geselecteerd.](../../../assets/screenshots/components/layout/mobile-direction.en.jpg)
 
+Heb je op **Tablet** of **Mobile** een eigen waarde ingevuld? Gebruik de terugzetknop naast die instelling om weer de waarde van het grotere scherm te volgen. **Tablet** volgt **Desktop**. **Mobile** volgt **Tablet** als daar een eigen waarde staat, en anders **Desktop**. Dit geldt ook voor instellingen zoals opvulling en marge.
+
 Zie ook [Schermformaten en zichtbaarheid](../../editor/device-visibility.md) en [De opmaak van een onderdeel aanpassen](../../editor/component-styling.md).
 
-**Tip: gebruik een Layout als spacer.** Voeg in een Flexbox-rij of Grid een lege sub-Layout toe tussen twee gevulde sub-Layouts. Geef de spacer bij **Kolombreedte** bijvoorbeeld **2** van de **12** delen en de twee andere blokken elk **5**. Wil je verticale witruimte, gebruik dan via het paletpictogram **Padding** voor ruimte binnen een onderdeel of **Margin** voor ruimte erbuiten. Controleer in de CMS-preview of de lege kolom op mobiel nog gewenst is.
+**Tip: gebruik een Layout als spacer.** Voeg in een Flexbox-rij een lege sub-Layout toe tussen twee gevulde sub-Layouts. Geef de spacer bij **Kolombreedte** bijvoorbeeld **2** van de **12** delen en de twee andere blokken elk **5**. Wil je verticale witruimte, gebruik dan via het paletpictogram **Padding** voor ruimte binnen een onderdeel of **Margin** voor ruimte erbuiten. Controleer in de CMS-preview of de lege kolom op mobiel nog gewenst is.
 
 **Tip: laat bezoekers op mobiel door je kolommen vegen.** Zet de Layouts in een **Slider** en plaats elk blok als afzonderlijke dia. Stel bijvoorbeeld **3** zichtbare dia’s in op Desktop en **1** op Mobile. Zo staan de blokken op desktop naast elkaar en kan de bezoeker op mobiel naar het volgende blok vegen. [Layouts in een Slider zetten](../navigation/slider.md#layouts-in-een-slider-zetten)
 

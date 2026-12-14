@@ -14,7 +14,7 @@ Klik in de **Navigator** naast de pagina op **Component toevoegen**. Open **Gebr
 
 1. Selecteer **Login** in de **Navigator**.
 2. Vul bij **Headertext** een korte kop in, bijvoorbeeld *Inloggen bij onze webshop*.
-3. Kies bij **Size** het formaat van het formulier als die instelling beschikbaar is.
+3. Kies bij **Size** uit **S**, **M** en **L** als die instelling beschikbaar is.
 4. Vul bij **ReturnUrl** het pad in van de pagina waarop de bezoeker na het inloggen moet uitkomen, bijvoorbeeld `/nl` als dat de homepage van je webshop is.
 5. Bekijk het paginavoorbeeld. Controleer of de kop boven de velden **Gebruikersnaam** en **Wachtwoord** staat en of de knop **Inloggen** op een smal scherm goed bereikbaar is.
 6. Test in een oefenomgeving met een testaccount of inloggen werkt en of de ingestelde pagina opent. [Opslaan en publiceren](../../pages/save-publish.md)

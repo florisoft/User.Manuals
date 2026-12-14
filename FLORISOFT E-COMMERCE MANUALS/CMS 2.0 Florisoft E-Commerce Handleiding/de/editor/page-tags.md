@@ -17,6 +17,10 @@ Mit **Tag** übernehmen Sie Werte aus den Seiteneinstellungen in eine Komponente
 
 ![In den Header-Einstellungen ist unter Tag der Wert Title ausgewählt.](../../assets/screenshots/components/header/tag-title.en.jpg)
 
+### Den Titel der übergeordneten Seite anzeigen
+
+Wählen Sie **Header**, **Text Editor** oder **Paragraph**. Öffnen Sie den Tab mit dem Zahnrad und wählen Sie unter **Tag** den Titel der übergeordneten Seite. Prüfen Sie in der CMS-Vorschau einer Unterseite, ob der Titel der übergeordneten Seite erscheint. Auf einer Overview-Karte können Sie so die Rubrik neben dem Titel der Unterseite anzeigen.
+
 ## Ein Kartenbild anklickbar machen
 
 1. Öffnen Sie die Einstellungen der Unterseite. Legen Sie ihr Bild fest und prüfen Sie die Webadresse.

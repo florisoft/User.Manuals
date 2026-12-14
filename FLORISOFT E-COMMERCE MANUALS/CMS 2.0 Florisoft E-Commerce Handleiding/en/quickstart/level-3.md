@@ -34,6 +34,8 @@ Build a catalogue homepage with two ways into the range and a grid of featured p
 
 ![In the mobile settings for the outer Layout, the down arrow selects the column direction.](../../assets/screenshots/components/layout/mobile-direction.en.jpg)
 
+To clear a Mobile setting, use the reset button next to it. Mobile then follows Tablet if you set a value there, or Desktop otherwise.
+
 ## 4. Feature products with ProductsDisplay
 
 1. In **Navigator**, click the add-component button beside the page name. Add **ProductsDisplay** below the outer Layout at the same level.

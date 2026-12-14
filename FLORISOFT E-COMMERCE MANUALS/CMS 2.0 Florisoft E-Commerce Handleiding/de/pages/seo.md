@@ -8,3 +8,7 @@ Mit SEO-Einstellungen helfen Sie Suchmaschinen, das Thema Ihrer Seite zu versteh
 2. Schreiben Sie einen kurzen Titel, der die Seite eindeutig beschreibt. Erläutern Sie in der Beschreibung, was Besucher dort finden.
 3. Prüfen Sie gegebenenfalls die Einstellungen zur Indexierung und zur bevorzugten Adresse. Lassen Sie die Einstellungen prüfen, wenn Sie unsicher sind.
 4. Prüfen Sie Ihren Text und sichern Sie die Änderung wie unter [Speichern und veröffentlichen](save-publish.md) beschrieben.
+
+## Vorschau beim Teilen eines Seitenlinks
+
+Beim Teilen eines Seitenlinks kann die Plattform einen Titel, eine Beschreibung und ein Bild anzeigen. Der CMS-Editor übernimmt dafür automatisch den Seitentitel, die Zusammenfassung und das Bild aus den [Seiteneinstellungen](manage-pages.md). Aktualisieren Sie diese Angaben im CMS und veröffentlichen Sie die Seite, bevor Sie den geteilten Link prüfen.

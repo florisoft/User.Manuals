@@ -17,6 +17,10 @@ Met een **Tag** laat je een component een waarde uit de pagina-instellingen gebr
 
 ![In de instellingen van Header is bij Tag de waarde Title geselecteerd.](../../assets/screenshots/components/header/tag-title.en.jpg)
 
+### De titel van de bovenliggende pagina tonen
+
+Selecteer **Header**, **Text Editor** of **Paragraph**. Open het tabblad met het tandwiel en kies bij **Tag** de optie **Bovenliggende pagina titel**. Open de CMS-preview van een subpagina en controleer of de titel van de pagina erboven verschijnt. Op een kaart in Overview kun je zo de naam van de rubriek tonen naast de titel van de subpagina.
+
 ## Een klikbare afbeelding in een kaart gebruiken
 
 1. Open de instellingen van de onderliggende pagina. Stel de afbeelding in en controleer het webadres.

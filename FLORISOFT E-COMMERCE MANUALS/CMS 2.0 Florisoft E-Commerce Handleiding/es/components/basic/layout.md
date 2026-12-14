@@ -49,16 +49,20 @@ En **Flexbox**, usa **Dirección flex** para situar los elementos en fila o en c
 ## Repartir la anchura entre Layouts anidados
 
 1. Selecciona el primer Layout anidado en **Navigator**.
-2. Abre **Disposición** y ajusta **Ancho de columna** para el tamaño de pantalla elegido. En **Flexbox**, usa el control de **1** a **12**. En **Cuadrícula**, pulsa el bloque que corresponde al número de columnas deseado, por ejemplo el octavo para **8 / 12**.
+2. Abre **Disposición** y usa el control **Ancho de columna**, de **1** a **12**, para la pantalla elegida.
 3. Selecciona el siguiente Layout anidado y ajusta su valor. Pon el mismo valor en los bloques que deben repartirse el espacio por igual. Dale un valor mayor al bloque que debe ocupar más de la misma fila.
 4. Comprueba las proporciones en la vista previa. La separación y el ancho disponible de pantalla influyen en el espacio de cada bloque.
 
 Las imágenes muestran **Kolombreedte**, el nombre de **Ancho de columna** en neerlandés.
 
 ![En Flexbox, el ancho de columna del primer Layout anidado está en 8.](../../../assets/screenshots/components/layout/column-width-flex.nl.jpg)
-![Hay ocho columnas seleccionadas en la cuadrícula. Debajo aparece 8 / 12.](../../../assets/screenshots/components/layout/column-width-grid.nl.jpg)
+Para este ejemplo, usa **Flexbox** en fila. Pon **8** en el Layout anidado que contiene **Paragraph** y **4** en el que contiene **Image**. Así la explicación tiene más espacio. Para tres tarjetas iguales en **Cuadrícula**, usa las columnas **1–4**, **5–8** y **9–12**.
 
-Para este ejemplo, usa **Flexbox** en fila. Pon **8** en el Layout anidado que contiene **Paragraph** y **4** en el que contiene **Image**. Así la explicación tiene más espacio. Para tres tarjetas iguales, prueba una **Cuadrícula** con tres Layouts anidados del mismo valor, por ejemplo **4** cada uno. Revisa en la vista previa cómo se reparten por filas.
+### Colocar un bloque en la cuadrícula
+
+Selecciona un Layout anidado cuyo Layout exterior sea de tipo **Cuadrícula**. Abre **Disposición** y, en el ajuste de ancho, elige primero la columna inicial y después la final. Por ejemplo, selecciona las columnas **3** a **10** para centrar un bloque de ocho columnas. Cambia a **Tableta** o **Móvil** para ajustar la posición por separado. Comprueba el resultado en la vista previa del CMS.
+
+![En el ajuste de ancho de columna en neerlandés están seleccionadas las columnas 3 a 10.](../../../assets/screenshots/components/layout/grid-column-range.nl.jpg)
 
 Para un Layout que está directamente en un contenedor, por ejemplo debajo de la página, usa el ajuste de tamaño. El ancho de columna está desactivado en ese nivel. Selecciona un Layout anidado para repartir el ancho dentro de la sección.
 
@@ -73,6 +77,8 @@ Para un Layout que está directamente en un contenedor, por ejemplo debajo de la
 5. Revisa también la vista de tableta. Comprueba el orden, la anchura del texto y la separación en cada tamaño. Ajusta el ancho de columna del tamaño seleccionado si hace falta.
 
 ![En los ajustes para móviles, la flecha hacia abajo selecciona la dirección de columna.](../../../assets/screenshots/components/layout/mobile-direction.en.jpg)
+
+Si has definido un valor en **Tableta** o **Móvil**, usa el botón de restablecer junto al ajuste para recuperar el valor heredado. **Tableta** toma el valor de **Escritorio**. **Móvil** toma el de **Tableta** si allí hay un valor propio, o el de **Escritorio** en caso contrario. También se aplica al relleno y a los márgenes.
 
 Consulta también [Tamaños de pantalla y visibilidad](../../editor/device-visibility.md) y [Dar estilo a un componente](../../editor/component-styling.md).
 

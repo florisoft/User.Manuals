@@ -25,4 +25,4 @@ Ouvrez le menu à trois lignes en haut à gauche. Dans la rubrique de gestion de
 
 1. Cherchez la page dans la liste par son titre ou son **URL**.
 2. Ouvrez-la dans l’éditeur avec le bouton fléché de sa ligne.
-3. Vérifiez son nom, sa visibilité dans la navigation, son ordre et, le cas échéant, sa date de publication. Contrôlez les changements dans l’aperçu du CMS.
+3. Sélectionnez la page elle-même dans le **Navigator** pour ouvrir ses réglages. Vérifiez le titre, le résumé et l’image de la page. Contrôlez le contenu dans l’aperçu du CMS.

@@ -50,7 +50,7 @@ Bei **Flexbox** ordnen Sie Elemente mit **Flex-Richtung** neben- oder untereinan
 ## Die Breite zwischen verschachtelten Layouts aufteilen
 
 1. Wählen Sie das erste verschachtelte Layout im **Navigator**.
-2. Öffnen Sie **Layout** und stellen Sie **Spaltenbreite** für die gewählte Bildschirmgröße ein. Bei **Flexbox** verwenden Sie den Schieberegler von **1** bis **12**. Bei **Raster** klicken Sie auf das Feld für die gewünschte Spaltenzahl, etwa auf das achte Feld für **8 / 12**.
+2. Öffnen Sie **Layout** und stellen Sie mit dem Regler **Spaltenbreite** einen Wert von **1** bis **12** für die gewählte Bildschirmgröße ein.
 3. Wählen Sie das nächste verschachtelte Layout und geben Sie ihm einen eigenen Wert. Verwenden Sie gleiche Werte, wenn Blöcke gleich viel Platz erhalten sollen. Geben Sie einem Block einen größeren Wert, wenn er mehr Platz in derselben Zeile einnehmen soll.
 4. Prüfen Sie die Proportionen in der Vorschau. Die Abstände zwischen den Blöcken und die verfügbare Bildschirmbreite beeinflussen, wie viel Platz jeder Block erhält.
 
@@ -58,9 +58,13 @@ Die Abbildungen zeigen **Kolombreedte**, die niederländische Bezeichnung für *
 
 ![Die Spaltenbreite des ersten verschachtelten Layouts steht in Flexbox auf 8.](../../../assets/screenshots/components/layout/column-width-flex.nl.jpg)
 
-![Im Raster sind acht Spalten ausgewählt. Darunter steht 8 / 12.](../../../assets/screenshots/components/layout/column-width-grid.nl.jpg)
+Verwenden Sie für dieses Beispiel eine **Flexbox**-Zeile. Geben Sie dem verschachtelten Layout mit **Paragraph** den Wert **8** und dem Layout mit **Image** den Wert **4**. Die Erklärung erhält so mehr Platz als das Bild. Für drei gleich breite Karten im **Raster** können Sie die Spalten **1–4**, **5–8** und **9–12** verwenden.
 
-Verwenden Sie für dieses Beispiel eine **Flexbox**-Zeile. Geben Sie dem verschachtelten Layout mit **Paragraph** den Wert **8** und dem Layout mit **Image** den Wert **4**. Die Erklärung erhält so mehr Platz als das Bild. Für drei gleich breite Karten können Sie ein **Raster** mit drei verschachtelten Layouts einrichten und jedem den Wert **4** geben. Prüfen Sie in der Vorschau, wie sich die Karten auf die Zeilen verteilen.
+### Einen Block im Raster positionieren
+
+Wählen Sie ein verschachteltes Layout unter einem äußeren Layout vom Typ **Raster**. Öffnen Sie **Layout** und wählen Sie bei der Spaltenbreite zuerst die Anfangsspalte und dann die Endspalte. Wählen Sie zum Beispiel die Spalten **3** bis **10**, um einen Block mit acht Spalten zu zentrieren. Wechseln Sie oben zu **Tablet** oder **Mobilgerät**, um die Position gesondert einzustellen. Prüfen Sie das Ergebnis in der CMS-Vorschau.
+
+![In den niederländischen Einstellungen zur Spaltenbreite sind die Spalten 3 bis 10 ausgewählt.](../../../assets/screenshots/components/layout/grid-column-range.nl.jpg)
 
 Wenn ein Layout direkt in einem Container steht, etwa direkt unter der Seite, stellen Sie seine Breite über **Größe** ein. Die **Spaltenbreite** ist auf dieser Ebene deaktiviert. Wählen Sie ein verschachteltes Layout, um die Breite innerhalb des Abschnitts aufzuteilen.
 
@@ -76,9 +80,11 @@ Wenn ein Layout direkt in einem Container steht, etwa direkt unter der Seite, st
 
 ![Unter Flex direction ist in den mobilen Einstellungen der Abwärtspfeil für die Spaltenrichtung ausgewählt.](../../../assets/screenshots/components/layout/mobile-direction.en.jpg)
 
+Haben Sie für **Tablet** oder **Mobilgerät** einen eigenen Wert eingestellt? Nutzen Sie die Schaltfläche zum Zurücksetzen neben der Einstellung. **Tablet** übernimmt dann den Wert von **Desktop**. **Mobilgerät** übernimmt den Tablet-Wert, wenn dort ein eigener Wert eingestellt ist, sonst den Desktop-Wert. Das gilt auch für Innen- und Außenabstände.
+
 Siehe auch [Bildschirmgrößen und Sichtbarkeit](../../editor/device-visibility.md) und [Eine Komponente gestalten](../../editor/component-styling.md).
 
-**Tipp: Verwenden Sie ein Layout als Abstandhalter.** Fügen Sie in einer Flexbox-Zeile oder in einem Raster zwischen zwei gefüllten Layouts ein leeres verschachteltes Layout hinzu. Geben Sie dem Abstandhalter unter **Spaltenbreite** beispielsweise **2** von **12** Einheiten und den anderen Blöcken jeweils **5**. Für vertikalen Platz verwenden Sie auf der Registerkarte mit dem Palettensymbol den **Innenabstand** innerhalb einer Komponente oder den Außenabstand außerhalb. Prüfen Sie in der CMS-Vorschau, ob die leere Spalte auf dem Smartphone sinnvoll ist.
+**Tipp: Verwenden Sie ein Layout als Abstandhalter.** Fügen Sie in einer Flexbox-Zeile zwischen zwei gefüllten Layouts ein leeres verschachteltes Layout hinzu. Geben Sie dem Abstandhalter unter **Spaltenbreite** beispielsweise **2** von **12** Einheiten und den anderen Blöcken jeweils **5**. Für vertikalen Platz verwenden Sie auf der Registerkarte mit dem Palettensymbol den **Innenabstand** innerhalb einer Komponente oder den Außenabstand außerhalb. Prüfen Sie in der CMS-Vorschau, ob die leere Spalte auf dem Smartphone sinnvoll ist.
 
 **Tipp: Lassen Sie Besucher auf dem Smartphone durch die Spalten wischen.** Fügen Sie Ihre Layouts in einen **Slider** ein und verwenden Sie einen Block pro Folie. Stellen Sie beispielsweise **3** sichtbare Folien für Desktop und **1** für Mobilgeräte ein. So stehen die Blöcke auf dem Computer nebeneinander und auf dem Smartphone kann man zum nächsten Block wischen. [Layouts in einen Slider einfügen](../navigation/slider.md#layouts-in-einen-slider-einfügen)
 

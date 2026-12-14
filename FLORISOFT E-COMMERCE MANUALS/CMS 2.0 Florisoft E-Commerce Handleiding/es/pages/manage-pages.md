@@ -25,4 +25,4 @@ Abre el menú de tres líneas arriba a la izquierda. En el apartado de gestión 
 
 1. Busca la página en la lista por su título o **URL**.
 2. Ábrela en el editor con la flecha de su fila.
-3. Revisa el nombre, la visibilidad en la navegación, el orden y, si corresponde, la fecha de publicación. Comprueba los cambios en la vista previa del CMS.
+3. Selecciona la propia página en **Navigator** para abrir sus ajustes. Revisa el título, el resumen y la imagen. Comprueba el contenido en la vista previa del CMS.

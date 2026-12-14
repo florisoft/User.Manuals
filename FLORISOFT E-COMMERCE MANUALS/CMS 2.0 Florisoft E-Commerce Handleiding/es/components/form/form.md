@@ -17,9 +17,15 @@ Abre la página en el editor del CMS. En **Navigator**, a la derecha, pulsa el b
 3. Escribe una etiqueta clara para cada campo y comprueba cuáles son obligatorios.
 4. En un entorno de prueba, comprueba que se puede enviar y que el visitante recibe una confirmación.
 
+Si el formulario está directamente dentro de un contenedor, por ejemplo, debajo de la página, elige el tamaño **S**, **M** o **L**.
+
 ## Crear y activar Google reCAPTCHA
 
+Si ves un icono de advertencia junto a **Formulario** en **Navigator**, pasa el puntero por encima para leer el aviso. Comprueba que reCAPTCHA esté activado para el formulario y configurado para la tienda. Sigue los pasos de abajo.
+
 Usa reCAPTCHA v3 para proteger el formulario del spam automatizado. Google evalúa el envío en segundo plano y le asigna una puntuación.
+
+![En el Navigator neerlandés hay un triángulo de advertencia junto a Formulier.](../../../assets/screenshots/components/form/recaptcha-warning.nl.jpg)
 
 ### 1. Crear las claves en Google
 

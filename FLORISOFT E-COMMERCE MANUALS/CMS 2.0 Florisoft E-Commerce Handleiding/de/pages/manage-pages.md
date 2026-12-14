@@ -25,4 +25,4 @@ In der Seitenliste des CMS erstellen, finden und ordnen Sie Seiten. Jede Seite h
 
 1. Suchen Sie in der Liste nach dem Titel oder der **URL**.
 2. Öffnen Sie die Seite über die Pfeilschaltfläche in ihrer Zeile.
-3. Prüfen Sie den Namen, die Sichtbarkeit in der Navigation, die Reihenfolge und gegebenenfalls das Veröffentlichungsdatum. Sehen Sie sich die Änderungen in der Vorschau an.
+3. Wählen Sie die Seite selbst im **Navigator**, um ihre Einstellungen zu öffnen. Prüfen Sie Seitentitel, Zusammenfassung und Bild. Kontrollieren Sie den Inhalt in der CMS-Vorschau.

@@ -2,7 +2,7 @@
 
 [Avancé](README.md) · [Nederlands](../../../nl/components/advanced/overview.md) · [English](../../../en/components/advanced/overview.md) · [Deutsch](../../../de/components/advanced/overview.md) · [Español](../../../es/components/advanced/overview.md)
 
-Utilisez **Overview** pour afficher les sous-pages d’une page du CMS sous forme de cartes. Créez par exemple une page d’inspiration avec une carte par sujet.
+Utilisez **Overview** pour afficher sous forme de cartes les sous-pages d’une ou de plusieurs pages du CMS. Créez par exemple une page d’inspiration avec une carte par thème.
 
 ## Ajouter Overview
 
@@ -15,16 +15,16 @@ Ouvrez la page dans l’éditeur du CMS. Dans le **Navigator**, cliquez sur le b
 Créez le modèle de carte avant de l’associer. Ajoutez un **Layout**, placez-y un **Header** et ouvrez, pour chaque composant, l’onglet avec l’icône d’engrenage. Sous **Tag**, associez **Link** au Layout et **Title** au Header. Enregistrez le modèle. Chaque carte reprend ainsi le titre et le lien de la sous-page correspondante.
 
 1. Dans la liste des pages du CMS, créez les sous-pages avec le bouton d’ajout de sous-page à côté de leur page parente.
-2. Sélectionnez **Overview**, puis choisissez la page parente dont vous souhaitez afficher les sous-pages.
-3. Dans **TemplateId**, sélectionnez le modèle qui définit la disposition de chaque carte.
-4. Réglez le nombre d’éléments et le nombre d’éléments par rangée. Activez la pagination pour permettre aux visiteurs de parcourir plusieurs pages de cartes.
-5. Choisissez un espacement prédéfini ou personnalisé entre les cartes. Si vous choisissez un espacement personnalisé, saisissez la valeur souhaitée.
+2. Commencez sur **Ordinateur**. Sélectionnez **Overview**, puis choisissez une ou plusieurs pages parentes dont vous souhaitez afficher les sous-pages.
+3. Dans **TemplateId**, choisissez le modèle de carte. Réglez ensuite le nombre maximal de cartes, le nombre par ligne, la pagination et l’espacement.
+4. Passez sur **Tablette** et **Mobile** pour ajuster ces réglages à chaque écran. La sélection des pages parentes s’applique à tous les appareils.
+5. Activez la pagination si les visiteurs doivent pouvoir parcourir plusieurs pages de cartes. Pour l’espacement, choisissez une valeur prédéfinie ou saisissez votre propre valeur.
 6. Contrôlez la disposition et le contenu des cartes dans l’aperçu du CMS sur ordinateur et mobile. En mode édition, les cartes ne permettent pas d’ouvrir les sous-pages.
 7. Une fois la page de récapitulatif et ses sous-pages publiées, ouvrez le récapitulatif dans la boutique. Cliquez sur les cartes pour vérifier qu’elles ouvrent les bonnes sous-pages.
 
 La page qui contient **Overview** est exclue de son propre aperçu de cartes.
 
-![Les réglages néerlandais d’Overview affichent la page parente, TemplateId, le nombre d’éléments, la pagination et l’espacement.](../../../assets/screenshots/components/overview/settings.nl.jpg)
+![Sur ordinateur, les réglages néerlandais d’Overview affichent la page parente, le modèle de carte, le nombre de cartes par ligne, la pagination et l’espacement.](../../../assets/screenshots/components/overview/settings-responsive.nl.jpg)
 
 ![Deux cartes Overview côte à côte, intitulées Planten voor schaduw et Planten voor zon.](../../../assets/screenshots/components/overview/cards-preview.nl.jpg)
 

@@ -14,7 +14,7 @@ In **Navigator**, click the add-component button beside the page. Open **User** 
 
 1. Select **Login** in **Navigator**.
 2. Enter a short heading under **Headertext**, such as *Sign in to our shop*.
-3. Choose the form size under **Size** when the setting is available.
+3. Under **Size**, choose **S**, **M**, or **L** when the setting is available.
 4. Under **ReturnUrl**, enter the path visitors should open after signing in, such as `/en` if that is your storefront homepage.
 5. Open the page preview. Check that the heading appears above the username and password fields and that it is easy to reach the sign-in button on a narrow screen.
 6. In a practice environment, sign in with a test account and check that the intended page opens. [Save and publish](../../pages/save-publish.md)

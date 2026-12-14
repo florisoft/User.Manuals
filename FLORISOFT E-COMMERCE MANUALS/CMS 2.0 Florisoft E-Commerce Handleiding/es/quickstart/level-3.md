@@ -34,6 +34,8 @@ Crea la página de inicio de un catálogo con dos accesos al surtido y una cuadr
 
 ![En los ajustes para móviles del Layout exterior, la flecha hacia abajo selecciona la dirección de columna.](../../assets/screenshots/components/layout/mobile-direction.en.jpg)
 
+Para restablecer un ajuste en Móvil, usa el botón junto al ajuste. Móvil recupera el valor de Tableta si lo has definido allí, o el de Escritorio en caso contrario.
+
 ## 4. Destacar productos con ProductsDisplay
 
 1. En **Navigator**, añade **ProductsDisplay** debajo del Layout exterior con el botón junto al nombre de la página. El Layout exterior y ProductsDisplay deben quedar al mismo nivel.

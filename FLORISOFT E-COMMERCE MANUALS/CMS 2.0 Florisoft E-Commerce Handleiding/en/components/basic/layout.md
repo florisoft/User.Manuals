@@ -52,7 +52,7 @@ With **Flexbox**, use **Flex direction** to place items next to one another or s
 ## Divide the width between nested Layouts
 
 1. Select the first nested Layout in **Navigator**.
-2. Open **Layout** and set **Column width** for the selected screen size. With **Flexbox**, use the slider from **1** to **12**. With **Grid**, click the block that matches the number of columns you want. For example, click the eighth block for **8 / 12**.
+2. Open **Layout** and use the **Column width** slider from **1** to **12** for the selected screen size.
 3. Select the next nested Layout and set its own value. Use equal values for blocks that should share the space evenly. Give a block a higher value when it should use more of the same row.
 4. Check the proportions in the preview. The gaps between blocks and the available screen size affect how much room each block gets.
 
@@ -60,9 +60,13 @@ The screenshots show **Kolombreedte**, the Dutch label for **Column width**.
 
 ![The first nested Layout has a Flexbox column width of 8.](../../../assets/screenshots/components/layout/column-width-flex.nl.jpg)
 
-![Eight grid columns are selected. The value 8 / 12 appears below them.](../../../assets/screenshots/components/layout/column-width-grid.nl.jpg)
+For this example, use a **Flexbox** row. Set the nested Layout with **Paragraph** to **8** and the one with **Image** to **4**. This gives the explanation more room than the image. For three equal cards in **Grid**, use columns **1–4**, **5–8**, and **9–12**.
 
-For this example, use a **Flexbox** row. Set the nested Layout with **Paragraph** to **8** and the one with **Image** to **4**. This gives the explanation more room than the image. For three equal cards, try a **Grid** with three nested Layouts set to the same value, such as **4** each. Check in the preview how the cards are distributed across rows.
+### Position an item in Grid
+
+Select a nested Layout whose outer Layout uses **Grid**. Open **Layout** and select the start column and then the end column in **Column width**. For example, select columns **3** through **10** to center an eight-column block. Switch to **Tablet** or **Mobile** at the top to set a different position. Check the result in the CMS preview.
+
+![Columns 3 to 10 are selected in the Dutch column-width settings.](../../../assets/screenshots/components/layout/grid-column-range.nl.jpg)
 
 For a Layout directly inside a container, such as directly under the page, use **Size** to set its width. **Column width** is disabled at that level. Select a nested Layout to distribute the width within the section.
 
@@ -78,9 +82,11 @@ For a Layout directly inside a container, such as directly under the page, use *
 
 ![In the mobile settings, the down arrow under Flex direction is selected for the column direction.](../../../assets/screenshots/components/layout/mobile-direction.en.jpg)
 
+If you set a value on **Tablet** or **Mobile**, use the reset button next to it to inherit the value again. **Tablet** inherits from **Desktop**. **Mobile** inherits from **Tablet** when Tablet has its own value, and otherwise from **Desktop**. This also applies to settings such as padding and margin.
+
 See also [Screen sizes and visibility](../../editor/device-visibility.md) and [Style a component](../../editor/component-styling.md).
 
-**Tip: use a Layout as a spacer.** In a Flexbox row or Grid, add an empty nested Layout between two nested Layouts with content. Under **Column width**, give the spacer **2** of the **12** units, for example, and give the other blocks **5** each. For vertical space, use **Padding** inside a component or **Margin** outside it in the tab with the palette icon. Check in the CMS preview whether the empty column still makes sense on mobile.
+**Tip: use a Layout as a spacer.** In a Flexbox row, add an empty nested Layout between two nested Layouts with content. Under **Column width**, give the spacer **2** of the **12** units, for example, and give the other blocks **5** each. For vertical space, use **Padding** inside a component or **Margin** outside it in the tab with the palette icon. Check in the CMS preview whether the empty column still makes sense on mobile.
 
 **Tip: let visitors swipe through columns on mobile.** Put your Layouts in a **Slider** and use one block per slide. Set it to show **3** slides on Desktop and **1** on Mobile, for example. The blocks sit side by side on desktop and visitors can swipe to the next block on mobile. [Put Layouts in a Slider](../navigation/slider.md#put-layouts-in-a-slider)
 

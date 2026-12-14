@@ -14,7 +14,7 @@ Klicken Sie im **Navigator** auf die Schaltfläche zum Hinzufügen einer Kompone
 
 1. Wählen Sie **Login** im **Navigator**.
 2. Geben Sie unter **Überschrift** eine kurze Überschrift ein, etwa *In unserem Shop anmelden*.
-3. Wählen Sie unter **Größe** die Formulargröße, sofern die Einstellung verfügbar ist.
+3. Wählen Sie unter **Größe** zwischen **S**, **M** und **L**, sofern die Einstellung verfügbar ist.
 4. Geben Sie unter **ReturnUrl** den Pfad ein, der sich nach der Anmeldung öffnen soll, etwa `/de`, wenn das die Startseite Ihres Webshops ist.
 5. Prüfen Sie in der Vorschau, ob die Überschrift über den Feldern für Benutzername und Passwort erscheint und die Anmeldeschaltfläche auch auf schmalen Bildschirmen leicht erreichbar ist.
 6. Melden Sie sich in einer Übungsumgebung mit einem Testkonto an und prüfen Sie, ob sich die gewünschte Seite öffnet. [Speichern und veröffentlichen](../../pages/save-publish.md)
