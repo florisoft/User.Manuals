@@ -301,6 +301,8 @@ When manual picking is allowed:
 4. check the details screen;
 5. confirm the pick.
 
+When you confirm the pick, Florisoft marks the order item as manually picked. If the order item does not exist yet, Florisoft saves this information on the division and automatically transfers it to the order item during posting.
+
 Use this option only when a barcode is missing or cannot be scanned. The picker remains responsible for checking the product, location and quantity.
 
 ---

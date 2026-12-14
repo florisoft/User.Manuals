@@ -301,6 +301,8 @@ Wanneer handmatig picken is toegestaan:
 4. controleer het detailscherm;
 5. bevestig de pick.
 
+Na bevestiging van de pick registreert Florisoft op de orderregel dat je handmatig hebt gepickt. Bestaat de orderregel nog niet? Dan bewaart Florisoft de registratie bij de verdeling en neemt die bij het doorboeken automatisch over op de orderregel.
+
 Gebruik deze mogelijkheid alleen wanneer de barcode ontbreekt of niet kan worden gescand. De picker blijft verantwoordelijk voor controle van artikel, locatie en hoeveelheid.
 
 ---
