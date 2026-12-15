@@ -162,6 +162,7 @@ The following properties are available:
 | --- | --- | --- |
 | Location | `Location` | Yes |
 | Colli | `Colli` | Yes |
+| Total colli | `TotalColli` | No |
 | Colli content | `ContentColli` | Yes |
 | Remainder | `Remainder` | Yes |
 | Sales unit | `SalesUnit` | Yes |
@@ -179,9 +180,10 @@ The following properties are available:
 | Scan quantity | `ScanQuantity` | Yes |
 | Box content | `ContentBox` | Yes |
 | Stock description | `StockDescription` | No |
+| Expiration date | `ProductExpirationDate` | No |
 | Quality code | `QualityCode` | Yes |
 
-For example, add `QualityCode` to both lists if a user needs to see and change the quality code. Stock description and Latest scan time always remain read-only.
+For example, add `QualityCode` to both lists if a user needs to see and change the quality code. Stock description, Latest scan time, Total colli and Expiration date always remain read-only.
 
 ### Enter a scan code using the scanner
 

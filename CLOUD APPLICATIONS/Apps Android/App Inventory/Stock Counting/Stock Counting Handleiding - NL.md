@@ -162,6 +162,7 @@ De volgende eigenschappen zijn beschikbaar:
 | --- | --- | --- |
 | Locatie | `Location` | Ja |
 | Kolli | `Colli` | Ja |
+| Totaal kolli | `TotalColli` | Nee |
 | Inhoud kolli | `ContentColli` | Ja |
 | Restant | `Remainder` | Ja |
 | Verkoopeenheid | `SalesUnit` | Ja |
@@ -179,9 +180,10 @@ De volgende eigenschappen zijn beschikbaar:
 | Scanaantal | `ScanQuantity` | Ja |
 | Inhoud doos | `ContentBox` | Ja |
 | Voorraadomschrijving | `StockDescription` | Nee |
+| Houdbaarheidsdatum | `ProductExpirationDate` | Nee |
 | Kwaliteitscode | `QualityCode` | Ja |
 
-Voeg bijvoorbeeld `QualityCode` aan beide lijsten toe wanneer een gebruiker de kwaliteitscode moet kunnen zien én wijzigen. Voorraadomschrijving en Laatste scantijd blijven altijd alleen-lezen.
+Voeg bijvoorbeeld `QualityCode` aan beide lijsten toe wanneer een gebruiker de kwaliteitscode moet kunnen zien én wijzigen. Voorraadomschrijving, Laatste scantijd, Totaal kolli en Houdbaarheidsdatum blijven altijd alleen-lezen.
 
 ### Een scancode met de scanner vastleggen
 
