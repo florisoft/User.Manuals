@@ -93,6 +93,30 @@ Voor deze optie is een geldige licentie voor **Entry Control** (`Logistics.Recei
 
 Op het partij-detail kunt u direct aantallen aanpassen en een mutatie doorvoeren.
 
+### Zichtbare en bewerkbare partijdetails
+
+De policygroep `ConsolidationStockItemDetailSettings` bevat:
+
+| Policy | Werking |
+| --- | --- |
+| `AvailableStockitemDetails` | Selecteert de zichtbare eigenschappen en hun volgorde in het scherm. |
+| `AllowEditStockitemDetails` | Bepaalt welke zichtbare eigenschappen de gebruiker mag aanpassen. Alleen zichtbaar maken geeft geen wijzigingsrecht. |
+
+De volgende eigenschappen zijn beschikbaar:
+
+| Eigenschap | Policywaarde | Bewerkbaar indien toegestaan |
+| --- | --- | --- |
+| Locatie | `Location` | Ja |
+| Kolli | `Colli` | Ja |
+| Totaal kolli | `TotalColli` | Nee |
+| Inhoud kolli | `ContentColli` | Ja |
+| Inhoud doos | `ContentBox` | Ja |
+| Restant | `Remainder` | Ja |
+| Totaal | `Total` | Ja |
+| Houdbaarheidsdatum | `ProductExpirationDate` | Nee |
+
+Voeg een eigenschap toe aan `AvailableStockitemDetails` om deze te tonen. Voeg een bewerkbare eigenschap ook toe aan `AllowEditStockitemDetails` om wijzigingen toe te staan. Totaal kolli en Houdbaarheidsdatum blijven alleen-lezen.
+
 ### Controlestatus vastleggen
 
 Controleert u een partij zonder gegevens te wijzigen, dan legt de app de controlestatus automatisch vast bij de eerstvolgende geslaagde vervolgactie: scan een volgende partij, scan een andere locatie of ga terug naar het beginscherm. Alleen de laatst gecontroleerde partij krijgt deze status. Mislukt de vervolgactie, dan blijft de controlestatus ongewijzigd.

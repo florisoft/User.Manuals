@@ -93,6 +93,30 @@ This option requires a valid **Entry Control** license (`Logistics.Receiving.Ent
 
 In the parcel detail view, you can adjust quantities directly and process a mutation.
 
+### Visible and editable parcel details
+
+The `ConsolidationStockItemDetailSettings` policy group contains:
+
+| Policy | Behavior |
+| --- | --- |
+| `AvailableStockitemDetails` | Selects the visible properties and their display order. |
+| `AllowEditStockitemDetails` | Determines which visible properties the user may change. Making a field visible does not make it editable. |
+
+The following properties are available:
+
+| Property | Policy value | Editable when permitted |
+| --- | --- | --- |
+| Location | `Location` | Yes |
+| Colli | `Colli` | Yes |
+| Total colli | `TotalColli` | No |
+| Colli content | `ContentColli` | Yes |
+| Box content | `ContentBox` | Yes |
+| Remainder | `Remainder` | Yes |
+| Total | `Total` | Yes |
+| Expiration date | `ProductExpirationDate` | No |
+
+Add a property to `AvailableStockitemDetails` to display it. Also add an editable property to `AllowEditStockitemDetails` to allow changes. Total colli and Expiration date remain read-only.
+
 ### Recording the check status
 
 If you check a parcel without changing its details, the app records the check status automatically after the next successful follow-up action: scan another parcel, scan a different location, or return to the Home screen. Only the last checked parcel receives this status. If the follow-up action fails, the check status remains unchanged.
