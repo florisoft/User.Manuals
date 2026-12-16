@@ -21,6 +21,7 @@ De beschreven aanvullende opties zijn afhankelijk van uw Florisoft-versie. Laat 
 - [Aanmaken van een leverancier](#aanmaken-van-een-leverancier)
 - [Aanmaken van een back-up voorraad](#aanmaken-van-een-back-up-voorraad)
 - [Koppelen van veilingkopers aan debiteuren](#koppelen-van-veilingkopers-aan-debiteuren)
+- [Verwerking van binnenkomende Floriday-kopen](#verwerking-van-binnenkomende-floriday-kopen)
 - [Verplichte waarde voor bestelpartijen](#verplichte-waarde-voor-bestelpartijen)
 - [Aanvragen API-key](#aanvragen-api-key)
 - [Synchroniseren en wijzigingen doorgeven](#synchroniseren-en-wijzigingen-doorgeven)
@@ -266,6 +267,64 @@ Voor Floriday kan ook de logica van het verwerken van sales order van Floramondo
 |**1**|Navigeer in het constantenscherm naar het pad:<br>**Organen→Debiteurgegevens→Debiteuren**<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Server NL/5.png"></details>|
 |**2**|Open de Floriday debiteur en navigeer in deze debiteur kaart naar de map **Veilen**.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Server NL/14.png"></details>|
 |**3**|Zet hier de **veiling** dropdown op **01**.<details><summary><b>Klik hier voor uw voorbeeld!</b></summary><img src="Floriday Server/Server NL/14.png"></details>|
+
+## Verwerking van binnenkomende Floriday-kopen
+
+Wanneer een koper rechtstreeks uit uw aanbod op Floriday bestelt, haalt Florisoft de verkooporder tijdens de synchronisatie op via de Floriday API. Dit hoofdstuk beschrijft directe verkopen uit uw voorraad. Contractverkopen, annuleringen en correcties vallen buiten dit hoofdstuk.
+
+### Van koop naar verdeling
+
+1. De koper bestelt een aantal stuks uit uw aanbod op Floriday.
+2. Florisoft haalt de nieuwe verkooporders op en zoekt voor elke koop de bijbehorende voorraadpartij. Hiervoor gebruikt Florisoft de unieke identificatie van de aanbodregel op Floriday (**SupplyLineID**). Zo kan Florisoft verschillende partijen van hetzelfde artikel onderscheiden.
+3. Florisoft bepaalt de debiteur en het ordernummer aan de hand van de kopersgegevens en de inrichting van de koppeling.
+4. Florisoft registreert de koop als **verdeling** op de voorraadpartij. Het verkochte aantal is daarmee voor deze koper bestemd en gaat van het vrij beschikbare aantal af.
+5. Florisoft werkt vervolgens het aanbod op Floriday bij op basis van de resterende beschikbaarheid.
+
+> **Let op:** Florisoft verwerkt eerst de binnenkomende kopen en werkt daarna het aanbod bij. Hoe snel een verkoop zichtbaar is, hangt af van het ingestelde synchronisatie-interval.
+
+### Wat gebeurt er met uw beschikbare voorraad?
+
+Stel dat u alle vrij beschikbare stelen van één partij rozen aanbiedt op Floriday en in uw eigen webshop.
+
+|Gebeurtenis|Vrij beschikbaar in Florisoft|
+|---|---:|
+|U begint met 1.000 beschikbare stelen.|1.000|
+|Florisoft verwerkt een Floriday-koop van 200 stelen.|800|
+|Een klant koopt 300 stelen uit dezelfde partij via uw webshop.|500|
+
+Bij de eerstvolgende succesvolle synchronisatie na beide verkopen geeft Florisoft in dit voorbeeld 500 beschikbare stelen door aan Floriday.
+
+### Op welke debiteur komt de koop binnen?
+
+Als de veilingkoper correct is gekoppeld, registreert Florisoft de koop op de gekoppelde debiteur. Kan Florisoft de koper niet aan een debiteur koppelen, dan komt de koop binnen op de debiteur die bij de Floriday-leverancier is ingesteld. Het veilingkopernummer dient dan als basis voor het ordernummer.
+
+Controleer bij een onbekende koper eerst of deze al als debiteur in Florisoft bestaat. Maak alleen een nieuwe debiteur aan als dat nodig is. Zie [Koppelen van veilingkopers aan debiteuren](#koppelen-van-veilingkopers-aan-debiteuren).
+
+### Hoe herkent u een Floriday-order?
+
+Bij de Floriday-leverancier kunt u onder **Webservice → Webservice Specifiek** een **Prefix ordernummer** instellen. Met bijvoorbeeld de letter **F** aan het begin van het ordernummer herkent u binnenkomende Floriday-orders. Bij het bepalen van het ordernummer kunnen ook de afleverlocatie en het levermoment een rol spelen.
+
+### Wat als de oorspronkelijke voorraadpartij ontbreekt?
+
+Kan Florisoft de aangeboden partij niet meer vinden, bijvoorbeeld omdat deze is verwijderd, dan maakt Florisoft met de beschikbare gegevens van Floriday een partij aan in de **Binnenkomende voorraad**. Florisoft registreert de koop op deze partij. U herkent de partij aan de opmerking **`MISSING: Partij niet gevonden`**.
+
+> **Let op:** Controleer regelmatig de [back-upvoorraad](#aanmaken-van-een-back-up-voorraad). Controleer bij zo'n koop of u de bestelde aantallen fysiek beschikbaar hebt voordat u de levering toezegt.
+
+### Wordt een koop bij de volgende synchronisatie opnieuw geboekt?
+
+Florisoft bewaart na een geslaagde registratie de unieke identificatie van de verkooporder op Floriday (**SalesOrderID**). Zo herkent Florisoft een al verwerkte koop en voorkomt het bij een volgende synchronisatie dat voor dezelfde koop een tweede verdeling ontstaat.
+
+### Hoe controleert u een binnengekomen koop?
+
+Vergelijk het gekochte aantal op Floriday met de verdeling op de voorraadpartij in Florisoft. Controleer ook de debiteur, het ordernummer en het resterende vrije aantal.
+
+|Wat ziet u?|Wat kunt u controleren?|
+|---|---|
+|De koop staat op Floriday en ontbreekt in Florisoft.|Controleer wanneer de synchronisatie voor het laatst is uitgevoerd. Open bij de leverancier **Open Webservice Logs** en zoek op het verkooporder-ID. Ontbreekt de GLN van de afleverlocatie, dan kan Florisoft de koop niet inlezen.|
+|De koop staat op een andere debiteur dan verwacht.|Controleer de GLN van de koper en de koppeling van de veilingkoper aan de debiteur.|
+|De koop staat in de back-upvoorraad.|Controleer of de oorspronkelijke voorraadpartij nog bestaat en of deze aan de juiste aanbodregel op Floriday is gekoppeld.|
+|Het beschikbare aantal wijkt af.|Controleer de verdelingen, het vrije aantal op de partij en het tijdstip van de laatste succesvolle synchronisatie.|
+|U kunt Floriday-orders moeilijk onderscheiden van andere orders.|Controleer **Prefix ordernummer** bij de Floriday-leverancier.|
 
 ## Verplichte waarde voor bestelpartijen
 
