@@ -71,6 +71,8 @@ Controleer vervolgens:
 
 De optie **Supplylines aanmaken als Catalogus prijzen** gaat over prijs en beschikbaarheid uit de voorraad. Daarmee wordt een ontbrekend catalogusartikel niet aangemaakt.
 
+**Na de eerste verkoop** controleert u de verdeling op de voorraadpartij, de debiteur en het resterende vrije aantal. Zie [Verwerking van binnenkomende Floriday-kopen](M%20-%20Handleiding%20Server.md#verwerking-van-binnenkomende-floriday-kopen).
+
 ## Troubleshooting
 
 |Waar stopt het proces?|Eerst controleren|
