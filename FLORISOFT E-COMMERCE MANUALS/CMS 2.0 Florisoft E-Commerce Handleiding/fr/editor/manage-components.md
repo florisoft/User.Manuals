@@ -12,3 +12,9 @@ Un composant est un élément de page, comme un titre, une image ou un formulair
 Utilisez [Layout](../components/basic/layout.md) pour regrouper des composants, imbriquer des Layouts et régler la largeur de chaque bloc.
 
 ![Le repère 1 indique où commencer pour ajouter un composant à la page.](../../assets/screenshots/guides/navigator.nl.png)
+
+## Régler la largeur d’un composant
+
+Dans le **Navigator**, sélectionnez un composant placé directement sous la page ou dans un autre conteneur. Ouvrez l’onglet avec les curseurs et choisissez **S**, **M** ou **L** dans **Format**. Vérifiez la largeur dans l’aperçu du CMS.
+
+Pour répartir l’espace dans un **Layout**, sélectionnez un Layout imbriqué et réglez **Largeur de colonne** dans **Disposition**. Utilisez le curseur en **Flexbox** ou choisissez la première et la dernière colonne en mode **Grille**.

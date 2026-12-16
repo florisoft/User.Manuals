@@ -66,9 +66,9 @@ Selecteer een sub-Layout onder een buitenste Layout van het type **Grid**. Open 
 
 ![Bij Kolombreedte zijn de vakjes voor kolom 3 tot en met 10 geselecteerd.](../../../assets/screenshots/components/layout/grid-column-range.nl.jpg)
 
-Staat de Layout rechtstreeks in een container, bijvoorbeeld direct onder de pagina? Gebruik **Formaat** voor de breedte van die Layout. **Kolombreedte** is daar uitgeschakeld. Selecteer een sub-Layout om de breedte binnen de sectie te verdelen.
+Staat de buitenste Layout direct onder de pagina? Kies in de instellingen van die Layout bij **Formaat** uit **S**, **M** en **L**. Layout heeft ook **Uit**. Selecteer een sub-Layout om onder **Indeling** de **Kolombreedte** binnen de sectie in te stellen.
 
-![Bij een Layout direct onder de pagina is Formaat actief en Kolombreedte grijs.](../../../assets/screenshots/components/layout/direct-width.nl.jpg)
+![Bij Formaat van de buitenste Layout staan Uit, S, M en L. Uit is geselecteerd.](../../../assets/screenshots/components/layout/direct-size.nl.jpg)
 
 ## Een andere indeling op mobiel gebruiken
 

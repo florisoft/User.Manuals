@@ -12,3 +12,9 @@ Eine Komponente ist ein Element auf einer Seite, etwa eine Überschrift, ein Bil
 Mit [Layout](../components/basic/layout.md) gruppieren Sie Komponenten, verschachteln Layouts und legen die Breite jedes Blocks fest.
 
 ![Die Markierung 1 zeigt, wo Sie beim Hinzufügen einer Komponente zur Seite beginnen.](../../assets/screenshots/guides/navigator.nl.png)
+
+## Breite einer Komponente einstellen
+
+Wählen Sie im **Navigator** eine Komponente direkt unter der Seite oder einem anderen Container. Öffnen Sie den Tab mit den Reglern und wählen Sie unter **Größe** **S**, **M** oder **L**. Prüfen Sie die Breite in der CMS-Vorschau.
+
+Um den Platz innerhalb eines **Layouts** aufzuteilen, wählen Sie ein verschachteltes Layout und stellen Sie unter **Layout** die **Spaltenbreite** ein. Verwenden Sie bei **Flexbox** den Regler und bei **Raster** die Anfangs- und die Endspalte.

@@ -13,9 +13,9 @@ Abre la página en el editor del CMS. En **Navigator**, a la derecha, pulsa el b
 ## Configurar las tarjetas de stock
 
 1. Añade **StockTiles** a la página.
-2. Ajusta su anchura en **Tamaño**.
+2. Si el componente está directamente debajo de la página, elige **S**, **M** o **L** en **Tamaño**, en su pestaña de ajustes, para ajustar su ancho.
 3. Comprueba qué tarjetas aparecen en la vista previa y qué surtido se abre al pulsar una.
 
 ## Ejemplo
 
-![Size ajusta la anchura del componente. Las tarjetas aparecen debajo de Ons assortiment.](../../../assets/screenshots/components/stock-tiles/example.en.png)
+![El ajuste de tamaño en el editor neerlandés muestra S, M y L. La opción M está seleccionada.](../../../assets/screenshots/guides/component-size.nl.jpg)

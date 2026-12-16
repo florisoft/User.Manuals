@@ -26,11 +26,11 @@ Een component is een onderdeel van je pagina, zoals een kop of knop. Gebruik de 
 | --- | --- | --- |
 | 1 | **Header** | **Actueel aanbod**. Kies **H1** bij **Heading level**. |
 | 2 | **Paragraph** | *Wij kweken tuinplanten. Hieronder zie je welke planten nu beschikbaar zijn.* Laat **Column count** op **1** staan. |
-| 3 | **StockTiles** | Kies de instellingen van StockTiles en laat **Size** op de standaardwaarde staan. De tegels gebruiken de beschikbare voorraad uit je webshop. |
+| 3 | **StockTiles** | Open de instellingen van **StockTiles** en laat **Formaat** op de standaardwaarde staan. De tegels gebruiken de beschikbare voorraad uit je webshop. |
 
 Pas *tuinplanten* aan als je iets anders kweekt.
 
-![In de editor stel je de grootte van StockTiles in bij Size. In het paginavoorbeeld staan de voorraadtegels onder de kop.](../../assets/screenshots/components/stock-tiles/example.en.png)
+![Bij Formaat staan de knoppen S, M en L. M is geselecteerd.](../../assets/screenshots/guides/component-size.nl.jpg)
 
 ## 3. Bekijk en bewaar
 

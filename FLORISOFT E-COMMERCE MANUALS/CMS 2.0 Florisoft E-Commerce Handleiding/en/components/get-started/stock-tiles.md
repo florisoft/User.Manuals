@@ -15,12 +15,9 @@ The **StockTiles** tile in the component picker. Click **+** in the lower right 
 ## How to use it
 
 1. Add **StockTiles** to the page.
-2. Set the width of StockTiles under **Size**.
+2. If the component sits directly under the page, use **Size** on its settings tab to choose **S**, **M**, or **L** and set its width.
 3. Check which stock tiles appear in the preview and what visitors see when they click one.
 
 ## Example
 
-![Use Size to choose how much space the component takes on the page. The preview shows stock tiles under Ons assortiment.](../../../assets/screenshots/components/stock-tiles/example.en.png)
-
-1. Use **Size** to choose how much space the component takes on the page.
-2. The preview shows stock tiles under **Ons assortiment**.
+![The Dutch Size setting shows S, M and L, with M selected.](../../../assets/screenshots/guides/component-size.nl.jpg)

@@ -26,11 +26,11 @@ Un composant est un élément de votre page, comme un titre ou un bouton. Pour e
 | --- | --- | --- |
 | 1 | **Header** | **Les plantes disponibles**. Choisissez le niveau de titre **H1**. |
 | 2 | **Paragraph** | *Nous cultivons des plantes de jardin. Retrouvez ci-dessous les plantes disponibles.* Laissez le nombre de colonnes à **1**. |
-| 3 | **StockTiles** | Ouvrez ses réglages et conservez le **Format** par défaut. Les vignettes reprennent le stock disponible dans votre boutique. |
+| 3 | **StockTiles** | Ouvrez les réglages de **StockTiles** et conservez le **Format** par défaut. Les vignettes reprennent le stock disponible dans votre boutique. |
 
 Adaptez l’expression *plantes de jardin* à votre production si nécessaire.
 
-![Le réglage Size détermine la largeur de StockTiles. L’aperçu montre les vignettes sous le titre.](../../assets/screenshots/components/stock-tiles/example.en.png)
+![Le réglage Format dans l’éditeur néerlandais affiche S, M et L. M est sélectionné.](../../assets/screenshots/guides/component-size.nl.jpg)
 
 ## 3. Contrôler et enregistrer
 

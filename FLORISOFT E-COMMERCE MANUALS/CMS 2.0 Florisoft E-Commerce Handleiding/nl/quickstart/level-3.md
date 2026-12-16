@@ -28,7 +28,7 @@ Maak een assortimenthomepage met twee ingangen en een raster met uitgelichte pro
 ## 3. Stel de indeling in per schermformaat
 
 1. Kies **Desktop** bovenaan de editor en selecteer de buitenste Layout. Open **Indeling**, stel **Indelingstype** in op **Flexbox** en kies bij **Flexrichting** de rijrichting.
-2. Selecteer de eerste sub-Layout en open **Indeling**. Zet **Kolombreedte** op **8**. Zet die van de tweede sub-Layout op **4**. Stel de breedte in op de twee sub-Layouts. Gebruik **Formaat** als je de breedte van de buitenste Layout zelf wilt aanpassen.
+2. Selecteer de eerste sub-Layout en open **Indeling**. Zet **Kolombreedte** op **8**. Zet die van de tweede sub-Layout op **4**. Selecteer de buitenste Layout als je de breedte van de hele sectie wilt aanpassen. Kies dan **Formaat**.
 3. Stel voor beide sub-Layouts **Flexbox** en de kolomrichting in, zodat elke knop onder zijn eigen tekst of foto staat. Controleer in de desktoppreview of het tekstblok meer ruimte krijgt dan het fotoblok.
 4. Kies **Mobile**, selecteer opnieuw de buitenste Layout en kies bij **Flexrichting** de kolomrichting met het pijltje omlaag. Controleer of het tekstblok boven het fotoblok komt te staan. Kijk ook bij **Tablet** of beide blokken genoeg ruimte hebben. [Een andere indeling op mobiel gebruiken](../components/basic/layout.md#een-andere-indeling-op-mobiel-gebruiken)
 
@@ -41,7 +41,7 @@ Wil je een eigen instelling op **Mobile** terugzetten? Gebruik de terugzetknop n
 1. Klik in de **Navigator** op **Component toevoegen** naast de paginanaam. Voeg **ProductsDisplay** toe en zet het onder de buitenste Layout, op hetzelfde niveau als die Layout.
 2. Selecteer **ProductsDisplay**. Klik in het paginavoorbeeld op **Aanbod**, onder **Kies een aanbod voor deze productweergave**.
 3. Kies het aanbod dat je wilt uitlichten en klik op **Aanbod opslaan als productweergave**. Controleer daarna bij **QueryParams** of de filters van je aanbod worden getoond. [Een aanbod kiezen en opslaan](../components/get-started/products-display.md#een-aanbod-kiezen-en-opslaan)
-4. Geef het onderdeel de titel **Uitgelichte planten**. Zet **AantalPartijen** op **3** en kies bij **Layout** voor **Grid**. Laat **Size** op de standaardwaarde staan. Een partij is een groep producten in het aanbod.
+4. Geef het onderdeel de titel **Uitgelichte planten**. Zet **AantalPartijen** op **3** en kies bij **Layout** voor **Grid**. Laat **Formaat** op de standaardwaarde staan. Een partij is een groep producten in het aanbod.
 
 ![De knop Aanbod staat in het paginavoorbeeld onder Kies een aanbod voor deze productweergave.](../../assets/screenshots/components/products-display/offer-picker.nl.jpg)
 

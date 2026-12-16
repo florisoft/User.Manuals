@@ -13,9 +13,9 @@ Ouvrez la page dans l’éditeur du CMS. Dans le **Navigator**, à droite, cliqu
 ## Configurer les vignettes de stock
 
 1. Ajoutez **StockTiles** à la page.
-2. Réglez la largeur de StockTiles dans **Format**.
+2. Si le composant se trouve directement sous la page, choisissez **S**, **M** ou **L** dans **Format**, sur l’onglet des réglages, pour régler sa largeur.
 3. Vérifiez quelles vignettes apparaissent dans l’aperçu et quel assortiment s’ouvre quand vous cliquez sur l’une d’elles.
 
 ## Exemple
 
-![Le réglage Size détermine la largeur du composant. Les vignettes apparaissent sous Ons assortiment.](../../../assets/screenshots/components/stock-tiles/example.en.png)
+![Le réglage Format dans l’éditeur néerlandais affiche S, M et L. M est sélectionné.](../../../assets/screenshots/guides/component-size.nl.jpg)

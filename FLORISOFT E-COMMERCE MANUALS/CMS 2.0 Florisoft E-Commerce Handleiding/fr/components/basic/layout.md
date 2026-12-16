@@ -64,9 +64,9 @@ Sélectionnez un Layout imbriqué dans un Layout extérieur de type **Grille**. 
 
 ![Les colonnes 3 à 10 sont sélectionnées dans le réglage de largeur de colonne en néerlandais.](../../../assets/screenshots/components/layout/grid-column-range.nl.jpg)
 
-Pour un Layout placé directement dans un conteneur, par exemple sous la page, utilisez le réglage de taille. Le réglage de largeur de colonne est désactivé à ce niveau. Sélectionnez un Layout imbriqué pour répartir la largeur dans la section.
+Si le Layout extérieur se trouve directement sous la page, choisissez **S**, **M** ou **L** dans **Format**. L’option **Désactivé** est également disponible pour Layout. Pour répartir l’espace dans la section, sélectionnez un Layout imbriqué et réglez **Largeur de colonne** dans **Disposition**.
 
-![Pour un Layout directement sous la page, la taille est disponible et la largeur de colonne apparaît en grisé.](../../../assets/screenshots/components/layout/direct-width.nl.jpg)
+![Pour le Layout extérieur, le réglage de format affiche les options Désactivé, S, M et L. Désactivé est sélectionné.](../../../assets/screenshots/components/layout/direct-size.nl.jpg)
 
 ## Adapter la disposition aux mobiles
 

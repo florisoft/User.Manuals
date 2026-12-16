@@ -64,9 +64,9 @@ Selecciona un Layout anidado cuyo Layout exterior sea de tipo **Cuadrícula**. A
 
 ![En el ajuste de ancho de columna en neerlandés están seleccionadas las columnas 3 a 10.](../../../assets/screenshots/components/layout/grid-column-range.nl.jpg)
 
-Para un Layout que está directamente en un contenedor, por ejemplo debajo de la página, usa el ajuste de tamaño. El ancho de columna está desactivado en ese nivel. Selecciona un Layout anidado para repartir el ancho dentro de la sección.
+Si el Layout exterior está directamente debajo de la página, elige **S**, **M** o **L** en **Tamaño**. Layout también ofrece **Desactivado**. Para repartir el espacio dentro de la sección, selecciona un Layout anidado y ajusta **Ancho de columna** en **Disposición**.
 
-![Para un Layout directamente debajo de la página, el tamaño está disponible y el ancho de columna aparece atenuado.](../../../assets/screenshots/components/layout/direct-width.nl.jpg)
+![El ajuste de tamaño del Layout exterior muestra Desactivado, S, M y L. Está seleccionado Desactivado.](../../../assets/screenshots/components/layout/direct-size.nl.jpg)
 
 ## Adaptar la disposición a móviles
 

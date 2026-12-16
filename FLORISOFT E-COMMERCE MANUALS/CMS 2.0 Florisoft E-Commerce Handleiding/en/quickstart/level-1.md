@@ -26,11 +26,11 @@ A component is a part of your page, such as a heading or a button. Use **Navigat
 | --- | --- | --- |
 | 1 | **Header** | **What’s available now**. Choose **H1** under **Heading level**. |
 | 2 | **Paragraph** | *We grow garden plants. See what’s available below.* Keep **Column count** at **1**. |
-| 3 | **StockTiles** | Open the StockTiles settings and keep **Size** at its default. The tiles use the available stock from your shop. |
+| 3 | **StockTiles** | Open the **StockTiles** settings and keep the default **Size**. The tiles use the available stock from your shop. |
 
 Replace *garden plants* with what you grow if needed.
 
-![Set the StockTiles size under Size in the editor. The page preview shows stock tiles below the heading.](../../assets/screenshots/components/stock-tiles/example.en.png)
+![The Dutch Size setting shows S, M and L, with M selected.](../../assets/screenshots/guides/component-size.nl.jpg)
 
 ## 3. Preview and save
 

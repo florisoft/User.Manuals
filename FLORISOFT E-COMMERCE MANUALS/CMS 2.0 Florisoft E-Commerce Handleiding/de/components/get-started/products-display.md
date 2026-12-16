@@ -33,7 +33,9 @@ Im niederländischen Editor stehen beim Pflanzenangebot **Categorie: PLANT** und
 3. Richten Sie bei Bedarf einen Link zur vollständigen Auswahl ein.
 4. Prüfen Sie, ob die gewünschten Produkte und der Link in der Vorschau erscheinen.
 
-Mit **Größe** stellen Sie die Breite der Komponente ein.
+
+
+![In der niederländischen Größeneinstellung stehen S, M und L. M ist ausgewählt.](../../../assets/screenshots/guides/component-size.nl.jpg)
 
 ## Produktlayout wählen
 

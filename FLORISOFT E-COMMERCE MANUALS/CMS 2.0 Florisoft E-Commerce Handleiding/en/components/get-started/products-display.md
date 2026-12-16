@@ -35,7 +35,9 @@ In the Dutch editor, the plant stock offer shows **Categorie: PLANT** and **Sort
 3. If needed, set up a link to the full selection.
 4. Check that the expected products and link appear in the page preview.
 
-Use **Size** to set the width of the component.
+
+
+![The Dutch Size setting shows S, M and L, with M selected.](../../../assets/screenshots/guides/component-size.nl.jpg)
 
 ## Choose a product layout
 

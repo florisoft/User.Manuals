@@ -33,7 +33,9 @@ En el editor en neerlandés, la oferta de plantas muestra **Categorie: PLANT** y
 3. Si hace falta, añade un enlace a la selección completa.
 4. Comprueba los productos y el enlace en la vista previa del CMS.
 
-Usa **Tamaño** para ajustar la anchura del componente.
+
+
+![El ajuste de tamaño en el editor neerlandés muestra S, M y L. La opción M está seleccionada.](../../../assets/screenshots/guides/component-size.nl.jpg)
 
 ## Elegir la disposición de los productos
 

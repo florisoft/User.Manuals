@@ -33,7 +33,9 @@ Dans l’éditeur en néerlandais, l’offre de plantes affiche **Categorie: PLA
 3. Ajoutez si nécessaire un lien vers la sélection complète.
 4. Contrôlez les produits et le lien dans l’aperçu du CMS.
 
-Utilisez **Format** pour régler la largeur du composant.
+
+
+![Le réglage Format dans l’éditeur néerlandais affiche S, M et L. M est sélectionné.](../../../assets/screenshots/guides/component-size.nl.jpg)
 
 ## Choisir la disposition des produits
 

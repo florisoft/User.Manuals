@@ -66,9 +66,9 @@ Wählen Sie ein verschachteltes Layout unter einem äußeren Layout vom Typ **Ra
 
 ![In den niederländischen Einstellungen zur Spaltenbreite sind die Spalten 3 bis 10 ausgewählt.](../../../assets/screenshots/components/layout/grid-column-range.nl.jpg)
 
-Wenn ein Layout direkt in einem Container steht, etwa direkt unter der Seite, stellen Sie seine Breite über **Größe** ein. Die **Spaltenbreite** ist auf dieser Ebene deaktiviert. Wählen Sie ein verschachteltes Layout, um die Breite innerhalb des Abschnitts aufzuteilen.
+Wählen Sie in den Einstellungen eines äußeren Layouts direkt unter der Seite unter **Größe** **S**, **M** oder **L**. Für Layout gibt es auch **Aus**. Um den Platz im Abschnitt aufzuteilen, wählen Sie ein verschachteltes Layout und stellen Sie unter **Layout** die **Spaltenbreite** ein.
 
-![Bei einem direkt unter der Seite platzierten Layout ist die Größe aktiv und die Spaltenbreite ausgegraut.](../../../assets/screenshots/components/layout/direct-width.nl.jpg)
+![Für das äußere Layout zeigt die niederländische Größeneinstellung Aus, S, M und L. Aus ist ausgewählt.](../../../assets/screenshots/components/layout/direct-size.nl.jpg)
 
 ## Ein anderes Layout für Smartphones einstellen
 

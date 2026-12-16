@@ -26,11 +26,11 @@ Eine Komponente ist ein Teil Ihrer Seite, etwa eine Überschrift oder eine Schal
 | --- | --- | --- |
 | 1 | **Header** | **Was ist gerade verfügbar?**. Wählen Sie **H1** unter **Heading level**. |
 | 2 | **Paragraph** | *Wir ziehen Gartenpflanzen. Hier sehen Sie, was gerade verfügbar ist.* Lassen Sie **Column count** auf **1**. |
-| 3 | **StockTiles** | Öffnen Sie die Einstellungen der Komponente und behalten Sie den Standardwert für **Größe** bei. Die Kacheln zeigen den verfügbaren Bestand Ihres Webshops. |
+| 3 | **StockTiles** | Öffnen Sie die Einstellungen von **StockTiles** und behalten Sie den Standardwert für **Größe** bei. Die Kacheln zeigen den verfügbaren Bestand Ihres Webshops. |
 
 Passen Sie *Gartenpflanzen* bei Bedarf an Ihren Betrieb an.
 
-![Unter Size stellen Sie die Größe von StockTiles ein. Die Vorschau zeigt die Bestandskacheln unter der Überschrift.](../../assets/screenshots/components/stock-tiles/example.en.png)
+![In der niederländischen Größeneinstellung stehen S, M und L. M ist ausgewählt.](../../assets/screenshots/guides/component-size.nl.jpg)
 
 ## 3. Vorschau prüfen und speichern
 

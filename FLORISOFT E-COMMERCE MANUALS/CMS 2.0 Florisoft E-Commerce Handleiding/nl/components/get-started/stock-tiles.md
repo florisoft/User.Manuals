@@ -15,12 +15,9 @@ De tegel **StockTiles** in de Engelse componentkiezer. Klik rechtsonder op de **
 ## Zo gebruik je het onderdeel
 
 1. Voeg **StockTiles** toe aan de pagina.
-2. Stel de breedte van StockTiles in bij **Size**.
+2. Staat het onderdeel direct onder de pagina? Kies in het instellingentabblad bij **Formaat** uit **S**, **M** en **L** om de breedte van het onderdeel te regelen.
 3. Controleer in het paginavoorbeeld welke voorraadtegels verschijnen en wat een bezoeker te zien krijgt als die erop klikt.
 
 ## Voorbeeld
 
-![Met Size kies je hoe breed het onderdeel op de pagina staat. De preview toont voorraadtegels onder Ons assortiment.](../../../assets/screenshots/components/stock-tiles/example.en.png)
-
-1. Met **Size** kies je hoe breed het onderdeel op de pagina staat.
-2. De preview toont voorraadtegels onder **Ons assortiment**.
+![Bij Formaat staan de knoppen S, M en L. M is geselecteerd.](../../../assets/screenshots/guides/component-size.nl.jpg)

@@ -35,7 +35,9 @@ Bij **Planten Voorraad** zie je bijvoorbeeld **Categorie: PLANT** en **Sortering
 3. Stel zo nodig een link naar de volledige selectie in.
 4. Controleer in het paginavoorbeeld of de gewenste producten en de link verschijnen.
 
-Gebruik **Size** voor de breedte van het onderdeel.
+
+
+![Bij Formaat staan de knoppen S, M en L. M is geselecteerd.](../../../assets/screenshots/guides/component-size.nl.jpg)
 
 ## De productweergave kiezen
 

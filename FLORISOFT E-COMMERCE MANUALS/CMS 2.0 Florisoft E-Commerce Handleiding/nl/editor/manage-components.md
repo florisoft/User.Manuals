@@ -14,3 +14,9 @@ Gebruik [Layout](../components/basic/layout.md) om meerdere onderdelen in een se
 ![Markering 1 toont waar je begint als je een onderdeel aan de pagina wilt toevoegen.](../../assets/screenshots/guides/navigator.nl.png)
 
 Markering 1 toont waar je begint als je een onderdeel aan de pagina wilt toevoegen.
+
+## De breedte van een onderdeel instellen
+
+Selecteer in de **Navigator** een onderdeel dat direct onder de pagina of een andere container staat. Open het tabblad met de schuifregelaars en kies bij **Formaat** uit **S**, **M** en **L**. Controleer de breedte in de CMS-preview.
+
+Verdeel de ruimte binnen een **Layout** door een sub-Layout te kiezen en onder **Indeling** de **Kolombreedte** in te stellen. Gebruik de schuifregelaar bij **Flexbox** en kies een begin- en eindkolom bij **Grid**.

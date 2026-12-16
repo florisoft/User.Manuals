@@ -68,9 +68,9 @@ Select a nested Layout whose outer Layout uses **Grid**. Open **Layout** and sel
 
 ![Columns 3 to 10 are selected in the Dutch column-width settings.](../../../assets/screenshots/components/layout/grid-column-range.nl.jpg)
 
-For a Layout directly inside a container, such as directly under the page, use **Size** to set its width. **Column width** is disabled at that level. Select a nested Layout to distribute the width within the section.
+For an outer Layout directly under the page, choose **S**, **M**, or **L** under **Size** in its settings. Layout also offers **Off**. Select a nested Layout and use **Column width** under **Layout** to divide the space within the section.
 
-![In the Dutch editor, Size is enabled and Column width is dimmed for a Layout directly under the page.](../../../assets/screenshots/components/layout/direct-width.nl.jpg)
+![The Dutch Size setting for the outer Layout shows Off, S, M and L, with Off selected.](../../../assets/screenshots/components/layout/direct-size.nl.jpg)
 
 ## Use a different layout on mobile
 

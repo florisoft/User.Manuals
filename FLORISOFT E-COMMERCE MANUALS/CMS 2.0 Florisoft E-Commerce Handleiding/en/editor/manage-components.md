@@ -14,3 +14,9 @@ Use [Layout](../components/basic/layout.md) to group components in a section, cr
 ![Marker 1 shows where to start when adding a component to the page.](../../assets/screenshots/guides/navigator.nl.png)
 
 Marker 1 shows where to start when adding a component to the page.
+
+## Set a component’s width
+
+Select a component directly under the page or another container in **Navigator**. Open the sliders tab and choose **S**, **M**, or **L** under **Size**. Check the width in the CMS preview.
+
+To divide the space inside a **Layout**, select a nested Layout and open **Layout** to set **Column width**. Use the slider for **Flexbox**, or choose the start and end columns for **Grid**.

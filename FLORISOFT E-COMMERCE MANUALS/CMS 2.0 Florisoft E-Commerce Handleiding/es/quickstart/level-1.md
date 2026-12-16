@@ -26,11 +26,11 @@ Un componente es un elemento de tu página, como un encabezado o un botón. Para
 | --- | --- | --- |
 | 1 | **Header** | **Plantas disponibles**. Elige el nivel de encabezado **H1**. |
 | 2 | **Paragraph** | *Cultivamos plantas de jardín. Consulta abajo las plantas disponibles.* Deja el número de columnas en **1**. |
-| 3 | **StockTiles** | Abre sus ajustes y conserva el **Tamaño** predeterminado. Las tarjetas utilizan el stock disponible de la tienda. |
+| 3 | **StockTiles** | Abre los ajustes de **StockTiles** y conserva el **Tamaño** predeterminado. Las tarjetas utilizan el stock disponible de la tienda. |
 
 Adapta *plantas de jardín* a lo que cultivas si hace falta.
 
-![El ajuste Size controla la anchura de StockTiles. En la vista previa aparecen las tarjetas debajo del encabezado.](../../assets/screenshots/components/stock-tiles/example.en.png)
+![El ajuste de tamaño en el editor neerlandés muestra S, M y L. La opción M está seleccionada.](../../assets/screenshots/guides/component-size.nl.jpg)
 
 ## 3. Revisar y guardar
 

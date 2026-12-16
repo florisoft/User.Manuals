@@ -13,9 +13,9 @@ Zeigen Sie Bestand als Kacheln im Webshop an, damit Besucher das verfügbare Sor
 ## Bestandskacheln einrichten
 
 1. Fügen Sie **StockTiles** zur Seite hinzu.
-2. Legen Sie unter **Größe** die Breite der Komponente fest.
+2. Wenn die Komponente direkt unter der Seite steht, wählen Sie im Einstellungstab unter **Größe** **S**, **M** oder **L**, um ihre Breite einzustellen.
 3. Prüfen Sie in der Vorschau, welche Bestandskacheln erscheinen und welches Sortiment sich beim Anklicken öffnet.
 
 ## Beispiel
 
-![Unter Size stellen Sie die Breite ein. Die Vorschau zeigt Bestandskacheln unter Ons assortiment.](../../../assets/screenshots/components/stock-tiles/example.en.png)
+![In der niederländischen Größeneinstellung stehen S, M und L. M ist ausgewählt.](../../../assets/screenshots/guides/component-size.nl.jpg)
