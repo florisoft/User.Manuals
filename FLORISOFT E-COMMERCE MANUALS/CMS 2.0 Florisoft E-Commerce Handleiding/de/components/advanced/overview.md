@@ -31,3 +31,9 @@ Die Seite mit der Komponente **Overview** erscheint nicht als Karte in ihrer eig
 Das Karten-Template übernimmt für jede Karte den Titel aus den Einstellungen der jeweiligen Unterseite.
 
 [Eine Seite erstellen und verwalten](../../pages/manage-pages.md) · [Ein Kartenbild anklickbar machen](../../editor/page-tags.md#ein-kartenbild-anklickbar-machen)
+
+## Unterseiten überspringen
+
+Wählen Sie **Overview** und öffnen Sie den Tab mit dem Zahnrad. Geben Sie unter **PageOffset** an, wie viele Unterseiten am Anfang übersprungen werden sollen. Mit **1** beginnt die Übersicht bei der zweiten Unterseite, mit **0** bei der ersten. Der Wert wird vor der Seitennavigation angewendet. Prüfen Sie in der CMS-Vorschau, welche Karte zuerst erscheint.
+
+![Das Feld PageOffset im Tab mit dem Zahnrad.](../../../assets/screenshots/components/overview/page-offset.nl.jpg)

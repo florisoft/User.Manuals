@@ -10,3 +10,5 @@ Al guardar, conservas tu trabajo en el CMS. Al publicar en la tienda, los visita
 4. Después de publicar, abre la página en la tienda para comprobar qué ven los visitantes. Si tienes dudas sobre su estado, consulta la lista de cambios del CMS.
 
 ![Los cambios pendientes aparecen en Content management (CMS).](../../assets/screenshots/guides/menu-current.nl.jpg)
+
+Cuando alguien guarda un borrador de la misma página en otra sesión del editor, la vista previa del CMS se actualiza. Revisa allí el contenido actualizado. Publica la página para que los cambios sean visibles en la tienda.

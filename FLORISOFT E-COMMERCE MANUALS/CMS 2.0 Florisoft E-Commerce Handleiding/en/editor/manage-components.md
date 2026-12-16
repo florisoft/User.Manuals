@@ -20,3 +20,7 @@ Marker 1 shows where to start when adding a component to the page.
 Select a component directly under the page or another container in **Navigator**. Open the sliders tab and choose **S**, **M**, or **L** under **Size**. Check the width in the CMS preview.
 
 To divide the space inside a **Layout**, select a nested Layout and open **Layout** to set **Column width**. Use the slider for **Flexbox**, or choose the start and end columns for **Grid**.
+
+## Work on the same page together
+
+**Navigator** can indicate when a component is also selected in another editor session. Agree who will edit each component.

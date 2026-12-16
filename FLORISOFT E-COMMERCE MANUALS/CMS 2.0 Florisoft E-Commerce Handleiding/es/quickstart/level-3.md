@@ -32,7 +32,9 @@ Crea la página de inicio de un catálogo con dos accesos al surtido y una cuadr
 3. Configura los dos Layouts anidados como **Flexbox** en columna para que cada botón quede debajo de su texto o foto. En la vista de escritorio, comprueba que el texto ocupa más espacio que la foto.
 4. Elige **Móvil**, selecciona de nuevo el Layout exterior y usa la flecha hacia abajo en **Dirección flex**. Revisa que el texto aparezca encima de la foto y que ambos bloques tengan espacio también en la vista de tableta. [Adaptar la disposición a móviles](../components/basic/layout.md#adaptar-la-disposición-a-móviles)
 
-![En los ajustes para móviles del Layout exterior, la flecha hacia abajo selecciona la dirección de columna.](../../assets/screenshots/components/layout/mobile-direction.en.jpg)
+
+
+Para que un botón ocupe todo el ancho disponible en el móvil, selecciona **Button** en **Móvil** y activa **FullWidth**. Comprueba ambos botones en la vista previa móvil.
 
 Para restablecer un ajuste en Móvil, usa el botón junto al ajuste. Móvil recupera el valor de Tableta si lo has definido allí, o el de Escritorio en caso contrario.
 

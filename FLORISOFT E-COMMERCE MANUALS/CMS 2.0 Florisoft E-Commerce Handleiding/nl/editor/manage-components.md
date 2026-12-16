@@ -20,3 +20,7 @@ Markering 1 toont waar je begint als je een onderdeel aan de pagina wilt toevoeg
 Selecteer in de **Navigator** een onderdeel dat direct onder de pagina of een andere container staat. Open het tabblad met de schuifregelaars en kies bij **Formaat** uit **S**, **M** en **L**. Controleer de breedte in de CMS-preview.
 
 Verdeel de ruimte binnen een **Layout** door een sub-Layout te kiezen en onder **Indeling** de **Kolombreedte** in te stellen. Gebruik de schuifregelaar bij **Flexbox** en kies een begin- en eindkolom bij **Grid**.
+
+## Samen aan dezelfde pagina werken
+
+De **Navigator** kan bij een onderdeel aangeven dat het ook in een andere editorsessie is geselecteerd. Stem met elkaar af wie welk onderdeel bewerkt.

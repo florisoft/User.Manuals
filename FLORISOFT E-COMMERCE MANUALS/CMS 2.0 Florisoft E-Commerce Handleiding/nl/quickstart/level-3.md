@@ -32,7 +32,9 @@ Maak een assortimenthomepage met twee ingangen en een raster met uitgelichte pro
 3. Stel voor beide sub-Layouts **Flexbox** en de kolomrichting in, zodat elke knop onder zijn eigen tekst of foto staat. Controleer in de desktoppreview of het tekstblok meer ruimte krijgt dan het fotoblok.
 4. Kies **Mobile**, selecteer opnieuw de buitenste Layout en kies bij **Flexrichting** de kolomrichting met het pijltje omlaag. Controleer of het tekstblok boven het fotoblok komt te staan. Kijk ook bij **Tablet** of beide blokken genoeg ruimte hebben. [Een andere indeling op mobiel gebruiken](../components/basic/layout.md#een-andere-indeling-op-mobiel-gebruiken)
 
-![In de mobiele instellingen van de buitenste Layout kies je de kolomrichting met het pijltje omlaag.](../../assets/screenshots/components/layout/mobile-direction.en.jpg)
+
+
+Wil je dat een knop op mobiel de beschikbare breedte vult? Selecteer **Button** op **Mobile** en zet **FullWidth** aan. Controleer beide knoppen in de mobiele preview.
 
 Wil je een eigen instelling op **Mobile** terugzetten? Gebruik de terugzetknop naast die instelling. Mobile volgt daarna Tablet als je daar een eigen waarde hebt ingesteld, en anders Desktop.
 

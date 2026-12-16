@@ -31,3 +31,9 @@ La page qui contient **Overview** est exclue de son propre aperçu de cartes.
 Le modèle reprend pour chaque carte le titre de la sous-page correspondante.
 
 [Créer et gérer une page](../../pages/manage-pages.md) · [Rendre cliquable l’image d’une carte](../../editor/page-tags.md#rendre-cliquable-limage-dune-carte)
+
+## Ignorer des sous-pages
+
+Sélectionnez **Overview** et ouvrez l’onglet avec l’engrenage. Dans **PageOffset**, indiquez le nombre de sous-pages à ignorer au début. Avec **1**, la liste commence à la deuxième sous-page. Avec **0**, elle commence à la première. Ce réglage s’applique avant la pagination. Vérifiez la première carte dans l’aperçu du CMS.
+
+![Le champ PageOffset dans l’onglet avec l’engrenage.](../../../assets/screenshots/components/overview/page-offset.nl.jpg)

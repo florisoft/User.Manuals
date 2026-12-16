@@ -18,3 +18,7 @@ Mit [Layout](../components/basic/layout.md) gruppieren Sie Komponenten, verschac
 Wählen Sie im **Navigator** eine Komponente direkt unter der Seite oder einem anderen Container. Öffnen Sie den Tab mit den Reglern und wählen Sie unter **Größe** **S**, **M** oder **L**. Prüfen Sie die Breite in der CMS-Vorschau.
 
 Um den Platz innerhalb eines **Layouts** aufzuteilen, wählen Sie ein verschachteltes Layout und stellen Sie unter **Layout** die **Spaltenbreite** ein. Verwenden Sie bei **Flexbox** den Regler und bei **Raster** die Anfangs- und die Endspalte.
+
+## Gemeinsam an derselben Seite arbeiten
+
+Im **Navigator** kann an einer Komponente ein Hinweis erscheinen, wenn sie auch in einer anderen Editorsitzung ausgewählt ist. Stimmen Sie ab, wer welche Komponente bearbeitet.

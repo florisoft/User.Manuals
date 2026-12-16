@@ -16,6 +16,12 @@ Abre la página en el editor del CMS. En **Navigator**, a la derecha, pulsa el b
 2. Elige una página existente o introduce la dirección de destino.
 3. Comprueba en la vista previa que el texto se lee y que el botón abre el destino esperado.
 
-## Ejemplo
+## Ajustar el ancho del botón por dispositivo
+
+Selecciona **Button** en **Navigator**. Elige **Tableta** o **Móvil** arriba y abre la pestaña con los controles deslizantes. Activa **FullWidth** para que el botón ocupe todo el ancho disponible. Comprueba el resultado en cada tamaño de pantalla en la vista previa del CMS.
+
+![FullWidth está activado en los ajustes para móviles.](../../../assets/screenshots/components/button/full-width-mobile.nl.jpg)
+
+
 
 ![Text determina el texto del botón. En la vista previa aparece Bekijk de collectie.](../../../assets/screenshots/components/button/example.en.png)

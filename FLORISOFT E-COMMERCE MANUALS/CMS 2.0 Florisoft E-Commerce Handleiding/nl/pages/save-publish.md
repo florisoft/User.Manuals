@@ -12,3 +12,5 @@ Met opslaan bewaar je je werk in het CMS. Met live publiceren maak je de gekozen
 ![Bij Niet-opgeslagen wijzigingen zie je het wijzigingsoverzicht. De menu-ingang staat onder Content management (CMS).](../../assets/screenshots/guides/menu-current.nl.jpg)
 
 Bij **Niet-opgeslagen wijzigingen** zie je het wijzigingsoverzicht. De menu-ingang staat onder **Content management (CMS)**.
+
+Als iemand het concept van dezelfde pagina in een andere editorsessie opslaat, ververst de CMS-preview. Controleer daar de bijgewerkte inhoud. Met **Publiceren** maak je wijzigingen zichtbaar in de webshop.

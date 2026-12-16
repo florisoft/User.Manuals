@@ -31,3 +31,9 @@ De pagina waarop **Overview** staat, verschijnt niet als kaart in het eigen over
 De kaart-Template haalt per kaart de titel uit de instellingen van de bijbehorende subpagina.
 
 [Een pagina aanmaken en beheren](../../pages/manage-pages.md) · [Een klikbare afbeelding in een kaart gebruiken](../../editor/page-tags.md#een-klikbare-afbeelding-in-een-kaart-gebruiken)
+
+## Subpagina’s overslaan
+
+Selecteer **Overview** en open het tabblad met het tandwiel. Vul bij **PageOffset** in hoeveel subpagina’s je aan het begin wilt overslaan. Met **1** begint het overzicht bij de tweede subpagina. Gebruik **0** om bij de eerste te beginnen. Dit gebeurt vóór de paginering. Controleer in de CMS-preview welke kaart als eerste verschijnt.
+
+![Het veld PageOffset op het tabblad met het tandwiel.](../../../assets/screenshots/components/overview/page-offset.nl.jpg)

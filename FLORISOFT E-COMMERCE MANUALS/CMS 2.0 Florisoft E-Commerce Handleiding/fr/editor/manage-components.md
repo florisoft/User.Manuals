@@ -18,3 +18,7 @@ Utilisez [Layout](../components/basic/layout.md) pour regrouper des composants, 
 Dans le **Navigator**, sélectionnez un composant placé directement sous la page ou dans un autre conteneur. Ouvrez l’onglet avec les curseurs et choisissez **S**, **M** ou **L** dans **Format**. Vérifiez la largeur dans l’aperçu du CMS.
 
 Pour répartir l’espace dans un **Layout**, sélectionnez un Layout imbriqué et réglez **Largeur de colonne** dans **Disposition**. Utilisez le curseur en **Flexbox** ou choisissez la première et la dernière colonne en mode **Grille**.
+
+## Travailler à plusieurs sur la même page
+
+Le **Navigator** peut signaler qu’un composant est aussi sélectionné dans une autre session de l’éditeur. Convenez de la personne qui modifiera chaque composant.

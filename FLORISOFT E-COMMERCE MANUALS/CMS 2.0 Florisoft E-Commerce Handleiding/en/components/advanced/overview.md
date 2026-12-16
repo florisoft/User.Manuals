@@ -31,3 +31,9 @@ The page containing **Overview** is excluded from its own list of cards.
 The card template gets each card’s title from the corresponding child page settings.
 
 [Create and manage a page](../../pages/manage-pages.md) · [Make a card image clickable](../../editor/page-tags.md#make-a-card-image-clickable)
+
+## Skip child pages
+
+Select **Overview** and open the gear tab. Under **PageOffset**, enter how many child pages to skip at the start. Enter **1** to start with the second child page or **0** to start with the first. The offset applies before pagination. Check which card appears first in the CMS preview.
+
+![The PageOffset field on the gear tab.](../../../assets/screenshots/components/overview/page-offset.nl.jpg)

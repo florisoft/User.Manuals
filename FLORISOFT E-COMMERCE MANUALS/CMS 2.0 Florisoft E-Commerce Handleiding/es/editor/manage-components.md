@@ -18,3 +18,7 @@ Usa [Layout](../components/basic/layout.md) para agrupar componentes, anidar Lay
 En **Navigator**, selecciona un componente situado directamente bajo la página o en otro contenedor. Abre la pestaña con los controles deslizantes y elige **S**, **M** o **L** en **Tamaño**. Comprueba el ancho en la vista previa del CMS.
 
 Para repartir el espacio dentro de un **Layout**, selecciona un Layout anidado y ajusta **Ancho de columna** en **Disposición**. Usa el control deslizante en **Flexbox** o elige las columnas inicial y final en **Cuadrícula**.
+
+## Colaborar en la misma página
+
+**Navigator** puede avisarte cuando un componente también está seleccionado en otra sesión del editor. Acordad quién va a editar cada componente.

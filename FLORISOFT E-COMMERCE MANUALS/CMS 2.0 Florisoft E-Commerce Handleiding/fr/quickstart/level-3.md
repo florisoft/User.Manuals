@@ -32,7 +32,9 @@ Créez une page de catalogue avec deux accès à l’assortiment et une grille d
 3. Réglez chaque Layout imbriqué sur **Flexbox** en colonne pour placer chaque bouton sous le texte ou la photo. Vérifiez dans l’aperçu sur ordinateur que le texte occupe plus de place que la photo.
 4. Choisissez **Mobile**, sélectionnez le Layout extérieur et cliquez sur la flèche vers le bas dans **Direction flex**. Vérifiez que le texte précède la photo. Vérifiez aussi l’espace disponible sur tablette. [Adapter la disposition aux mobiles](../components/basic/layout.md#adapter-la-disposition-aux-mobiles)
 
-![Dans les réglages mobiles du Layout extérieur, la flèche vers le bas sélectionne la disposition en colonne.](../../assets/screenshots/components/layout/mobile-direction.en.jpg)
+
+
+Pour qu’un bouton occupe toute la largeur disponible sur mobile, sélectionnez **Button** sur **Mobile** et activez **FullWidth**. Vérifiez les deux boutons dans l’aperçu mobile.
 
 Pour réinitialiser un réglage sur Mobile, utilisez le bouton à côté du réglage. Mobile reprend alors la valeur de Tablette si elle existe, ou celle d’Ordinateur.
 

@@ -32,7 +32,9 @@ Build a catalogue homepage with two ways into the range and a grid of featured p
 3. Set both nested Layouts to **Flexbox** and choose the column direction so each button sits below its text or photo. Check in the desktop preview that the text section has more space than the photo section.
 4. Choose **Mobile**, select the outer Layout again, and choose the column direction under **Flex direction** using the down arrow. Check that the text section appears above the photo section. Check that both sections also have enough room on **Tablet**. [Use a different layout on mobile](../components/basic/layout.md#use-a-different-layout-on-mobile)
 
-![In the mobile settings for the outer Layout, the down arrow selects the column direction.](../../assets/screenshots/components/layout/mobile-direction.en.jpg)
+
+
+To make a button fill the available width on mobile, select **Button** on **Mobile** and turn on **FullWidth**. Check both buttons in the mobile preview.
 
 To clear a Mobile setting, use the reset button next to it. Mobile then follows Tablet if you set a value there, or Desktop otherwise.
 

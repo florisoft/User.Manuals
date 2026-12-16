@@ -32,7 +32,9 @@ Erstellen Sie eine Katalog-Startseite mit zwei Einstiegen ins Sortiment und eine
 3. Stellen Sie beide verschachtelten Layouts auf **Flexbox** und wählen Sie die Spaltenrichtung. So steht jede Schaltfläche unter dem zugehörigen Text oder Foto. Prüfen Sie in der Desktopvorschau, ob der Textbereich mehr Platz erhält als das Foto.
 4. Wählen Sie **Mobilgerät** und erneut das äußere Layout. Stellen Sie unter **Flex-Richtung** mit dem Abwärtspfeil die Spaltenrichtung ein. Prüfen Sie, ob der Textbereich über dem Fotobereich erscheint. Prüfen Sie auch unter **Tablet**, ob beide genug Platz haben. [Ein anderes Layout für Smartphones einstellen](../components/basic/layout.md#ein-anderes-layout-für-smartphones-einstellen)
 
-![Der Abwärtspfeil in den mobilen Einstellungen des äußeren Layouts wählt die Spaltenrichtung.](../../assets/screenshots/components/layout/mobile-direction.en.jpg)
+
+
+Soll eine Schaltfläche auf Mobilgeräten die verfügbare Breite ausfüllen? Wählen Sie **Button** in der mobilen Ansicht und aktivieren Sie **FullWidth**. Prüfen Sie beide Schaltflächen in der mobilen Vorschau.
 
 Um eine Einstellung für Mobilgeräte zurückzusetzen, verwenden Sie die Schaltfläche neben der Einstellung. Das Mobilgerät übernimmt dann den Tablet-Wert, falls vorhanden, sonst den Desktop-Wert.
 

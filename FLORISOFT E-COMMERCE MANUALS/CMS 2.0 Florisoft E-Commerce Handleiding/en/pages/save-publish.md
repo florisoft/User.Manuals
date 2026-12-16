@@ -12,3 +12,5 @@ Saving keeps your work in the CMS. Publishing live makes the selected changes vi
 ![The pending changes entry is under Content management (CMS).](../../assets/screenshots/guides/menu-current.nl.jpg)
 
 The pending changes entry is under **Content management (CMS)**.
+
+When someone saves a draft of the same page in another editor session, the CMS preview refreshes. Review the updated content there. Use **Publish** to make changes visible in the storefront.

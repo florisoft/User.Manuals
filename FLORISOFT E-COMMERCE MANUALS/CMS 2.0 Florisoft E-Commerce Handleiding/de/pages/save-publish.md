@@ -10,3 +10,5 @@ Beim Speichern sichern Sie Ihre Arbeit im CMS. Mit der Live-Veröffentlichung we
 4. Öffnen Sie nach der Live-Veröffentlichung die Seite im Webshop und prüfen Sie, was Besucher sehen. In der Änderungsliste des CMS können Sie nachsehen, was noch aussteht oder bereits verarbeitet wurde.
 
 ![Der Eintrag für ausstehende Änderungen steht unter Content management (CMS).](../../assets/screenshots/guides/menu-current.nl.jpg)
+
+Wenn jemand den Entwurf derselben Seite in einer anderen Editorsitzung speichert, wird die CMS-Vorschau aktualisiert. Prüfen Sie dort den neuen Inhalt. Beim Veröffentlichen werden die Änderungen im Webshop sichtbar.

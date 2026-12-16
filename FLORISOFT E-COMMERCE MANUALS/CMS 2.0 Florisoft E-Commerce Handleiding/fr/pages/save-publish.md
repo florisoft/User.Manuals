@@ -10,3 +10,5 @@ Enregistrer conserve votre travail dans le CMS. Publier dans la boutique rend le
 4. Après la mise en ligne, ouvrez la page dans la boutique pour vérifier ce que voient les visiteurs. En cas de doute sur l’état de publication, consultez la liste des changements dans le CMS.
 
 ![Dans le menu, les changements en attente se trouvent sous Content management (CMS).](../../assets/screenshots/guides/menu-current.nl.jpg)
+
+Quand quelqu’un enregistre le brouillon de la même page dans une autre session de l’éditeur, l’aperçu du CMS s’actualise. Vérifiez le contenu mis à jour dans cet aperçu. Publiez la page pour rendre les changements visibles dans la boutique.

@@ -16,6 +16,12 @@ Fügen Sie eine Schaltfläche hinzu, die Besucher zu einer anderen Seite oder We
 2. Wählen Sie eine vorhandene Seite oder geben Sie die Zieladresse ein.
 3. Prüfen Sie in der Vorschau, ob die Beschriftung lesbar ist und die Schaltfläche das richtige Ziel öffnet.
 
-## Beispiel
+## Schaltflächenbreite je Gerät einstellen
+
+Wählen Sie **Button** im **Navigator**. Wählen Sie oben **Tablet** oder **Mobilgerät** und öffnen Sie den Tab mit den Reglern. Aktivieren Sie **FullWidth**, damit die Schaltfläche die verfügbare Breite ausfüllt. Prüfen Sie das Ergebnis für jede Bildschirmgröße in der CMS-Vorschau.
+
+![In den mobilen Einstellungen ist FullWidth aktiviert.](../../../assets/screenshots/components/button/full-width-mobile.nl.jpg)
+
+
 
 ![Unter Text steht die Beschriftung. Die Vorschau zeigt die Schaltfläche Bekijk de collectie.](../../../assets/screenshots/components/button/example.en.png)

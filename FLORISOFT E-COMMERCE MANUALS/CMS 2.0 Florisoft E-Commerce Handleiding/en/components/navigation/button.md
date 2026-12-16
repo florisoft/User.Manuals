@@ -18,7 +18,13 @@ The **Button** tile in the component picker. Click **+** in the lower right to a
 2. Choose an existing page or enter the destination’s web address.
 3. In the page preview, check that the label is readable and that the button opens the correct destination.
 
-## Example
+## Set the button width by device
+
+Select **Button** in **Navigator**. Choose **Tablet** or **Mobile** at the top and open the sliders tab. Turn on **FullWidth** to let the button fill the available width. Check the result for each screen size in the CMS preview.
+
+![FullWidth is on in the mobile settings.](../../../assets/screenshots/components/button/full-width-mobile.nl.jpg)
+
+
 
 ![Text sets the button label. The preview shows the Bekijk de collectie button.](../../../assets/screenshots/components/button/example.en.png)
 

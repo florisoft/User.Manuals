@@ -31,3 +31,9 @@ La página que contiene **Overview** queda excluida de su propia lista de tarjet
 La plantilla toma el título de cada tarjeta de los ajustes de su subpágina.
 
 [Crear y gestionar una página](../../pages/manage-pages.md) · [Añadir un enlace a la imagen de una tarjeta](../../editor/page-tags.md#añadir-un-enlace-a-la-imagen-de-una-tarjeta)
+
+## Omitir subpáginas
+
+Selecciona **Overview** y abre la pestaña del engranaje. En **PageOffset**, indica cuántas subpáginas quieres omitir al inicio. Con **1**, el listado empieza por la segunda subpágina. Con **0**, empieza por la primera. El ajuste se aplica antes de la paginación. Comprueba qué tarjeta aparece primero en la vista previa del CMS.
+
+![El campo PageOffset en la pestaña del engranaje.](../../../assets/screenshots/components/overview/page-offset.nl.jpg)

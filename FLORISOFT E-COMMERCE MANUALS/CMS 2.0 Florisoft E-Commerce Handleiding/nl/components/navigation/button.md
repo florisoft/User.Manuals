@@ -18,7 +18,13 @@ De tegel **Button** in de Engelse componentkiezer. Klik rechtsonder op de **+** 
 2. Kies een bestaande pagina of vul het webadres van de bestemming in.
 3. Controleer in het paginavoorbeeld of de knop leesbaar is en op de juiste bestemming uitkomt.
 
-## Voorbeeld
+## De knopbreedte per apparaat instellen
+
+Selecteer **Button** in de **Navigator**. Kies bovenaan **Tablet** of **Mobile** en open het tabblad met de schuifregelaars. Zet **FullWidth** op **Aan** om de knop de beschikbare breedte te laten vullen. Controleer het resultaat voor elk schermformaat in de CMS-preview.
+
+![Bij FullWidth is Aan geselecteerd in de mobiele instellingen.](../../../assets/screenshots/components/button/full-width-mobile.nl.jpg)
+
+
 
 ![Bij Text staat de tekst die op de knop komt. In de preview is de knop Bekijk de collectie zichtbaar.](../../../assets/screenshots/components/button/example.en.png)
 

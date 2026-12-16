@@ -16,6 +16,12 @@ Ouvrez la page dans l’éditeur du CMS. Dans le **Navigator**, à droite, cliqu
 2. Choisissez une page existante ou saisissez l’adresse de destination.
 3. Contrôlez dans l’aperçu la lisibilité du bouton et la destination du lien.
 
-## Exemple
+## Régler la largeur du bouton par appareil
+
+Sélectionnez **Button** dans le **Navigator**. Choisissez **Tablette** ou **Mobile** en haut de l’éditeur et ouvrez l’onglet avec les curseurs. Activez **FullWidth** pour que le bouton occupe toute la largeur disponible. Vérifiez le résultat pour chaque écran dans l’aperçu du CMS.
+
+![FullWidth est activé dans les réglages sur mobile.](../../../assets/screenshots/components/button/full-width-mobile.nl.jpg)
+
+
 
 ![Le champ Text règle le libellé. Dans l’aperçu, le bouton affiche Bekijk de collectie.](../../../assets/screenshots/components/button/example.en.png)
