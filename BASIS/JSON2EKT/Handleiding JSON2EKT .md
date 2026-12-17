@@ -29,8 +29,7 @@ Wanneer u door een storing bij Microsoft 365 geen EKT-berichten per e-mail ontva
 
 |Stap|Uitleg|
 |:-:|:--|
-|**1**|Download [FlorisoftJson2Ekt-Setup-1.0.1.exe](
-). Heeft u geen toegang tot deze download? Vraag het installatiebestand op bij Florisoft Support.|
+|**1**|Download [FlorisoftJson2Ekt-Setup-1.0.1.exe]. Heeft u geen toegang tot deze download? Vraag het installatiebestand op bij Florisoft Support.|
 |**2**|Open het installatiebestand. Vink desgewenst **Snelkoppeling op het bureaublad** aan, klik op **Volgende** en rond de installatie af.<details><summary><b>Klik hier voor uw voorbeeld afbeelding</b></summary><<img width="598" height="464" alt="image5" src="https://github.com/user-attachments/assets/210443e9-bdd4-426f-ad1d-1b792e48550a" />"></details>|
 |**3**|Open Florisoft JSON2EKT via de snelkoppeling.<details><summary><b>Klik hier voor uw voorbeeld afbeelding</b></summary><img width="1182" height="812" alt="image6" src="https://github.com/user-attachments/assets/9cdbf7ea-daa5-4a14-ac21-d7e4d8d1bbbb" />></details>|
 
