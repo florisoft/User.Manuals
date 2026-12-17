@@ -278,6 +278,8 @@ The combination of three policies determines the confirmation method:
 
 - when `SplitOrderPicking` is enabled, the picker enters the number of full colli and any remainder;
 - `ScanPerUnitMode` determines how each colli is checked: `AllBarcodes` counts every scan, `PickItemBarcodes` accepts only a matching pick-item label and `UniquePickItemBarcodes` accepts such a label only once. The app shows a counter and automatically processes the pick item when the required number of colli has been scanned;
+- choose `BarcodeQuantity` for `ScanPerUnitMode` to count the quantity represented by each scanned stock-item barcode. Configure the sales units for `ScanCode`, `ScanCode2` and `ScanCode3` under **Constants → System → Barcode sales unit** and make sure the corresponding stock-item contents are filled in. The opening scan from the overview also counts. A scan exceeding the remaining quantity is rejected; scan a smaller unit instead;
+- use `PickedQuantityDisplayType` to display quantities and scan progress in `Stems` (pieces) or `Colli`. With a partial colli, the colli count can remain unchanged while pieces are added;
 - `ConfirmPickWithScanMode` determines how the picker confirms the active product: `StockItemBarcode` requires a matching stock-item barcode and `OrderItemBarcode` a matching pick-item label. This setting is used only when `ScanPerUnitMode` is disabled;
 - when all three are disabled, the picker confirms with the **check-mark** button.
 

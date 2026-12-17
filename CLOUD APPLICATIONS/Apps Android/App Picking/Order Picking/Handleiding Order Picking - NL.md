@@ -278,6 +278,8 @@ De combinatie van drie policies bepaalt de bevestigingswijze:
 
 - als `SplitOrderPicking` aan staat, voert de picker het aantal volledige kolli en een eventuele resthoeveelheid in;
 - met `ScanPerUnitMode` kiest u hoe iedere kolli wordt gecontroleerd: `AllBarcodes` telt iedere scan, `PickItemBarcodes` accepteert alleen een passende pickitemsticker en `UniquePickItemBarcodes` accepteert zo'n sticker maar één keer. De app toont een teller en verwerkt het pickitem automatisch zodra het vereiste aantal kolli is gescand;
+- kies `BarcodeQuantity` bij `ScanPerUnitMode` om per scan de hoeveelheid van de gescande partijbarcode te tellen. Richt de verkoopeenheid van `ScanCode`, `ScanCode2` en `ScanCode3` in via **Constanten → Systeem → Barcode verkoopeenheid** en zorg dat de bijbehorende partijinhoud is gevuld. De eerste scan vanuit het overzicht telt ook mee. Een scan die meer bevat dan nog nodig is, wordt geweigerd; scan dan een kleinere eenheid;
+- met `PickedQuantityDisplayType` bepaalt u of de aantallen en scanvoortgang in `Stems` (stuks) of `Colli` worden getoond. Bij een onvolledig kolli kan de teller in colli gelijk blijven terwijl stuks worden bijgeteld;
 - met `ConfirmPickWithScanMode` kiest u waarmee de picker het actieve artikel bevestigt: `StockItemBarcode` vereist een passende voorraadbarcode en `OrderItemBarcode` een passende pickitemsticker. Deze instelling wordt alleen gebruikt wanneer `ScanPerUnitMode` is uitgeschakeld;
 - wanneer alle drie uit staan, bevestigt de picker met de knop met het **vinkje**.
 
