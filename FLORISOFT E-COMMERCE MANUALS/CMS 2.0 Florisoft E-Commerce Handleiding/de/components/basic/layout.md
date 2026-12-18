@@ -112,7 +112,7 @@ Siehe auch [Bildschirmgrößen und Sichtbarkeit](../../editor/device-visibility.
 3. Wählen Sie bei Bedarf ein **Vorschaubild**, sofern die Einstellung verfügbar ist.
 4. Prüfen Sie in der Vorschau, ob das Video erscheint und der Inhalt des Blocks lesbar bleibt.
 
-![Der Bereich Media enthält die Schaltfläche Change media und das Feld Video URL.](../../../assets/screenshots/components/layout/background-video.en.jpg)
+![Die niederländischen Medieneinstellungen von Layout zeigen die Schaltfläche für den Medienwechsel, die Positionsauswahl und das Feld für die Video-URL.](../../../assets/screenshots/components/layout/background-video.nl.jpg)
 
 ## Ein Hintergrundbild positionieren
 

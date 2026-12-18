@@ -110,7 +110,7 @@ Voir aussi [Tailles d’écran et visibilité](../../editor/device-visibility.md
 3. Si nécessaire, choisissez une **Image d’aperçu** lorsque le réglage est disponible.
 4. Vérifiez dans l’aperçu du CMS que la vidéo apparaît et que le contenu du bloc reste lisible.
 
-![La rubrique Media contient le bouton Change media et le champ Video URL.](../../../assets/screenshots/components/layout/background-video.en.jpg)
+![Les réglages Média de Layout en néerlandais affichent le bouton de changement de média, le sélecteur de position et le champ Video URL.](../../../assets/screenshots/components/layout/background-video.nl.jpg)
 
 ## Positionner une image d’arrière-plan
 

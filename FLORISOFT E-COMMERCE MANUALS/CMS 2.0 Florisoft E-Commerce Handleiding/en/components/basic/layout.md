@@ -114,7 +114,7 @@ See also [Screen sizes and visibility](../../editor/device-visibility.md) and [S
 3. If needed, select a **Poster image** when that setting is available.
 4. Open the page preview and check that the video appears and the block content remains readable.
 
-![The Media section with the Change media button and the Video URL field.](../../../assets/screenshots/components/layout/background-video.en.jpg)
+![The Dutch Layout Media settings show the change media button, the position picker, and the Video URL field.](../../../assets/screenshots/components/layout/background-video.nl.jpg)
 
 ## Position a background image
 
