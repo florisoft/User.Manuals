@@ -7,7 +7,7 @@ Wählen Sie, welche Startseite Sie erstellen möchten. In jeder Anleitung beginn
 | Anleitung | Ihre Startseite | Das lernen Sie |
 | --- | --- | --- |
 | [Stufe 1](level-1.md) | Eine Startseite für eine Gärtnerei mit aktuellem Bestand | Überschrift, kurzen Absatz und Bestandskacheln hinzufügen |
-| [Stufe 2](level-2.md) | Eine Kampagnenseite für eine saisonale Kollektion | Ein großes Einstiegsbild wählen und Text mit einem Bild kombinieren |
+| [Stufe 2](level-2.md) | Eine Kampagnenseite für eine saisonale Kollektion | Ein Einstiegsbild wählen, Text mit Bild kombinieren und ein Formular hinzufügen |
 | [Stufe 3](level-3.md) | Eine Katalog-Startseite mit zwei Einstiegen ins Sortiment und ausgewählten Produkten | Verschachtelte Layouts für verschiedene Bildschirmgrößen einrichten und ein ausgewähltes Angebot als Raster anzeigen |
 
 ## Einzelne Schritte nachschlagen

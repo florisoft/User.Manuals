@@ -112,7 +112,7 @@ Zie ook [Schermformaten en zichtbaarheid](../../editor/device-visibility.md) en 
 3. Kies zo nodig een **Voorvertoningsafbeelding** als die instelling beschikbaar is.
 4. Open het paginavoorbeeld en controleer of de video zichtbaar is en de inhoud van het blok leesbaar blijft.
 
-![De sectie Media met de mediaknop Change media en het veld Video URL.](../../../assets/screenshots/components/layout/background-video.en.jpg)
+![Layout-instellingen voor Media met de knop Wijzig media, de positiepicker en het invoerveld Video URL.](../../../assets/screenshots/components/layout/background-video.nl.jpg)
 
 ## De positie van een achtergrondafbeelding instellen
 

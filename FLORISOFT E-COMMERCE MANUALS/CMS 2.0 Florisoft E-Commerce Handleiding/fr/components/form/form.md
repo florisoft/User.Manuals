@@ -2,6 +2,9 @@
 
 [Formulair](README.md) · [Nederlands](../../../nl/components/form/form.md) · [English](../../../en/components/form/form.md) · [Deutsch](../../../de/components/form/form.md) · [Español](../../../es/components/form/form.md)
 
+> [!IMPORTANT]
+> Configurez **Google reCAPTCHA** avant de publier le formulaire. Vous aiderez ainsi à bloquer la plupart des envois indésirables automatisés. [Créer et activer Google reCAPTCHA](#créer-et-activer-google-recaptcha)
+
 Créez un formulaire avec les champs adaptés à votre besoin, par exemple un objet et un message pour une demande d’informations. Dans le sélecteur français, le composant **Form** s’appelle **Formulair**.
 
 ## Trouver le composant

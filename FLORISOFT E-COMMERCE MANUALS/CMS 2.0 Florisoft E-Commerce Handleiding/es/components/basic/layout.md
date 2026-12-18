@@ -110,7 +110,7 @@ Consulta también [Tamaños de pantalla y visibilidad](../../editor/device-visib
 3. Si hace falta y está disponible el ajuste, elige una **Imagen de vista previa**.
 4. Comprueba en la vista previa del CMS que aparece el vídeo y que se lee el contenido del bloque.
 
-![La sección Media contiene el botón Change media y el campo Video URL.](../../../assets/screenshots/components/layout/background-video.en.jpg)
+![Los ajustes de medios de Layout en neerlandés muestran el botón para cambiar el archivo, el selector de posición y el campo Video URL.](../../../assets/screenshots/components/layout/background-video.nl.jpg)
 
 ## Colocar una imagen de fondo
 

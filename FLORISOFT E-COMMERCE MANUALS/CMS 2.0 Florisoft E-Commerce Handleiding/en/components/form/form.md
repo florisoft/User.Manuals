@@ -2,6 +2,9 @@
 
 [Form](README.md) · [Nederlands](../../../nl/components/form/form.md) · [Deutsch](../../../de/components/form/form.md) · [Français](../../../fr/components/form/form.md) · [Español](../../../es/components/form/form.md)
 
+> [!IMPORTANT]
+> Set up **Google reCAPTCHA** before publishing the form. This helps block most automated spam. [Create and enable Google reCAPTCHA](#create-and-enable-google-recaptcha)
+
 Build a form with fields suited to your request. For example, ask for a subject and message in an information request.
 
 ## Where to find this component

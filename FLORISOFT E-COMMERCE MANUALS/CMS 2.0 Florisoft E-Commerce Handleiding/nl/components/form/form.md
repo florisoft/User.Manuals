@@ -2,6 +2,9 @@
 
 [Formulier](README.md) · [English](../../../en/components/form/form.md) · [Deutsch](../../../de/components/form/form.md) · [Français](../../../fr/components/form/form.md) · [Español](../../../es/components/form/form.md)
 
+> [!IMPORTANT]
+> Stel **Google reCAPTCHA** in voordat je het formulier publiceert. Zo help je de meeste automatische spam tegen te gaan. [Google reCAPTCHA aanmaken en inschakelen](#google-recaptcha-aanmaken-en-inschakelen)
+
 Bouw een formulier met velden die passen bij je vraag. Vraag bijvoorbeeld om een onderwerp en een bericht bij een informatieverzoek.
 
 ## Waar vind je dit onderdeel?

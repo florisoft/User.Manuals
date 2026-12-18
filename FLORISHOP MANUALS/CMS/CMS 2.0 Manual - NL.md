@@ -1208,6 +1208,8 @@ Een **Anchors toolbar** maakt een navigatiebalk naar gemarkeerde onderdelen op d
 
 #### Formulier
 
+> **Let op:** Stel Google reCAPTCHA in voor je formulieren om de meeste spam tegen te gaan. Je vindt de stappen voor het instellen van reCAPTCHA hieronder.
+
 Stel een dynamisch formulier samen dat flexibel kan worden ingericht op basis van de gewenste invoervelden.
 
 Verstuur de ingevulde gegevens naar één of meerdere e-mailadressen en stel een automatische bevestigingsmail in voor de afzender. Voorkom spam met **Botpreventiemodus** of reCAPTCHA.

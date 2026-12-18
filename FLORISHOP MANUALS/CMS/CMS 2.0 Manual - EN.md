@@ -1213,6 +1213,8 @@ An **Anchors toolbar** creates navigation to marked sections on the same page.
 
 #### Form
 
+> **Note:** Set up Google reCAPTCHA for your forms to prevent most spam. You can find the reCAPTCHA setup steps below.
+
 Create a dynamic form that can be flexibly configured based on the desired input fields.
 
 Send the submitted data to one or more email addresses and configure an automatic confirmation email for the sender. Prevent spam using **Bot Prevention Mode** or reCAPTCHA.

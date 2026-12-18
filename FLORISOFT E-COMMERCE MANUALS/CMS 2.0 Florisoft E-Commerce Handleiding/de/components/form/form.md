@@ -2,6 +2,9 @@
 
 [Bilden](README.md) · [Nederlands](../../../nl/components/form/form.md) · [English](../../../en/components/form/form.md) · [Français](../../../fr/components/form/form.md) · [Español](../../../es/components/form/form.md)
 
+> [!IMPORTANT]
+> Richten Sie **Google reCAPTCHA** ein, bevor Sie das Formular veröffentlichen. So können Sie einen Großteil des automatisierten Spams abwehren. [Google reCAPTCHA erstellen und aktivieren](#google-recaptcha-erstellen-und-aktivieren)
+
 Die Komponente **Form** heißt in der deutschen Komponentenauswahl **Bilden**.
 
 Erstellen Sie ein Formular mit Feldern für Ihren Anwendungsfall. Für eine allgemeine Anfrage können Sie zum Beispiel nach einem Betreff und einer Nachricht fragen.

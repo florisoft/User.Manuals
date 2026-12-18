@@ -2,7 +2,7 @@
 
 [Guide de démarrage](README.md) · [Nederlands](../../nl/quickstart/level-2.md) · [English](../../en/quickstart/level-2.md) · [Deutsch](../../de/quickstart/level-2.md) · [Español](../../es/quickstart/level-2.md)
 
-Créez une page d’accueil de campagne avec une grande photo d’ouverture, un bouton vers une collection et une seconde photo qui montre la collection en situation. Préparez une photo large de la collection, une photo des plantes en situation et l’adresse d’une page de collection existante.
+Créez une page d’accueil de campagne avec une grande photo d’ouverture, un bouton vers une collection et une seconde photo qui montre la collection en situation. Préparez une photo large de la collection, une photo des plantes en situation et l’adresse d’une page de collection existante. Les visiteurs peuvent poser une question sur la collection en bas de la page.
 
 ## 1. Créer la page
 
@@ -25,8 +25,15 @@ Créez une page d’accueil de campagne avec une grande photo d’ouverture, un 
 2. Saisissez **Donnez de la couleur à votre terrasse** dans **Titre**. Dans le champ de texte, saisissez *Regroupez en pots des plantes fleuries de différentes hauteurs pour végétaliser même une petite terrasse.*
 3. Choisissez la seconde photo, par exemple des pots plantés, et placez-la à droite du texte. Le bouton principal reste celui du Hero. [TextMediaBlock](../components/get-started/text-media-block.md)
 
-## 4. Contrôler et enregistrer
+## 4. Ajouter un formulaire de demande
+
+1. Cliquez sur le bouton d’ajout à côté du nom de la page, puis placez **Formulair** sous **TextMediaBlock**.
+2. Ajoutez deux champs obligatoires. Utilisez un champ d’adresse e-mail intitulé **Adresse e-mail** et un champ de texte intitulé **Votre question**.
+3. Définissez qui reçoit les demandes. Configurez Google reCAPTCHA avant de publier. [Configurer le formulaire](../components/form/form.md) · [Créer et activer reCAPTCHA](../components/form/form.md#créer-et-activer-google-recaptcha)
+
+## 5. Contrôler et enregistrer
 
 1. Dans le CMS, choisissez l’affichage sur ordinateur, puis **Mobile**. Vérifiez que le texte du Hero est lisible sur la photo, que le sujet principal reste visible et que la section suivante apparaît dessous.
 2. Dans l’aperçu, cliquez sur **Découvrir la collection de printemps** et vérifiez la destination.
-3. Cliquez sur **Enregistrer** (icône de disquette). Votre page de campagne est enregistrée comme brouillon dans le CMS. [Enregistrer et publier](../pages/save-publish.md)
+3. Dans l’aperçu du CMS, vérifiez que le formulaire apparaît sous la section d’inspiration et reste lisible sur mobile. Avant de publier, envoyez une demande avec des données fictives dans la boutique de test et vérifiez sa réception.
+4. Cliquez sur **Enregistrer** (icône de disquette). Votre page de campagne est enregistrée comme brouillon dans le CMS. [Enregistrer et publier](../pages/save-publish.md)
