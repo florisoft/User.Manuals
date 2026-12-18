@@ -29,4 +29,8 @@ Use **Footer** in the CMS to set contact details, opening hours, and links in on
 | **Socials** | Paste the full web address of each profile you want to show. An icon appears for each link you add. |
 | **Size** | Choose the width of the component when this setting is available. |
 
+Under **Pages**, identify the pages by their titles. Select the titles you want to include in the footer.
+
+![The Pages field shows the selected page titles.](../../../assets/screenshots/components/footer/page-titles.nl.jpg)
+
 Check the footer on desktop and mobile and test any links you changed. Use **Save** to keep your work. Before publishing, check another page that shares the same footer. [Save and publish](../../pages/save-publish.md)

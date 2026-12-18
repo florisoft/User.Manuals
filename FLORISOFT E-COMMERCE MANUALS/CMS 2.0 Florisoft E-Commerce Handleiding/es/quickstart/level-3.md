@@ -38,6 +38,10 @@ Para que un botón ocupe todo el ancho disponible en el móvil, selecciona **But
 
 Para restablecer un ajuste en Móvil, usa el botón junto al ajuste. Móvil recupera el valor de Tableta si lo has definido allí, o el de Escritorio en caso contrario.
 
+Si los dos bloques quedan demasiado juntos en **Móvil**, selecciona el Layout exterior, abre **Disposición** y ajusta la separación entre elementos. Comprueba el espacio en la vista previa móvil del CMS.
+
+![El ajuste de separación en neerlandés muestra Desactivado, S, M, L y la opción personalizada.](../../assets/screenshots/components/layout/gap-mobile.nl.jpg)
+
 ## 4. Destacar productos con ProductsDisplay
 
 1. En **Navigator**, añade **ProductsDisplay** debajo del Layout exterior con el botón junto al nombre de la página. El Layout exterior y ProductsDisplay deben quedar al mismo nivel.

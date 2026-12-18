@@ -43,9 +43,9 @@ Select the outer Layout in **Navigator** and open **Layout** in its settings. Un
 
 Use **Distribution** to position items within the available space and **Alignment** to line up their edges or centers.
 
-Under **Space between items**, choose **Small**, **Medium**, **Large**, or **Custom**. For **Custom**, enter a gap such as `16px`. Expand the field to set the row and column gaps separately. Check the result in the preview.
+Choose **Desktop**, **Tablet**, or **Mobile** at the top of the editor. Open **Layout** and set the gap between items for that screen size. Select **Off**, **S**, **M**, **L**, or **Custom**. For **Custom**, enter a value such as `16px`. Expand the field to set row and column gaps separately. Check the result in the CMS preview.
 
-![The Small, Medium, and Large presets appear beside the selected Custom option.](../../../assets/screenshots/components/layout/gap-size.en.jpg)
+![The Dutch gap setting shows Off, S, M, L and Custom.](../../../assets/screenshots/components/layout/gap-mobile.nl.jpg)
 
 With **Flexbox**, use **Flex direction** to place items next to one another or stack them. Use **Wrap** to set whether items can move to a new line when space is limited. With **Grid**, set the alignment and gaps for the grid. Flex direction and Wrap belong to Flexbox.
 
@@ -116,3 +116,8 @@ See also [Screen sizes and visibility](../../editor/device-visibility.md) and [S
 
 ![The Media section with the Change media button and the Video URL field.](../../../assets/screenshots/components/layout/background-video.en.jpg)
 
+## Position a background image
+
+Select the **Layout** and open **Media** on the sliders tab. Choose an image using the change media button. In the position picker, click or drag the marker to the desired spot, or enter **X %** and **Y %**. Check which part of the image remains visible in the CMS preview.
+
+![The marker in the position picker is to the right of center.](../../../assets/screenshots/components/layout/background-position.nl.jpg)

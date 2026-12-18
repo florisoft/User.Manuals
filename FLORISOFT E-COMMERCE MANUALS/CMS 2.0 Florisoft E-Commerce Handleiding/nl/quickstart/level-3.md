@@ -38,6 +38,10 @@ Wil je dat een knop op mobiel de beschikbare breedte vult? Selecteer **Button** 
 
 Wil je een eigen instelling op **Mobile** terugzetten? Gebruik de terugzetknop naast die instelling. Mobile volgt daarna Tablet als je daar een eigen waarde hebt ingesteld, en anders Desktop.
 
+Staan de twee blokken op **Mobile** te dicht op elkaar? Selecteer de buitenste Layout, open **Indeling** en pas **Ruimte tussen onderdelen** aan. Controleer de nieuwe afstand in de mobiele CMS-preview.
+
+![Bij Ruimte tussen onderdelen staan Uit, S, M, L en Aangepast.](../../assets/screenshots/components/layout/gap-mobile.nl.jpg)
+
 ## 4. Licht producten uit met ProductsDisplay
 
 1. Klik in de **Navigator** op **Component toevoegen** naast de paginanaam. Voeg **ProductsDisplay** toe en zet het onder de buitenste Layout, op hetzelfde niveau als die Layout.

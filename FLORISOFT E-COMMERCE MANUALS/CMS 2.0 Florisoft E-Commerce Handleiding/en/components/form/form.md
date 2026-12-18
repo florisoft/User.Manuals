@@ -21,6 +21,10 @@ The **Form** tile in the component picker. Click **+** in the lower right to add
 
 If the form sits directly in a container, for example directly under the page, choose **S**, **M**, or **L** under **Size**.
 
+Add a text field to the form when visitors need to enter a short value, such as a subject. The field then appears as **Text Input** under **Form** in Navigator.
+
+![The Dutch Navigator shows Tekst Input under Formulier.](../../../assets/screenshots/components/form/text-input-navigator.nl.jpg)
+
 ## Create and enable Google reCAPTCHA
 
 If **Form** shows a warning icon in **Navigator**, hover over it to read the message. Check whether **Use Recaptcha** is enabled on the form and whether reCAPTCHA is configured for the storefront. Follow the steps below.

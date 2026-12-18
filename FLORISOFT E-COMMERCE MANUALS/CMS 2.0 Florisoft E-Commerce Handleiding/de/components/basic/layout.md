@@ -41,9 +41,9 @@ Wählen Sie das äußere Layout im **Navigator** und öffnen Sie in seinen Einst
 
 Mit **Verteilung** verteilen Sie Elemente im verfügbaren Platz. Mit **Ausrichtung** richten Sie ihre Kanten oder Mittelpunkte aus.
 
-Wählen Sie unter **Abstand zwischen Elementen** zwischen **Small**, **Medium**, **Large** und **Custom**. Geben Sie unter **Custom** einen Abstand wie `16px` ein. Klappen Sie das Feld auf, um Zeilen- und Spaltenabstände getrennt festzulegen. Prüfen Sie das Ergebnis in der Vorschau.
+Wählen Sie oben im Editor **Desktop**, **Tablet** oder **Mobilgerät**. Öffnen Sie **Layout** und stellen Sie den Abstand zwischen Elementen für die gewählte Bildschirmgröße ein. Wählen Sie **Aus**, **S**, **M**, **L** oder **Benutzerdefiniert**. Geben Sie unter **Benutzerdefiniert** beispielsweise `16px` ein. Klappen Sie das Feld aus, um Zeilen- und Spaltenabstand einzeln einzustellen. Prüfen Sie das Ergebnis in der CMS-Vorschau.
 
-![Neben dem ausgewählten Custom stehen die Vorgaben Small, Medium und Large.](../../../assets/screenshots/components/layout/gap-size.en.jpg)
+![Die niederländische Abstandseinstellung zeigt Aus, S, M, L und Benutzerdefiniert.](../../../assets/screenshots/components/layout/gap-mobile.nl.jpg)
 
 Bei **Flexbox** ordnen Sie Elemente mit **Flex-Richtung** neben- oder untereinander an. Über **Zeilenumbruch** legen Sie fest, ob Elemente bei wenig Platz in eine neue Zeile wechseln dürfen. Bei **Raster** legen Sie die Ausrichtung und Abstände für das Raster fest.
 
@@ -113,3 +113,9 @@ Siehe auch [Bildschirmgrößen und Sichtbarkeit](../../editor/device-visibility.
 4. Prüfen Sie in der Vorschau, ob das Video erscheint und der Inhalt des Blocks lesbar bleibt.
 
 ![Der Bereich Media enthält die Schaltfläche Change media und das Feld Video URL.](../../../assets/screenshots/components/layout/background-video.en.jpg)
+
+## Ein Hintergrundbild positionieren
+
+Wählen Sie das **Layout** und öffnen Sie **Medien** im Tab mit den Reglern. Wählen Sie über die Schaltfläche für den Medienwechsel ein Bild aus. Klicken oder ziehen Sie die Markierung im Positionsfeld an die gewünschte Stelle oder geben Sie **X %** und **Y %** ein. Prüfen Sie in der CMS-Vorschau, welcher Teil des Bildes sichtbar bleibt.
+
+![Die Markierung im Positionsfeld steht rechts von der Mitte.](../../../assets/screenshots/components/layout/background-position.nl.jpg)

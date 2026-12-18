@@ -21,6 +21,10 @@ De tegel **Form** (Formulier) in de Engelse componentkiezer. Klik rechtsonder op
 
 Staat het formulier rechtstreeks in een container, bijvoorbeeld direct onder de pagina? Kies dan bij **Formaat** uit **S**, **M** en **L**.
 
+Voeg een tekstveld toe aan het formulier als de bezoeker een korte tekst moet invullen, bijvoorbeeld een onderwerp. Het veld staat daarna als **Tekst Input** onder **Formulier** in de Navigator.
+
+![In de Navigator staat Tekst Input onder Formulier.](../../../assets/screenshots/components/form/text-input-navigator.nl.jpg)
+
 ## Google reCAPTCHA aanmaken en inschakelen
 
 Zie je bij **Formulier** een waarschuwingspictogram in de **Navigator**? Wijs het pictogram aan om de melding te lezen. Controleer of **Gebruik Recaptcha** aanstaat voor het formulier en of reCAPTCHA in de webshopconfiguratie is ingesteld. Volg daarvoor de stappen hieronder.

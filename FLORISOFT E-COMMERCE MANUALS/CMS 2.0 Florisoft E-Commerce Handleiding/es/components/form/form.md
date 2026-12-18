@@ -19,6 +19,10 @@ Abre la página en el editor del CMS. En **Navigator**, a la derecha, pulsa el b
 
 Si el formulario está directamente dentro de un contenedor, por ejemplo, debajo de la página, elige el tamaño **S**, **M** o **L**.
 
+Añade un campo de texto al formulario para que los visitantes puedan introducir un texto breve, por ejemplo, el asunto. El campo aparece como **Campo de texto** debajo del formulario en Navigator.
+
+![En el Navigator neerlandés aparece Tekst Input debajo de Formulier.](../../../assets/screenshots/components/form/text-input-navigator.nl.jpg)
+
 ## Crear y activar Google reCAPTCHA
 
 Si ves un icono de advertencia junto a **Formulario** en **Navigator**, pasa el puntero por encima para leer el aviso. Comprueba que reCAPTCHA esté activado para el formulario y configurado para la tienda. Sigue los pasos de abajo.

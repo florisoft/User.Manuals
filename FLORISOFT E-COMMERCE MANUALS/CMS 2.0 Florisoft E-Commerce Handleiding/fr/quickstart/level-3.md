@@ -38,6 +38,10 @@ Pour qu’un bouton occupe toute la largeur disponible sur mobile, sélectionnez
 
 Pour réinitialiser un réglage sur Mobile, utilisez le bouton à côté du réglage. Mobile reprend alors la valeur de Tablette si elle existe, ou celle d’Ordinateur.
 
+Si les deux blocs sont trop proches sur **Mobile**, sélectionnez le Layout extérieur, ouvrez **Disposition** et ajustez l’espacement entre les éléments. Vérifiez l’écart dans l’aperçu mobile du CMS.
+
+![Les réglages d’espacement en néerlandais affichent Désactivé, S, M, L et l’option personnalisée.](../../assets/screenshots/components/layout/gap-mobile.nl.jpg)
+
 ## 4. Mettre des produits en avant avec ProductsDisplay
 
 1. Dans le **Navigator**, ajoutez **ProductsDisplay** sous le Layout extérieur avec le bouton à côté du nom de la page. Le Layout extérieur et ProductsDisplay doivent être au même niveau.

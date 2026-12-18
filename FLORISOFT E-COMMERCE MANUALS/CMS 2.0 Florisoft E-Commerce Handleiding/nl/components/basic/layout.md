@@ -43,9 +43,9 @@ Selecteer de buitenste Layout in de **Navigator** en open **Indeling** (**Layout
 
 Gebruik **Verdeling** om de onderdelen binnen de beschikbare ruimte te plaatsen en **Uitlijning** om de randen of middelpunten op één lijn te brengen.
 
-Bij **Ruimte tussen onderdelen** kies je een vaste maat of **Aangepast** (**Custom**). Vul bij **Aangepast** bijvoorbeeld `16px` in. Klap het veld uit om de ruimte tussen rijen en kolommen afzonderlijk in te stellen. Controleer het resultaat in de preview.
+Kies **Desktop**, **Tablet** of **Mobile** bovenaan de editor. Open **Indeling** en stel **Ruimte tussen onderdelen** in voor dat schermformaat. Kies **Uit**, **S**, **M**, **L** of **Aangepast**. Vul bij **Aangepast** bijvoorbeeld `16px` in. Klap het veld uit om de ruimte tussen rijen en kolommen apart in te stellen. Controleer het resultaat in de CMS-preview.
 
-![De vaste maten Small, Medium en Large staan naast de geselecteerde optie Custom.](../../../assets/screenshots/components/layout/gap-size.en.jpg)
+![Bij Ruimte tussen onderdelen staan Uit, S, M, L en Aangepast.](../../../assets/screenshots/components/layout/gap-mobile.nl.jpg)
 
 Bij **Flexbox** kies je met **Flexrichting** of de onderdelen naast of onder elkaar komen. Met **Terugloop** bepaal je of onderdelen naar een volgende regel mogen als er weinig ruimte is. Voor **Grid** kies je de uitlijning en afstanden in de rasterindeling. De Flexrichting en Terugloop horen bij Flexbox.
 
@@ -114,3 +114,8 @@ Zie ook [Schermformaten en zichtbaarheid](../../editor/device-visibility.md) en 
 
 ![De sectie Media met de mediaknop Change media en het veld Video URL.](../../../assets/screenshots/components/layout/background-video.en.jpg)
 
+## De positie van een achtergrondafbeelding instellen
+
+Selecteer de **Layout** en open **Media** op het tabblad met de schuifregelaars. Kies bij **Wijzig media** een afbeelding. Klik of sleep bij **Positie** het punt naar de gewenste plek of voer **X %** en **Y %** in. Controleer in de CMS-preview welk deel van de afbeelding zichtbaar blijft.
+
+![In de positiepicker staat het punt rechts van het midden.](../../../assets/screenshots/components/layout/background-position.nl.jpg)

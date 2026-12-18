@@ -40,9 +40,9 @@ Sélectionnez le Layout extérieur dans le **Navigator** et ouvrez **Disposition
 
 Utilisez **Répartition** pour distribuer les éléments dans l’espace disponible et **Alignement** pour aligner leurs bords ou leurs centres.
 
-Dans **Espace entre les éléments**, choisissez un petit, moyen ou grand espacement, ou indiquez une valeur personnalisée, par exemple `16px`. Développez le champ pour régler séparément les espacements des lignes et des colonnes. Contrôlez le résultat dans l’aperçu.
+Choisissez l’affichage sur ordinateur, **Tablette** ou **Mobile** en haut de l’éditeur. Ouvrez **Disposition** et réglez l’espacement entre les éléments pour cet écran. Choisissez **Désactivé**, **S**, **M**, **L** ou une valeur personnalisée. Pour une valeur personnalisée, saisissez par exemple `16px`. Dépliez le champ pour régler séparément l’écart entre les lignes et les colonnes. Vérifiez le résultat dans l’aperçu du CMS.
 
-![Les préréglages Small, Medium et Large figurent à côté de l’option Custom sélectionnée.](../../../assets/screenshots/components/layout/gap-size.en.jpg)
+![Les réglages d’espacement en néerlandais affichent Désactivé, S, M, L et l’option personnalisée.](../../../assets/screenshots/components/layout/gap-mobile.nl.jpg)
 
 Avec **Flexbox**, utilisez **Direction flex** pour placer les éléments côte à côte ou les empiler. Utilisez **Retour à la ligne** pour décider s’ils peuvent passer à la ligne suivante quand l’espace manque. Avec **Grille**, réglez l’alignement et les espacements pour le quadrillage.
 
@@ -111,3 +111,9 @@ Voir aussi [Tailles d’écran et visibilité](../../editor/device-visibility.md
 4. Vérifiez dans l’aperçu du CMS que la vidéo apparaît et que le contenu du bloc reste lisible.
 
 ![La rubrique Media contient le bouton Change media et le champ Video URL.](../../../assets/screenshots/components/layout/background-video.en.jpg)
+
+## Positionner une image d’arrière-plan
+
+Sélectionnez le **Layout** et ouvrez **Média** dans l’onglet avec les curseurs. Sélectionnez une image avec le bouton de changement de média. Dans le sélecteur de position, cliquez ou faites glisser le repère à l’endroit voulu, ou renseignez **X %** et **Y %**. Vérifiez dans l’aperçu du CMS quelle partie de l’image reste visible.
+
+![Le repère du sélecteur de position est à droite du centre.](../../../assets/screenshots/components/layout/background-position.nl.jpg)

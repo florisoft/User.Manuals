@@ -29,4 +29,8 @@ Met **Footer** stel je in het CMS de voettekst in, met bijvoorbeeld contactgegev
 | **Socials** | Plak het volledige webadres van elk profiel dat je wilt tonen. Voor een ingevulde link verschijnt een pictogram. |
 | **Size** | Kies de breedte van het onderdeel als deze instelling beschikbaar is. |
 
+Bij **Pages** herken je de pagina’s aan hun titel. Kies de titels die je in de voettekst wilt opnemen.
+
+![Pages toont de titels Over ons, Contact en Registreren.](../../../assets/screenshots/components/footer/page-titles.nl.jpg)
+
 Controleer de voettekst op desktop en mobiel en test de links die je hebt gewijzigd. Gebruik **Opslaan** om je werk te bewaren. Controleer vóór publicatie ook een andere pagina die dezelfde voettekst gebruikt. [Opslaan en publiceren](../../pages/save-publish.md)

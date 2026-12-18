@@ -29,4 +29,8 @@ Mit **Footer** pflegen Sie Kontaktdaten, Öffnungszeiten und Links zentral im CM
 | **Socials** | Fügen Sie für jedes Profil die vollständige Webadresse ein. Für jeden hinzugefügten Link erscheint ein Symbol. |
 | **Größe** | Wählen Sie die Breite der Komponente, sofern die Einstellung verfügbar ist. |
 
+Unter **Seiten** erkennen Sie die Seiten an ihren Titeln. Wählen Sie die Titel für die Links in der Fußzeile aus.
+
+![Das Feld Pages zeigt die Titel der ausgewählten Seiten.](../../../assets/screenshots/components/footer/page-titles.nl.jpg)
+
 Prüfen Sie die Fußzeile auf Computer und Smartphone und testen Sie geänderte Links. Speichern Sie über **Speichern**. Prüfen Sie vor der Veröffentlichung eine weitere Seite mit derselben Fußzeile. [Speichern und veröffentlichen](../../pages/save-publish.md)

@@ -38,6 +38,10 @@ Soll eine Schaltfläche auf Mobilgeräten die verfügbare Breite ausfüllen? Wä
 
 Um eine Einstellung für Mobilgeräte zurückzusetzen, verwenden Sie die Schaltfläche neben der Einstellung. Das Mobilgerät übernimmt dann den Tablet-Wert, falls vorhanden, sonst den Desktop-Wert.
 
+Stehen die beiden Blöcke auf dem **Mobilgerät** zu dicht beieinander? Wählen Sie das äußere Layout, öffnen Sie **Layout** und passen Sie den Abstand zwischen Elementen an. Prüfen Sie den Abstand in der mobilen CMS-Vorschau.
+
+![Die niederländische Abstandseinstellung zeigt Aus, S, M, L und Benutzerdefiniert.](../../assets/screenshots/components/layout/gap-mobile.nl.jpg)
+
 ## 4. Produkte mit ProductsDisplay hervorheben
 
 1. Klicken Sie im **Navigator** neben dem Seitennamen auf die Schaltfläche zum Hinzufügen einer Komponente. Fügen Sie **ProductsDisplay** unter dem äußeren Layout auf derselben Ebene hinzu.

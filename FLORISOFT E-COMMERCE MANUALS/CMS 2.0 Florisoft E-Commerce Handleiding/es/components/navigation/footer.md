@@ -29,4 +29,8 @@ Usa **Footer** en el CMS para configurar en un solo sitio los datos de contacto,
 | Redes sociales | Pega la dirección completa de cada perfil que quieras mostrar. Aparece un icono por cada enlace. |
 | **Tamaño** | Elige la anchura del componente si está disponible. |
 
+En el selector de páginas, localiza cada página por su título. Selecciona las que quieras enlazar en el pie de página.
+
+![El campo Pages muestra los títulos de las páginas seleccionadas.](../../../assets/screenshots/components/footer/page-titles.nl.jpg)
+
 Revisa el pie en escritorio y móvil. Prueba los enlaces que has cambiado y pulsa **Guardar**. Antes de publicar, comprueba otra página que use el mismo pie. [Guardar y publicar](../../pages/save-publish.md)

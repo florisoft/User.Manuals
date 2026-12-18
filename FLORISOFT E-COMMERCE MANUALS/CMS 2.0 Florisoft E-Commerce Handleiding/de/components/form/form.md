@@ -21,6 +21,10 @@ Erstellen Sie ein Formular mit Feldern für Ihren Anwendungsfall. Für eine allg
 
 Wenn das Formular direkt in einem Container steht, zum Beispiel direkt unter der Seite, wählen Sie unter **Größe** zwischen **S**, **M** und **L**.
 
+Fügen Sie ein Textfeld hinzu, wenn Besucher einen kurzen Text wie einen Betreff eingeben sollen. Das Feld erscheint danach als **Texteingabe** unter **Form** im Navigator.
+
+![Im niederländischen Navigator steht Tekst Input unter Formulier.](../../../assets/screenshots/components/form/text-input-navigator.nl.jpg)
+
 ## Google reCAPTCHA erstellen und aktivieren
 
 Wenn bei **Form** im **Navigator** ein Warnsymbol erscheint, bewegen Sie den Mauszeiger darauf, um die Meldung zu lesen. Prüfen Sie, ob reCAPTCHA im Formular aktiviert und für den Webshop konfiguriert ist. Folgen Sie dazu den Schritten unten.

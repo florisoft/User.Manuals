@@ -38,6 +38,10 @@ To make a button fill the available width on mobile, select **Button** on **Mobi
 
 To clear a Mobile setting, use the reset button next to it. Mobile then follows Tablet if you set a value there, or Desktop otherwise.
 
+If the two blocks are too close together on **Mobile**, select the outer Layout, open **Layout**, and adjust the gap between items. Check the spacing in the mobile CMS preview.
+
+![The Dutch gap setting shows Off, S, M, L and Custom.](../../assets/screenshots/components/layout/gap-mobile.nl.jpg)
+
 ## 4. Feature products with ProductsDisplay
 
 1. In **Navigator**, click the add-component button beside the page name. Add **ProductsDisplay** below the outer Layout at the same level.

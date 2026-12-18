@@ -40,9 +40,9 @@ Selecciona el Layout exterior en **Navigator** y abre **Disposición**. En **Tip
 
 Usa **Distribución** para repartir los elementos en el espacio disponible y **Alineación** para alinear sus bordes o sus centros.
 
-En **Espacio entre elementos**, elige una separación pequeña, mediana o grande, o introduce un valor personalizado como `16px`. Despliega el ajuste para indicar por separado la separación de filas y de columnas. Comprueba el resultado en la vista previa.
+Elige la vista de escritorio, tableta o **Móvil** en la parte superior del editor. Abre **Disposición** y ajusta la separación entre elementos para ese tamaño de pantalla. Elige **Desactivado**, **S**, **M**, **L** o un valor personalizado. Para un valor personalizado, escribe, por ejemplo, `16px`. Despliega el campo para ajustar por separado los espacios entre filas y columnas. Comprueba el resultado en la vista previa del CMS.
 
-![Los tamaños Small, Medium y Large aparecen junto a la opción Custom seleccionada.](../../../assets/screenshots/components/layout/gap-size.en.jpg)
+![El ajuste de separación en neerlandés muestra Desactivado, S, M, L y la opción personalizada.](../../../assets/screenshots/components/layout/gap-mobile.nl.jpg)
 
 En **Flexbox**, usa **Dirección flex** para situar los elementos en fila o en columna. Con **Ajuste de línea**, elige si los elementos pasan a otra línea cuando falta espacio. En **Cuadrícula**, ajusta la alineación y la separación de la cuadrícula.
 
@@ -111,3 +111,9 @@ Consulta también [Tamaños de pantalla y visibilidad](../../editor/device-visib
 4. Comprueba en la vista previa del CMS que aparece el vídeo y que se lee el contenido del bloque.
 
 ![La sección Media contiene el botón Change media y el campo Video URL.](../../../assets/screenshots/components/layout/background-video.en.jpg)
+
+## Colocar una imagen de fondo
+
+Selecciona el **Layout** y abre **Multimedia** en la pestaña con los controles deslizantes. Elige una imagen con el botón para cambiar el archivo multimedia. En el selector de posición, pulsa o arrastra el punto a la posición deseada, o introduce **X %** e **Y %**. Comprueba en la vista previa del CMS qué parte de la imagen queda visible.
+
+![El punto del selector de posición está a la derecha del centro.](../../../assets/screenshots/components/layout/background-position.nl.jpg)

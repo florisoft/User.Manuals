@@ -29,4 +29,8 @@ Utilisez **Footer** dans le CMS pour régler au même endroit les coordonnées, 
 | Réseaux sociaux | Collez l’adresse complète de chaque profil à afficher. Une icône apparaît pour chaque lien. |
 | **Format** | Choisissez la largeur du composant si le réglage est disponible. |
 
+Dans le sélecteur de pages, repérez les pages par leur titre. Sélectionnez celles dont le lien doit apparaître dans le pied de page.
+
+![Le champ Pages affiche les titres des pages sélectionnées.](../../../assets/screenshots/components/footer/page-titles.nl.jpg)
+
 Contrôlez le pied de page sur ordinateur et mobile. Testez les liens modifiés, puis cliquez sur **Enregistrer**. Avant de publier, vérifiez une autre page qui utilise le même pied de page. [Enregistrer et publier](../../pages/save-publish.md)
