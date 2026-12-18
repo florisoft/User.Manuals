@@ -2,7 +2,7 @@
 
 [Snel starten](README.md) · [English](../../en/quickstart/level-2.md) · [Deutsch](../../de/quickstart/level-2.md) · [Français](../../fr/quickstart/level-2.md) · [Español](../../es/quickstart/level-2.md)
 
-Maak een campagnehomepage met een grote openingsfoto, één knop naar de collectie en een tweede foto die laat zien hoe je de collectie kunt gebruiken. Leg een brede foto van de collectie, een sfeerfoto en het adres van een bestaande collectiepagina klaar.
+Maak een campagnehomepage met een grote openingsfoto, één knop naar de collectie en een tweede foto die laat zien hoe je de collectie kunt gebruiken. Leg een brede foto van de collectie, een sfeerfoto en het adres van een bestaande collectiepagina klaar. Bezoekers kunnen onderaan de pagina een vraag over de collectie sturen.
 
 ## 1. Maak de pagina aan
 
@@ -25,8 +25,15 @@ Maak een campagnehomepage met een grote openingsfoto, één knop naar de collect
 2. Vul bij **Title** **Kleur op je terras** in. Zet in het tekstveld *Combineer bloeiers in verschillende hoogtes en zet ze bij elkaar in potten. Zo maak je ook van een klein terras een groene plek.*
 3. Kies de sfeerfoto, bijvoorbeeld van een groep bloempotten, en plaats het beeld rechts van de tekst. De knop in de Hero is de hoofdactie. [TextMediaBlock](../components/get-started/text-media-block.md)
 
-## 4. Bekijk en bewaar
+## 4. Voeg een aanvraagformulier toe
+
+1. Klik naast de paginanaam op **Component toevoegen** en zet **Formulier** onder **TextMediaBlock**.
+2. Voeg aan het formulier twee verplichte velden toe. Gebruik een e-mailveld met het label **E-mailadres** en een tekstveld met het label **Je vraag**.
+3. Stel in wie de aanvragen ontvangt. Stel vóór publicatie ook Google reCAPTCHA in. [Formulier instellen](../components/form/form.md) · [reCAPTCHA aanmaken en inschakelen](../components/form/form.md#google-recaptcha-aanmaken-en-inschakelen)
+
+## 5. Bekijk en bewaar
 
 1. Kies **Desktop** en daarna **Mobile**. Controleer of de Hero-tekst goed afsteekt tegen de foto, het onderwerp zichtbaar blijft en het sfeerblok daarna verschijnt.
 2. Klik in het paginavoorbeeld op **Bekijk de voorjaarscollectie** en controleer de bestemming.
-3. Klik op **Opslaan** bij het diskettepictogram. Je campagnehomepage staat als concept in het CMS. [Opslaan en publiceren](../pages/save-publish.md)
+3. Controleer in de CMS-preview of het formulier onder het sfeerblok staat en op mobiel goed leesbaar is. Verstuur vóór publicatie in de testwebshop een aanvraag met fictieve gegevens en controleer of die aankomt.
+4. Klik op **Opslaan** bij het diskettepictogram. Je campagnehomepage staat als concept in het CMS. [Opslaan en publiceren](../pages/save-publish.md)

@@ -2,6 +2,9 @@
 
 [Formulario](README.md) · [Nederlands](../../../nl/components/form/form.md) · [English](../../../en/components/form/form.md) · [Deutsch](../../../de/components/form/form.md) · [Français](../../../fr/components/form/form.md)
 
+> [!IMPORTANT]
+> Configura **Google reCAPTCHA** antes de publicar el formulario. Así ayudarás a bloquear la mayoría de los envíos de spam automatizados. [Crear y activar Google reCAPTCHA](#crear-y-activar-google-recaptcha)
+
 Crea un formulario con los campos que necesites. Por ejemplo, pide un asunto y un mensaje para una solicitud de información.
 
 ## Buscar el componente

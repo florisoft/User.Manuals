@@ -7,7 +7,7 @@ Kies de homepage die je wilt bouwen. In elke route begin je met een lege pagina,
 | Route | Wat je bouwt | Wat je leert |
 | --- | --- | --- |
 | [Niveau 1](level-1.md) | Een kwekerijhomepage die de actuele voorraad toont | Een kop, een korte tekst en voorraadtegels toevoegen |
-| [Niveau 2](level-2.md) | Een campagnehomepage voor een seizoenscollectie | Een openingsbeeld kiezen en tekst met beeld combineren |
+| [Niveau 2](level-2.md) | Een campagnehomepage voor een seizoenscollectie | Een openingsbeeld kiezen, tekst met beeld combineren en een formulier toevoegen |
 | [Niveau 3](level-3.md) | Een assortimenthomepage met twee ingangen en uitgelichte producten | Sub-Layouts per schermformaat instellen en een aanbod als productraster tonen |
 
 ## Losse stappen opzoeken
