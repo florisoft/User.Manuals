@@ -109,44 +109,21 @@ Belangrijk: verwijder de Hub-app niet zolang u andere Florisoft apps gebruikt. D
 
 ## Windows app downloaden
 
-Voor de Windows desktop-app kunt u deze downloadlink gebruiken:
-
-https://app.florisoft.nl/apps/latest/hub/windows/hub.zip
+Download [FlorisoftHubInstaller.exe](FlorisoftHubInstaller.exe) op de lokale Windows-pc waarop u de Hub-app wilt gebruiken.
 
 ## Windows app installeren
 
 Installeer de Windows Hub-app wanneer u Florisoft apps op Windows wilt gebruiken of beheren. De beschikbare apps kunnen afwijken van de apps die op Android beschikbaar zijn.
 
-Nadat u de downloadlink heeft geopend, wordt een `.zip`-bestand gedownload.
+1. **Start de installer**
 
-1. **Open de downloadmap**
+   Open het gedownloade bestand **FlorisoftHubInstaller.exe**. Het venster **Florisoft Hub installeren** verschijnt.
 
-   Ga naar de map waarin het `.zip`-bestand is gedownload.
+   Vul bij **Klantnaam** de naam van uw organisatie in en klik op **Installeren**. Gebruik geen tekens die Windows niet in mapnamen toestaat, zoals `\`, `/`, `:`, `*`, `?`, `"`, `<`, `>` of `|`.
 
-2. **Maak een vaste installatiemap**
+   De installer downloadt de nieuwste Hub-app via internet, installeert deze en maakt een snelkoppeling op het bureaublad. Wacht tot de melding **Installatie voltooid** verschijnt. Lukt de installatie niet, lees dan de foutmelding en neem zo nodig contact op met Florisoft of uw systeembeheerder.
 
-   Maak een vaste map voor de Hub-app. Bijvoorbeeld:
-
-   `C:\FlorisoftApps\<Klantnaam>\Hub\bin`
-
-   Gebruik geen spaties in de mapnamen.
-
-   <details>
-   <summary><b>Voorbeeldafbeelding tonen</b></summary>
-
-   <img src="Media/Installatie Hub-App/image2.png">
-
-   </details>
-
-3. **Pak het bestand uit**
-
-   Pak het `.zip`-bestand uit in de `bin`-map. De bestanden moeten in een map met de naam `bin` staan, omdat het updateproces deze map verwacht. Plaats de bestanden niet in de downloadmap of in een tijdelijke map.
-
-4. **Maak een snelkoppeling**
-
-   Zoek in de `bin`-map het bestand **Florisoft.Hub.Desktop**. Maak hiervan een snelkoppeling op het bureaublad.
-
-5. **Open de Hub-app**
+2. **Open de Hub-app**
 
    Open de Hub-app via de snelkoppeling. Klik rechtsboven op het menu-icoon.
 
@@ -157,7 +134,7 @@ Nadat u de downloadlink heeft geopend, wordt een `.zip`-bestand gedownload.
 
    </details>
 
-6. **Open de instellingen**
+3. **Open de instellingen**
 
    Klik op **Settings**.
 
@@ -168,7 +145,7 @@ Nadat u de downloadlink heeft geopend, wordt een `.zip`-bestand gedownload.
 
    </details>
 
-7. **Vul de instellingen in**
+4. **Vul de instellingen in**
 
    Vul de volgende instellingen in:
 
@@ -185,7 +162,7 @@ Nadat u de downloadlink heeft geopend, wordt een `.zip`-bestand gedownload.
 
    </details>
 
-8. **Start de app opnieuw**
+5. **Start de app opnieuw**
 
    De app vraagt om opnieuw te starten. Klik op **Ja** of **Yes**.
 
@@ -196,7 +173,7 @@ Nadat u de downloadlink heeft geopend, wordt een `.zip`-bestand gedownload.
 
    </details>
 
-9. **Open de catalogus**
+6. **Open de catalogus**
 
    Klik na het herstarten op **Catalog** of **Catalogus**.
 
@@ -207,7 +184,7 @@ Nadat u de downloadlink heeft geopend, wordt een `.zip`-bestand gedownload.
 
    </details>
 
-10. **Log in**
+7. **Log in**
 
     Log in met uw Florisoft gebruiker. Dit mag een speciale Hub-app gebruiker zijn, maar ook een andere Florisoft systeemgebruiker die nog niet in gebruik is.
 
@@ -218,7 +195,7 @@ Nadat u de downloadlink heeft geopend, wordt een `.zip`-bestand gedownload.
 
     </details>
 
-11. **Download een app**
+8. **Download een app**
 
     U ziet nu de apps die voor uw Florisoft omgeving beschikbaar zijn. Houd de linkermuisknop ingedrukt op een app en sleep deze naar links. Klik daarna op het download-icoon om de app te downloaden. Het verwijder-icoon gebruikt u om een app te verwijderen.
 
@@ -230,7 +207,7 @@ Nadat u de downloadlink heeft geopend, wordt een `.zip`-bestand gedownload.
 
     </details>
 
-12. **Open de gedownloade app**
+9. **Open de gedownloade app**
 
     Is de app gedownload? Klik dan op de pijl naast de app om deze te openen.
 
@@ -241,7 +218,7 @@ Nadat u de downloadlink heeft geopend, wordt een `.zip`-bestand gedownload.
 
     </details>
 
-13. **Vind de app in Windows**
+10. **Vind de app in Windows**
 
     Gedownloade Windows apps zijn ook terug te vinden in de gebruikersmap van Windows, bijvoorbeeld onder `C:\Users\<uw_gebruiker>\`. De mapnaam komt overeen met de appnaam. In deze map staat het uitvoerbare bestand van de app. Maak hiervan eventueel een snelkoppeling op het bureaublad.
 

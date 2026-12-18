@@ -107,44 +107,21 @@ Important: do not remove the Hub app while you use other Florisoft apps. The Hub
 
 ## Downloading the Windows app
 
-For the Windows desktop app, use this download link:
-
-https://app.florisoft.nl/apps/latest/hub/windows/hub.zip
+Download [FlorisoftHubInstaller.exe](FlorisoftHubInstaller.exe) on the local Windows PC where you want to use the Hub app.
 
 ## Installing the Windows app
 
 Install the Windows Hub app when you want to use or manage Florisoft apps on Windows. The available apps can differ from the apps that are available on Android.
 
-After opening the download link, a `.zip` file will be downloaded.
+1. **Start the installer**
 
-1. **Open the download folder**
+   Open the downloaded **FlorisoftHubInstaller.exe**. The **Florisoft Hub installeren** window appears.
 
-   Go to the folder where the `.zip` file was downloaded.
+   Enter your organisation's name in **Klantnaam** (customer name) and click **Installeren** (install). Do not use characters that Windows does not allow in folder names, such as `\`, `/`, `:`, `*`, `?`, `"`, `<`, `>` or `|`.
 
-2. **Create a fixed installation folder**
+   The installer downloads the latest Hub app over the internet, installs it and creates a desktop shortcut. Wait for the **Installatie voltooid** (installation complete) message. If installation fails, read the error message and contact Florisoft or your system administrator if necessary.
 
-   Create a fixed folder for the Hub app. For example:
-
-   `C:\FlorisoftApps\<CustomerName>\Hub\bin`
-
-   Do not use spaces in the folder names.
-
-   <details>
-   <summary><b>Show example image</b></summary>
-
-   <img src="Media/Installatie Hub-App/image2.png">
-
-   </details>
-
-3. **Extract the file**
-
-   Extract the `.zip` file into the `bin` folder. The files must be placed in a folder named `bin`, because the update process expects this folder. Do not place the files in the downloads folder or in a temporary folder.
-
-4. **Create a shortcut**
-
-   In the `bin` folder, find the file **Florisoft.Hub.Desktop**. Create a shortcut for this file on the desktop.
-
-5. **Open the Hub app**
+2. **Open the Hub app**
 
    Open the Hub app through the shortcut. Click the menu icon in the top-right corner.
 
@@ -155,7 +132,7 @@ After opening the download link, a `.zip` file will be downloaded.
 
    </details>
 
-6. **Open the settings**
+3. **Open the settings**
 
    Click **Settings**.
 
@@ -166,7 +143,7 @@ After opening the download link, a `.zip` file will be downloaded.
 
    </details>
 
-7. **Enter the settings**
+4. **Enter the settings**
 
    Enter the following settings:
 
@@ -183,7 +160,7 @@ After opening the download link, a `.zip` file will be downloaded.
 
    </details>
 
-8. **Restart the app**
+5. **Restart the app**
 
    The app asks to restart. Click **Ja** or **Yes**.
 
@@ -194,7 +171,7 @@ After opening the download link, a `.zip` file will be downloaded.
 
    </details>
 
-9. **Open the catalog**
+6. **Open the catalog**
 
    After the restart, click **Catalog** or **Catalogus**.
 
@@ -205,7 +182,7 @@ After opening the download link, a `.zip` file will be downloaded.
 
    </details>
 
-10. **Log in**
+7. **Log in**
 
     Log in with your Florisoft user account. This can be a dedicated Hub app user or another Florisoft system user that is not already in use.
 
@@ -216,7 +193,7 @@ After opening the download link, a `.zip` file will be downloaded.
 
     </details>
 
-11. **Download an app**
+8. **Download an app**
 
     You now see the apps that are available for your Florisoft environment. Hold the left mouse button on an app and drag it to the left. Then click the download icon to download the app. Use the delete icon to remove an app.
 
@@ -228,7 +205,7 @@ After opening the download link, a `.zip` file will be downloaded.
 
     </details>
 
-12. **Open the downloaded app**
+9. **Open the downloaded app**
 
     Has the app been downloaded? Click the arrow next to the app to open it.
 
@@ -239,7 +216,7 @@ After opening the download link, a `.zip` file will be downloaded.
 
     </details>
 
-13. **Find the app in Windows**
+10. **Find the app in Windows**
 
     Downloaded Windows apps can also be found in the Windows user folder, for example under `C:\Users\<your_user>\`. The folder name matches the app name. This folder contains the executable file of the app. You can create a desktop shortcut for it if desired.
 
