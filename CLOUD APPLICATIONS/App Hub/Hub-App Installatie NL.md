@@ -109,7 +109,7 @@ Belangrijk: verwijder de Hub-app niet zolang u andere Florisoft apps gebruikt. D
 
 ## Windows app downloaden
 
-Download [FlorisoftHubInstaller.exe](FlorisoftHubInstaller.exe) op de lokale Windows-pc waarop u de Hub-app wilt gebruiken.
+Download [FlorisoftHubInstaller.exe](https://github.com/florisoft/User.Manuals/raw/refs/heads/main/CLOUD%20APPLICATIONS/App%20Hub/FlorisoftHubInstaller.exe) op de lokale Windows-pc waarop u de Hub-app wilt gebruiken.
 
 ## Windows app installeren
 
